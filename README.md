@@ -22,9 +22,13 @@ Open any picture to see the original PNG.
 | --- | --- |
 | [![Blue ceramic mug](images/blue-mug.png)](images/blue-mug.png) | [![Coffee shop in the rain](images/rainy-cafe.png)](images/rainy-cafe.png) |
 
-**Bakery sign**
+| Bakery sign | Teapot and matcha cups |
+| --- | --- |
+| [![Bakery sign](images/bakery-sign.png)](images/bakery-sign.png) | [![Teapot and matcha cups](images/tea-set.png)](images/tea-set.png) |
 
-[![Bakery sign](images/bakery-sign.png)](images/bakery-sign.png)
+**Traveler at sunset**
+
+[![Traveler at sunset](images/traveler.png)](images/traveler.png)
 
 ## Other deer studies
 
@@ -37,6 +41,10 @@ These are the earlier generations. Some have extra limbs or a different number o
 | Stag at a woodland stream | Deer close-up |
 | --- | --- |
 | [![Stag at a woodland stream](images/autumn-stag.png)](images/autumn-stag.png) | [![Deer close-up](images/deer-close-up.png)](images/deer-close-up.png) |
+
+| Deer at the pond | Deer at a watering hole |
+| --- | --- |
+| [![Deer at the pond](images/deer-painting.png)](images/deer-painting.png) | [![Deer at a watering hole](images/deer-family.png)](images/deer-family.png) |
 
 ## Model
 
