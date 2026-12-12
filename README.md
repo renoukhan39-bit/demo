@@ -1,4 +1,12 @@
-# SeFi-Image gallery
+# Music and image gallery
+
+## Wide Awake
+
+[Listen to the MP3](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/wide-awake.mp3) · [Download the lossless FLAC](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/wide-awake.flac)
+
+A one-minute pop-rock song generated locally with [ACE Music v1 Flash](https://acemusic.ai). Both versions are 48 kHz stereo. The MP3 is encoded at 320 kbps.
+
+## SeFi-Image gallery
 
 Open any picture to see the original PNG.
 
@@ -50,6 +58,6 @@ These are the earlier generations. Some have extra limbs or a different number o
 | --- | --- |
 | [![Deer in evening light](images/deer-at-dusk.png)](images/deer-at-dusk.png) | [![Deer at a watering hole](images/deer-family.png)](images/deer-family.png) |
 
-## Model
+## SeFi-Image model
 
 Generated locally on CPU with [SeFi-Image](https://github.com/jmliu206/SeFi-Image) by the SeFi-Image authors using [community BF16 weights](https://huggingface.co/azolca/SeFi-Image). Turbo used four steps and guidance 1.0. The SeFi checkpoints are licensed for non-commercial use under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
