@@ -8,13 +8,13 @@ Open any picture to see the original PNG.
 
 ## Wildlife
 
-| Bengal tiger at the river | Lion at sunset |
+| Five deer drinking water | Bengal tiger at the river |
 | --- | --- |
-| [![Bengal tiger at the river](images/tiger-drinking.png)](images/tiger-drinking.png) | [![Lion at sunset](images/sunset-lion.png)](images/sunset-lion.png) |
+| [![Five deer drinking water](images/five-deer.png)](images/five-deer.png) | [![Bengal tiger at the river](images/tiger-drinking.png)](images/tiger-drinking.png) |
 
-**A doe drinking in autumn**
-
-[![A doe drinking in autumn](images/autumn-deer.png)](images/autumn-deer.png)
+| Lion at sunset | A doe drinking in autumn |
+| --- | --- |
+| [![Lion at sunset](images/sunset-lion.png)](images/sunset-lion.png) | [![A doe drinking in autumn](images/autumn-deer.png)](images/autumn-deer.png) |
 
 ## Prompt tests
 
@@ -42,9 +42,13 @@ These are the earlier generations. Some have extra limbs or a different number o
 | --- | --- |
 | [![Stag at a woodland stream](images/autumn-stag.png)](images/autumn-stag.png) | [![Deer close-up](images/deer-close-up.png)](images/deer-close-up.png) |
 
-| Deer at the pond | Deer at a watering hole |
+| Deer at the pond | Woodland clearing |
 | --- | --- |
-| [![Deer at the pond](images/deer-painting.png)](images/deer-painting.png) | [![Deer at a watering hole](images/deer-family.png)](images/deer-family.png) |
+| [![Deer at the pond](images/deer-painting.png)](images/deer-painting.png) | [![Woodland clearing](images/woodland-clearing.png)](images/woodland-clearing.png) |
+
+| Deer in evening light | Deer at a watering hole |
+| --- | --- |
+| [![Deer in evening light](images/deer-at-dusk.png)](images/deer-at-dusk.png) | [![Deer at a watering hole](images/deer-family.png)](images/deer-family.png) |
 
 ## Model
 
