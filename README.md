@@ -26,9 +26,9 @@ Open any picture to see the original PNG.
 | --- | --- |
 | [![Bakery sign](images/bakery-sign.png)](images/bakery-sign.png) | [![Teapot and matcha cups](images/tea-set.png)](images/tea-set.png) |
 
-**Traveler at sunset**
-
-[![Traveler at sunset](images/traveler.png)](images/traveler.png)
+| Traveler at sunset | Red apple · Base, 50 steps |
+| --- | --- |
+| [![Traveler at sunset](images/traveler.png)](images/traveler.png) | [![Red apple · Base, 50 steps](images/red-apple-base.png)](images/red-apple-base.png) |
 
 ## Other deer studies
 
