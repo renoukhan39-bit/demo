@@ -1,0 +1,43 @@
+# SeFi-Image gallery
+
+Open any picture to see the original PNG.
+
+## Lion at the railway station
+
+[![Lion at the railway station](images/lion-at-the-station.png)](images/lion-at-the-station.png)
+
+## Wildlife
+
+| Bengal tiger at the river | Lion at sunset |
+| --- | --- |
+| [![Bengal tiger at the river](images/tiger-drinking.png)](images/tiger-drinking.png) | [![Lion at sunset](images/sunset-lion.png)](images/sunset-lion.png) |
+
+**A doe drinking in autumn**
+
+[![A doe drinking in autumn](images/autumn-deer.png)](images/autumn-deer.png)
+
+## Prompt tests
+
+| Blue ceramic mug | Coffee shop in the rain |
+| --- | --- |
+| [![Blue ceramic mug](images/blue-mug.png)](images/blue-mug.png) | [![Coffee shop in the rain](images/rainy-cafe.png)](images/rainy-cafe.png) |
+
+**Bakery sign**
+
+[![Bakery sign](images/bakery-sign.png)](images/bakery-sign.png)
+
+## Other deer studies
+
+These are the earlier generations. Some have extra limbs or a different number of animals than requested.
+
+| Deer in a row | Two banks of a stream |
+| --- | --- |
+| [![Deer in a row](images/deer-in-a-row.png)](images/deer-in-a-row.png) | [![Two banks of a stream](images/deer-two-banks.png)](images/deer-two-banks.png) |
+
+| Stag at a woodland stream | Deer close-up |
+| --- | --- |
+| [![Stag at a woodland stream](images/autumn-stag.png)](images/autumn-stag.png) | [![Deer close-up](images/deer-close-up.png)](images/deer-close-up.png) |
+
+## Model
+
+Generated locally on CPU with [SeFi-Image](https://github.com/jmliu206/SeFi-Image) by the SeFi-Image authors using [community BF16 weights](https://huggingface.co/azolca/SeFi-Image). Turbo used four steps and guidance 1.0. The SeFi checkpoints are licensed for non-commercial use under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
