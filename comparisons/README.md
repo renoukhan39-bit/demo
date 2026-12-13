@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**15 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**16 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Stepwell geometry](10-architecture/README.md)
+## Latest comparison · [A shared joke](11-portraits/README.md)
 
-> Wide architectural photograph from the top edge of a deep sandstone stepwell in Rajasthan, zigzag stairs descending symmetrically to a small emerald pool, one person in a red shawl for scale.
+> An unposed close photograph of two elderly sisters laughing together on a veranda, one wearing round reading glasses and the other a blue shawl. Afternoon light brings out fine smile lines.
 
-Seed **1401**
+Seed **1411**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Stepwell geometry · GenFirst · 512 × 512](10-architecture/10-architecture-1-genfirst.png)](10-architecture/10-architecture-1-genfirst.png) | [![Stepwell geometry · SeFi Turbo · 1024 × 1024](10-architecture/10-architecture-1-sefi-1024.png)](10-architecture/10-architecture-1-sefi-1024.png) |
+| [![A shared joke · GenFirst · 512 × 512](11-portraits/11-portraits-1-genfirst.png)](11-portraits/11-portraits-1-genfirst.png) | [![A shared joke · SeFi Turbo · 1024 × 1024](11-portraits/11-portraits-1-sefi-1024.png)](11-portraits/11-portraits-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -29,7 +29,7 @@ Seed **1401**
 | [Glass, metal and mirrors](08-materials/README.md) | 1 / 5 |
 | [Motion and timing](09-action/README.md) | 1 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 1 / 5 |
-| Faces and expression | 0 / 5 |
+| [Faces and expression](11-portraits/README.md) | 1 / 5 |
 | One cabin, five conditions | 0 / 5 |
 | One subject, five art materials | 0 / 5 |
 | Spatial instructions | 0 / 5 |
