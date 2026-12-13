@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**14 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**15 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Flying colors](09-action/README.md)
+## Latest comparison · [Stepwell geometry](10-architecture/README.md)
 
-> Low-angle sports photograph of an adult skateboarder in a red jacket mid-jump above a concrete skate bowl. Board beneath both shoes, one arm raised for balance, clear blue sky.
+> Wide architectural photograph from the top edge of a deep sandstone stepwell in Rajasthan, zigzag stairs descending symmetrically to a small emerald pool, one person in a red shawl for scale.
 
-Seed **1391**
+Seed **1401**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Flying colors · GenFirst · 512 × 512](09-action/09-action-1-genfirst.png)](09-action/09-action-1-genfirst.png) | [![Flying colors · SeFi Turbo · 1024 × 1024](09-action/09-action-1-sefi-1024.png)](09-action/09-action-1-sefi-1024.png) |
+| [![Stepwell geometry · GenFirst · 512 × 512](10-architecture/10-architecture-1-genfirst.png)](10-architecture/10-architecture-1-genfirst.png) | [![Stepwell geometry · SeFi Turbo · 1024 × 1024](10-architecture/10-architecture-1-sefi-1024.png)](10-architecture/10-architecture-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -28,7 +28,7 @@ Seed **1391**
 | [Macro and miniature](07-scale/README.md) | 1 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 1 / 5 |
 | [Motion and timing](09-action/README.md) | 1 / 5 |
-| Architecture and depth | 0 / 5 |
+| [Architecture and depth](10-architecture/README.md) | 1 / 5 |
 | Faces and expression | 0 / 5 |
 | One cabin, five conditions | 0 / 5 |
 | One subject, five art materials | 0 / 5 |
