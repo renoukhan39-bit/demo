@@ -25,3 +25,13 @@ Seed **1322**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![First flight · GenFirst · 512 × 512](02-wildlife-2-genfirst.png)](02-wildlife-2-genfirst.png) | [![First flight · SeFi Turbo · 1024 × 1024](02-wildlife-2-sefi-1024.png)](02-wildlife-2-sefi-1024.png) |
+
+## Snow leopard
+
+> A distant snow leopard standing on a snow-covered rocky ledge in the Himalayas. Its long tail curves downward. Compressed telephoto view through fine blowing snow, pale overcast light.
+
+Seed **1323**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Snow leopard · GenFirst · 512 × 512](02-wildlife-3-genfirst.png)](02-wildlife-3-genfirst.png) | [![Snow leopard · SeFi Turbo · 1024 × 1024](02-wildlife-3-sefi-1024.png)](02-wildlife-3-sefi-1024.png) |

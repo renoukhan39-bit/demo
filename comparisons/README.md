@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**44 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**45 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Driver’s seat](01-camera/README.md)
+## Latest comparison · [Snow leopard](02-wildlife/README.md)
 
-> A first-person photograph from inside a yellow auto rickshaw on a pink street in Jaipur. The driver's hands grip the handlebars. A turquoise shop shutter is visible through the windscreen.
+> A distant snow leopard standing on a snow-covered rocky ledge in the Himalayas. Its long tail curves downward. Compressed telephoto view through fine blowing snow, pale overcast light.
 
-Seed **1310**
+Seed **1323**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Driver’s seat · GenFirst · 512 × 512](01-camera/01-camera-3-genfirst.png)](01-camera/01-camera-3-genfirst.png) | [![Driver’s seat · SeFi Turbo · 1024 × 1024](01-camera/01-camera-3-sefi-1024.png)](01-camera/01-camera-3-sefi-1024.png) |
+| [![Snow leopard · GenFirst · 512 × 512](02-wildlife/02-wildlife-3-genfirst.png)](02-wildlife/02-wildlife-3-genfirst.png) | [![Snow leopard · SeFi Turbo · 1024 × 1024](02-wildlife/02-wildlife-3-sefi-1024.png)](02-wildlife/02-wildlife-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -20,7 +20,7 @@ Seed **1310**
 | --- | ---: |
 | [First comparisons](00-first-look/README.md) | 5 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 3 / 5 |
-| [Close encounters](02-wildlife/README.md) | 2 / 5 |
+| [Close encounters](02-wildlife/README.md) | 3 / 5 |
 | [Count and color](03-count/README.md) | 2 / 5 |
 | [Light after dark](04-night/README.md) | 2 / 5 |
 | [People at work](05-people/README.md) | 2 / 5 |
