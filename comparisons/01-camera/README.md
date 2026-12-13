@@ -35,3 +35,13 @@ Seed **1310**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Driver’s seat · GenFirst · 512 × 512](01-camera-3-genfirst.png)](01-camera-3-genfirst.png) | [![Driver’s seat · SeFi Turbo · 1024 × 1024](01-camera-3-sefi-1024.png)](01-camera-3-sefi-1024.png) |
+
+## Across the road
+
+> A side-on street photograph of a yellow auto rickshaw parked parallel to a turquoise shop shutter on a pink street in Jaipur. A perfectly level horizon. The whole vehicle is visible.
+
+Seed **1310**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Across the road · GenFirst · 512 × 512](01-camera-4-genfirst.png)](01-camera-4-genfirst.png) | [![Across the road · SeFi Turbo · 1024 × 1024](01-camera-4-sefi-1024.png)](01-camera-4-sefi-1024.png) |

@@ -1,25 +1,25 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**62 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**63 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [After the concert](19-constraints/README.md)
+## Latest comparison · [Across the road](01-camera/README.md)
 
-> An empty theater viewed from the back row, a single cello on a wooden chair at center stage, a blue scarf over the chair back, a round white spotlight, dark red curtains on both sides.
+> A side-on street photograph of a yellow auto rickshaw parked parallel to a turquoise shop shutter on a pink street in Jaipur. A perfectly level horizon. The whole vehicle is visible.
 
-Seed **1493**
+Seed **1310**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![After the concert · GenFirst · 512 × 512](19-constraints/19-constraints-3-genfirst.png)](19-constraints/19-constraints-3-genfirst.png) | [![After the concert · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-3-sefi-1024.png)](19-constraints/19-constraints-3-sefi-1024.png) |
+| [![Across the road · GenFirst · 512 × 512](01-camera/01-camera-4-genfirst.png)](01-camera/01-camera-4-genfirst.png) | [![Across the road · SeFi Turbo · 1024 × 1024](01-camera/01-camera-4-sefi-1024.png)](01-camera/01-camera-4-sefi-1024.png) |
 
 ## Browse by subject
 
 | Collection | Default-size pairs |
 | --- | ---: |
 | [First comparisons](00-first-look/README.md) | 5 / 5 |
-| [Five views of Jaipur](01-camera/README.md) | 3 / 5 |
+| [Five views of Jaipur](01-camera/README.md) | 4 / 5 |
 | [Close encounters](02-wildlife/README.md) | 3 / 5 |
 | [Count and color](03-count/README.md) | 3 / 5 |
 | [Light after dark](04-night/README.md) | 3 / 5 |
