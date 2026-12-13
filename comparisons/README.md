@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**40 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**41 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [The reunion](16-story/README.md)
+## Latest comparison · [Cloud harbor](17-worlds/README.md)
 
-> Two adult brothers hugging outside a tiny rural bus station. A worn suitcase has fallen over beside them, an old bus receding into the distance. Candid documentary photograph.
+> Wooden sailing ships docked at a harbor on the edge of a floating island, waterfalls dissolving into clouds far below. Wide fantasy landscape painting with tiny sailors for scale.
 
-Seed **1462**
+Seed **1472**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![The reunion · GenFirst · 512 × 512](16-story/16-story-2-genfirst.png)](16-story/16-story-2-genfirst.png) | [![The reunion · SeFi Turbo · 1024 × 1024](16-story/16-story-2-sefi-1024.png)](16-story/16-story-2-sefi-1024.png) |
+| [![Cloud harbor · GenFirst · 512 × 512](17-worlds/17-worlds-2-genfirst.png)](17-worlds/17-worlds-2-genfirst.png) | [![Cloud harbor · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-2-sefi-1024.png)](17-worlds/17-worlds-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -35,7 +35,7 @@ Seed **1462**
 | [Spatial instructions](14-space/README.md) | 2 / 5 |
 | [Kitchens and food](15-food/README.md) | 2 / 5 |
 | [A story in one frame](16-story/README.md) | 2 / 5 |
-| [Imagined worlds](17-worlds/README.md) | 1 / 5 |
+| [Imagined worlds](17-worlds/README.md) | 2 / 5 |
 | [Framing and optics](18-lenses/README.md) | 1 / 5 |
 | [Complex scenes](19-constraints/README.md) | 1 / 5 |
 

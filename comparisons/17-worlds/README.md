@@ -15,3 +15,13 @@ Seed **1471**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Whale library · GenFirst · 512 × 512](17-worlds-1-genfirst.png)](17-worlds-1-genfirst.png) | [![Whale library · SeFi Turbo · 1024 × 1024](17-worlds-1-sefi-1024.png)](17-worlds-1-sefi-1024.png) |
+
+## Cloud harbor
+
+> Wooden sailing ships docked at a harbor on the edge of a floating island, waterfalls dissolving into clouds far below. Wide fantasy landscape painting with tiny sailors for scale.
+
+Seed **1472**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Cloud harbor · GenFirst · 512 × 512](17-worlds-2-genfirst.png)](17-worlds-2-genfirst.png) | [![Cloud harbor · SeFi Turbo · 1024 × 1024](17-worlds-2-sefi-1024.png)](17-worlds-2-sefi-1024.png) |
