@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**47 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**48 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Night train](04-night/README.md)
+## Latest comparison · [Tabla lesson](05-people/README.md)
 
-> Long-exposure photograph from a footbridge above a railway junction at night. Parallel red and white light trails curve below, stationary track signals remain sharply defined in the mist.
+> Close-up of an adult musician's two hands playing a pair of tabla drums, one palm on the large metal drum and fingers tapping the smaller wooden drum. Candid photograph from above.
 
-Seed **1343**
+Seed **1353**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Night train · GenFirst · 512 × 512](04-night/04-night-3-genfirst.png)](04-night/04-night-3-genfirst.png) | [![Night train · SeFi Turbo · 1024 × 1024](04-night/04-night-3-sefi-1024.png)](04-night/04-night-3-sefi-1024.png) |
+| [![Tabla lesson · GenFirst · 512 × 512](05-people/05-people-3-genfirst.png)](05-people/05-people-3-genfirst.png) | [![Tabla lesson · SeFi Turbo · 1024 × 1024](05-people/05-people-3-sefi-1024.png)](05-people/05-people-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -23,7 +23,7 @@ Seed **1343**
 | [Close encounters](02-wildlife/README.md) | 3 / 5 |
 | [Count and color](03-count/README.md) | 3 / 5 |
 | [Light after dark](04-night/README.md) | 3 / 5 |
-| [People at work](05-people/README.md) | 2 / 5 |
+| [People at work](05-people/README.md) | 3 / 5 |
 | [Signs and lettering](06-text/README.md) | 2 / 5 |
 | [Macro and miniature](07-scale/README.md) | 2 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 2 / 5 |

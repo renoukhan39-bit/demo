@@ -25,3 +25,13 @@ Seed **1352**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Repair bench · GenFirst · 512 × 512](05-people-2-genfirst.png)](05-people-2-genfirst.png) | [![Repair bench · SeFi Turbo · 1024 × 1024](05-people-2-sefi-1024.png)](05-people-2-sefi-1024.png) |
+
+## Tabla lesson
+
+> Close-up of an adult musician's two hands playing a pair of tabla drums, one palm on the large metal drum and fingers tapping the smaller wooden drum. Candid photograph from above.
+
+Seed **1353**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Tabla lesson · GenFirst · 512 × 512](05-people-3-genfirst.png)](05-people-3-genfirst.png) | [![Tabla lesson · SeFi Turbo · 1024 × 1024](05-people-3-sefi-1024.png)](05-people-3-sefi-1024.png) |
