@@ -25,3 +25,13 @@ Seed **1420**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Midday · GenFirst · 512 × 512](12-weather-2-genfirst.png)](12-weather-2-genfirst.png) | [![Midday · SeFi Turbo · 1024 × 1024](12-weather-2-sefi-1024.png)](12-weather-2-sefi-1024.png) |
+
+## Autumn storm
+
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph in a thunderstorm, wind-driven rain, choppy water and purple clouds.
+
+Seed **1420**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Autumn storm · GenFirst · 512 × 512](12-weather-3-genfirst.png)](12-weather-3-genfirst.png) | [![Autumn storm · SeFi Turbo · 1024 × 1024](12-weather-3-sefi-1024.png)](12-weather-3-sefi-1024.png) |

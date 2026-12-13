@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**54 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**55 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [The mechanic](11-portraits/README.md)
+## Latest comparison · [Autumn storm](12-weather/README.md)
 
-> Environmental portrait of a middle-aged motorcycle mechanic with gray curls and a small streak of grease on his cheek. He stands with folded arms in a sunlit workshop, looking calmly into the lens.
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph in a thunderstorm, wind-driven rain, choppy water and purple clouds.
 
-Seed **1413**
+Seed **1420**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![The mechanic · GenFirst · 512 × 512](11-portraits/11-portraits-3-genfirst.png)](11-portraits/11-portraits-3-genfirst.png) | [![The mechanic · SeFi Turbo · 1024 × 1024](11-portraits/11-portraits-3-sefi-1024.png)](11-portraits/11-portraits-3-sefi-1024.png) |
+| [![Autumn storm · GenFirst · 512 × 512](12-weather/12-weather-3-genfirst.png)](12-weather/12-weather-3-genfirst.png) | [![Autumn storm · SeFi Turbo · 1024 × 1024](12-weather/12-weather-3-sefi-1024.png)](12-weather/12-weather-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -30,7 +30,7 @@ Seed **1413**
 | [Motion and timing](09-action/README.md) | 3 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 3 / 5 |
 | [Faces and expression](11-portraits/README.md) | 3 / 5 |
-| [One cabin, five conditions](12-weather/README.md) | 2 / 5 |
+| [One cabin, five conditions](12-weather/README.md) | 3 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 2 / 5 |
 | [Spatial instructions](14-space/README.md) | 2 / 5 |
 | [Kitchens and food](15-food/README.md) | 2 / 5 |
