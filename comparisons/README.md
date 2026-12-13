@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**38 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**39 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Suspended forms](14-space/README.md)
+## Latest comparison · [Sizzling wok](15-food/README.md)
 
-> A glossy blue sphere floating directly above a matte yellow cube. A tiny red pyramid sits to the right of the cube. Minimal studio still life, soft shadows on a white floor.
+> Street food at night, seen just over the rim of a hot wok. An adult chef tosses noodles and sliced red peppers through a burst of steam, warm light from below.
 
-Seed **1442**
+Seed **1452**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Suspended forms · GenFirst · 512 × 512](14-space/14-space-2-genfirst.png)](14-space/14-space-2-genfirst.png) | [![Suspended forms · SeFi Turbo · 1024 × 1024](14-space/14-space-2-sefi-1024.png)](14-space/14-space-2-sefi-1024.png) |
+| [![Sizzling wok · GenFirst · 512 × 512](15-food/15-food-2-genfirst.png)](15-food/15-food-2-genfirst.png) | [![Sizzling wok · SeFi Turbo · 1024 × 1024](15-food/15-food-2-sefi-1024.png)](15-food/15-food-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -33,7 +33,7 @@ Seed **1442**
 | [One cabin, five conditions](12-weather/README.md) | 2 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 2 / 5 |
 | [Spatial instructions](14-space/README.md) | 2 / 5 |
-| [Kitchens and food](15-food/README.md) | 1 / 5 |
+| [Kitchens and food](15-food/README.md) | 2 / 5 |
 | [A story in one frame](16-story/README.md) | 1 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 1 / 5 |
 | [Framing and optics](18-lenses/README.md) | 1 / 5 |

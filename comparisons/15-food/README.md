@@ -15,3 +15,13 @@ Seed **1451**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Breakfast · GenFirst · 512 × 512](15-food-1-genfirst.png)](15-food-1-genfirst.png) | [![Breakfast · SeFi Turbo · 1024 × 1024](15-food-1-sefi-1024.png)](15-food-1-sefi-1024.png) |
+
+## Sizzling wok
+
+> Street food at night, seen just over the rim of a hot wok. An adult chef tosses noodles and sliced red peppers through a burst of steam, warm light from below.
+
+Seed **1452**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Sizzling wok · GenFirst · 512 × 512](15-food-2-genfirst.png)](15-food-2-genfirst.png) | [![Sizzling wok · SeFi Turbo · 1024 × 1024](15-food-2-sefi-1024.png)](15-food-2-sefi-1024.png) |
