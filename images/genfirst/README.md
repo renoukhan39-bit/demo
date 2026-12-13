@@ -6,9 +6,9 @@ These images were generated locally with [ByteDance-Seed GenFirst](https://huggi
 
 > A photo of a red ceramic mug to the left of two yellow lemons on a pale blue table.
 
-Seed 42
-
-[![Mug and lemons](mug-and-lemons.png)](mug-and-lemons.png)
+| Seed 42 | Seed 8 |
+| --- | --- |
+| [![Mug and lemons, seed 42](mug-and-lemons.png)](mug-and-lemons.png) | [![Mug and lemons, seed 8](mug-and-lemons-8.png)](mug-and-lemons-8.png) |
 
 ## Lion at the station
 
