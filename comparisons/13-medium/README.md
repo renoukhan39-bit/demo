@@ -15,3 +15,13 @@ Seed **1430**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Watercolor · GenFirst · 512 × 512](13-medium-1-genfirst.png)](13-medium-1-genfirst.png) | [![Watercolor · SeFi Turbo · 1024 × 1024](13-medium-1-sefi-1024.png)](13-medium-1-sefi-1024.png) |
+
+## Woodcut
+
+> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Two-color woodcut print, hand-carved hatching, flat navy ink and bold negative space.
+
+Seed **1430**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Woodcut · GenFirst · 512 × 512](13-medium-2-genfirst.png)](13-medium-2-genfirst.png) | [![Woodcut · SeFi Turbo · 1024 × 1024](13-medium-2-sefi-1024.png)](13-medium-2-sefi-1024.png) |
