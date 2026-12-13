@@ -35,3 +35,13 @@ Seed **1323**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Snow leopard · GenFirst · 512 × 512](02-wildlife-3-genfirst.png)](02-wildlife-3-genfirst.png) | [![Snow leopard · SeFi Turbo · 1024 × 1024](02-wildlife-3-sefi-1024.png)](02-wildlife-3-sefi-1024.png) |
+
+## Blackbuck at dusk
+
+> Two blackbuck antelopes leaping over tall grass at sunset, seen in profile. One animal is higher than the other. Wide amber sky and sharply outlined spiral horns.
+
+Seed **1324**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Blackbuck at dusk · GenFirst · 512 × 512](02-wildlife-4-genfirst.png)](02-wildlife-4-genfirst.png) | [![Blackbuck at dusk · SeFi Turbo · 1024 × 1024](02-wildlife-4-sefi-1024.png)](02-wildlife-4-sefi-1024.png) |
