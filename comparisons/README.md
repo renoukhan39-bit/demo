@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**7 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**8 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Autumn lake · seed 44](00-first-look/README.md)
+## Latest comparison · [Chai in the rain](04-night/README.md)
 
-> An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.
+> A cinematic photograph from inside a tiny Mumbai tea stall during a midnight downpour, steam rising from a brass kettle, a single bare amber bulb overhead, cyan bus headlights on wet asphalt outside.
 
-Seed **44**
+Seed **1341**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Autumn lake · seed 44 · GenFirst · 512 × 512](00-first-look/deer-forty-four-genfirst.png)](00-first-look/deer-forty-four-genfirst.png) | [![Autumn lake · seed 44 · SeFi Turbo · 1024 × 1024](00-first-look/deer-forty-four-sefi-1024.png)](00-first-look/deer-forty-four-sefi-1024.png) |
+| [![Chai in the rain · GenFirst · 512 × 512](04-night/04-night-1-genfirst.png)](04-night/04-night-1-genfirst.png) | [![Chai in the rain · SeFi Turbo · 1024 × 1024](04-night/04-night-1-sefi-1024.png)](04-night/04-night-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -22,7 +22,7 @@ Seed **44**
 | [Five views of Jaipur](01-camera/README.md) | 1 / 5 |
 | [Close encounters](02-wildlife/README.md) | 1 / 5 |
 | [Count and color](03-count/README.md) | 1 / 5 |
-| Light after dark | 0 / 5 |
+| [Light after dark](04-night/README.md) | 1 / 5 |
 | People at work | 0 / 5 |
 | Signs and lettering | 0 / 5 |
 | Macro and miniature | 0 / 5 |

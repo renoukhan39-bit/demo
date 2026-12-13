@@ -1,0 +1,17 @@
+[All comparisons](../README.md)
+
+# Light after dark
+
+Check the direction, color and falloff of each light source and its reflections.
+
+Select an image to open the original PNG.
+
+## Chai in the rain
+
+> A cinematic photograph from inside a tiny Mumbai tea stall during a midnight downpour, steam rising from a brass kettle, a single bare amber bulb overhead, cyan bus headlights on wet asphalt outside.
+
+Seed **1341**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Chai in the rain · GenFirst · 512 × 512](04-night-1-genfirst.png)](04-night-1-genfirst.png) | [![Chai in the rain · SeFi Turbo · 1024 × 1024](04-night-1-sefi-1024.png)](04-night-1-sefi-1024.png) |
