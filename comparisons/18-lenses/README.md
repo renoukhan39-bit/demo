@@ -45,3 +45,13 @@ Seed **1484**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Selective focus · GenFirst · 512 × 512](18-lenses-4-genfirst.png)](18-lenses-4-genfirst.png) | [![Selective focus · SeFi Turbo · 1024 × 1024](18-lenses-4-sefi-1024.png)](18-lenses-4-sefi-1024.png) |
+
+## Inside the fridge
+
+> View from inside an open refrigerator looking outward at a surprised adult cook in a yellow apron. Glass jars and a carton of milk frame the foreground on both sides.
+
+Seed **1485**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Inside the fridge · GenFirst · 512 × 512](18-lenses-5-genfirst.png)](18-lenses-5-genfirst.png) | [![Inside the fridge · SeFi Turbo · 1024 × 1024](18-lenses-5-sefi-1024.png)](18-lenses-5-sefi-1024.png) |

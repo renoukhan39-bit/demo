@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**98 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**99 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Desert observatory](17-worlds/README.md)
+## Latest comparison · [Inside the fridge](18-lenses/README.md)
 
-> A monumental radio telescope half buried in rust-colored desert dunes. A small caravan of camels passes beneath its curved dish in the last light of two suns. Epic panoramic composition.
+> View from inside an open refrigerator looking outward at a surprised adult cook in a yellow apron. Glass jars and a carton of milk frame the foreground on both sides.
 
-Seed **1475**
+Seed **1485**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Desert observatory · GenFirst · 512 × 512](17-worlds/17-worlds-5-genfirst.png)](17-worlds/17-worlds-5-genfirst.png) | [![Desert observatory · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-5-sefi-1024.png)](17-worlds/17-worlds-5-sefi-1024.png) |
+| [![Inside the fridge · GenFirst · 512 × 512](18-lenses/18-lenses-5-genfirst.png)](18-lenses/18-lenses-5-genfirst.png) | [![Inside the fridge · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-5-sefi-1024.png)](18-lenses/18-lenses-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -36,7 +36,7 @@ Seed **1475**
 | [Kitchens and food](15-food/README.md) | 5 / 5 |
 | [A story in one frame](16-story/README.md) | 5 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 5 / 5 |
-| [Framing and optics](18-lenses/README.md) | 4 / 5 |
+| [Framing and optics](18-lenses/README.md) | 5 / 5 |
 | [Complex scenes](19-constraints/README.md) | 4 / 5 |
 
 ## How to read the results
