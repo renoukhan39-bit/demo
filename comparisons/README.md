@@ -1,24 +1,24 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**6 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**7 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Red mug · seed 42](00-first-look/README.md)
+## Latest comparison · [Autumn lake · seed 44](00-first-look/README.md)
 
-> A photo of a red ceramic mug to the left of two yellow lemons on a pale blue table.
+> An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.
 
-Seed **42**
+Seed **44**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Red mug · seed 42 · GenFirst · 512 × 512](00-first-look/mug-forty-two-genfirst.png)](00-first-look/mug-forty-two-genfirst.png) | [![Red mug · seed 42 · SeFi Turbo · 1024 × 1024](00-first-look/mug-forty-two-sefi-1024.png)](00-first-look/mug-forty-two-sefi-1024.png) |
+| [![Autumn lake · seed 44 · GenFirst · 512 × 512](00-first-look/deer-forty-four-genfirst.png)](00-first-look/deer-forty-four-genfirst.png) | [![Autumn lake · seed 44 · SeFi Turbo · 1024 × 1024](00-first-look/deer-forty-four-sefi-1024.png)](00-first-look/deer-forty-four-sefi-1024.png) |
 
 ## Browse by subject
 
 | Collection | Default-size pairs |
 | --- | ---: |
-| [First comparisons](00-first-look/README.md) | 3 / 5 |
+| [First comparisons](00-first-look/README.md) | 4 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 1 / 5 |
 | [Close encounters](02-wildlife/README.md) | 1 / 5 |
 | [Count and color](03-count/README.md) | 1 / 5 |

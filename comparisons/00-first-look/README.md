@@ -52,9 +52,9 @@ Keep the prompt fixed and see whether the deer count holds.
 
 Seed **44**
 
-| GenFirst · 512 × 512 | SeFi Turbo · 512 × 512 |
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Autumn lake · seed 44 · GenFirst · 512 × 512](deer-forty-four-genfirst.png)](deer-forty-four-genfirst.png) | [![Autumn lake · seed 44 · SeFi Turbo · 512 × 512](deer-forty-four-sefi-512.png)](deer-forty-four-sefi-512.png) |
+| [![Autumn lake · seed 44 · GenFirst · 512 × 512](deer-forty-four-genfirst.png)](deer-forty-four-genfirst.png) | [![Autumn lake · seed 44 · SeFi Turbo · 1024 × 1024](deer-forty-four-sefi-1024.png)](deer-forty-four-sefi-1024.png) |
 
 ## Red mug · seed 8
 
