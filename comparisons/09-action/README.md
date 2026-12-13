@@ -25,3 +25,13 @@ Seed **1392**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Panning shot · GenFirst · 512 × 512](09-action-2-genfirst.png)](09-action-2-genfirst.png) | [![Panning shot · SeFi Turbo · 1024 × 1024](09-action-2-sefi-1024.png)](09-action-2-sefi-1024.png) |
+
+## The catch
+
+> A yellow tennis ball just touching the strings of a racket, the strings flexing at the point of impact. Extreme close-up high-speed sports photograph against a dark court.
+
+Seed **1393**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![The catch · GenFirst · 512 × 512](09-action-3-genfirst.png)](09-action-3-genfirst.png) | [![The catch · SeFi Turbo · 1024 × 1024](09-action-3-sefi-1024.png)](09-action-3-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**51 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**52 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Chrome coffee pot](08-materials/README.md)
+## Latest comparison · [The catch](09-action/README.md)
 
-> A polished chrome coffee pot beside a matte black cup on a walnut table, a large arched window reflected across its curved surface. Quiet studio photograph.
+> A yellow tennis ball just touching the strings of a racket, the strings flexing at the point of impact. Extreme close-up high-speed sports photograph against a dark court.
 
-Seed **1383**
+Seed **1393**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Chrome coffee pot · GenFirst · 512 × 512](08-materials/08-materials-3-genfirst.png)](08-materials/08-materials-3-genfirst.png) | [![Chrome coffee pot · SeFi Turbo · 1024 × 1024](08-materials/08-materials-3-sefi-1024.png)](08-materials/08-materials-3-sefi-1024.png) |
+| [![The catch · GenFirst · 512 × 512](09-action/09-action-3-genfirst.png)](09-action/09-action-3-genfirst.png) | [![The catch · SeFi Turbo · 1024 × 1024](09-action/09-action-3-sefi-1024.png)](09-action/09-action-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -27,7 +27,7 @@ Seed **1383**
 | [Signs and lettering](06-text/README.md) | 3 / 5 |
 | [Macro and miniature](07-scale/README.md) | 3 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 3 / 5 |
-| [Motion and timing](09-action/README.md) | 2 / 5 |
+| [Motion and timing](09-action/README.md) | 3 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 2 / 5 |
 | [Faces and expression](11-portraits/README.md) | 2 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 2 / 5 |
