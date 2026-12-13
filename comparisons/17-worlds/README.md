@@ -25,3 +25,13 @@ Seed **1472**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Cloud harbor · GenFirst · 512 × 512](17-worlds-2-genfirst.png)](17-worlds-2-genfirst.png) | [![Cloud harbor · SeFi Turbo · 1024 × 1024](17-worlds-2-sefi-1024.png)](17-worlds-2-sefi-1024.png) |
+
+## Moon greenhouse
+
+> A clear glass greenhouse filled with orange trees on the gray surface of the moon, Earth visible in the black sky. A lone astronaut tends a small sapling inside. Photorealistic wide shot.
+
+Seed **1473**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Moon greenhouse · GenFirst · 512 × 512](17-worlds-3-genfirst.png)](17-worlds-3-genfirst.png) | [![Moon greenhouse · SeFi Turbo · 1024 × 1024](17-worlds-3-sefi-1024.png)](17-worlds-3-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**59 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**60 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Guarded treasure](16-story/README.md)
+## Latest comparison · [Moon greenhouse](17-worlds/README.md)
 
-> A golden retriever sitting proudly beside a muddy garden hole with a single clean red shoe in its mouth. A matching shoe lies on the garden path. Warm comic photograph.
+> A clear glass greenhouse filled with orange trees on the gray surface of the moon, Earth visible in the black sky. A lone astronaut tends a small sapling inside. Photorealistic wide shot.
 
-Seed **1463**
+Seed **1473**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Guarded treasure · GenFirst · 512 × 512](16-story/16-story-3-genfirst.png)](16-story/16-story-3-genfirst.png) | [![Guarded treasure · SeFi Turbo · 1024 × 1024](16-story/16-story-3-sefi-1024.png)](16-story/16-story-3-sefi-1024.png) |
+| [![Moon greenhouse · GenFirst · 512 × 512](17-worlds/17-worlds-3-genfirst.png)](17-worlds/17-worlds-3-genfirst.png) | [![Moon greenhouse · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-3-sefi-1024.png)](17-worlds/17-worlds-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -35,7 +35,7 @@ Seed **1463**
 | [Spatial instructions](14-space/README.md) | 3 / 5 |
 | [Kitchens and food](15-food/README.md) | 3 / 5 |
 | [A story in one frame](16-story/README.md) | 3 / 5 |
-| [Imagined worlds](17-worlds/README.md) | 2 / 5 |
+| [Imagined worlds](17-worlds/README.md) | 3 / 5 |
 | [Framing and optics](18-lenses/README.md) | 2 / 5 |
 | [Complex scenes](19-constraints/README.md) | 2 / 5 |
 
