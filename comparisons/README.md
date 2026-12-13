@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**60 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**61 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Moon greenhouse](17-worlds/README.md)
+## Latest comparison · [Telephoto layers](18-lenses/README.md)
 
-> A clear glass greenhouse filled with orange trees on the gray surface of the moon, Earth visible in the black sky. A lone astronaut tends a small sapling inside. Photorealistic wide shot.
+> A lone hiker in a red jacket on the nearest mountain ridge. Many layers of distant blue mountains appear stacked behind the hiker in a compressed telephoto landscape photograph.
 
-Seed **1473**
+Seed **1483**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Moon greenhouse · GenFirst · 512 × 512](17-worlds/17-worlds-3-genfirst.png)](17-worlds/17-worlds-3-genfirst.png) | [![Moon greenhouse · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-3-sefi-1024.png)](17-worlds/17-worlds-3-sefi-1024.png) |
+| [![Telephoto layers · GenFirst · 512 × 512](18-lenses/18-lenses-3-genfirst.png)](18-lenses/18-lenses-3-genfirst.png) | [![Telephoto layers · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-3-sefi-1024.png)](18-lenses/18-lenses-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -36,7 +36,7 @@ Seed **1473**
 | [Kitchens and food](15-food/README.md) | 3 / 5 |
 | [A story in one frame](16-story/README.md) | 3 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 3 / 5 |
-| [Framing and optics](18-lenses/README.md) | 2 / 5 |
+| [Framing and optics](18-lenses/README.md) | 3 / 5 |
 | [Complex scenes](19-constraints/README.md) | 2 / 5 |
 
 ## How to read the results

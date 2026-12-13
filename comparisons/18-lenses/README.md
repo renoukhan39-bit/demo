@@ -25,3 +25,13 @@ Seed **1482**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Fisheye library · GenFirst · 512 × 512](18-lenses-2-genfirst.png)](18-lenses-2-genfirst.png) | [![Fisheye library · SeFi Turbo · 1024 × 1024](18-lenses-2-sefi-1024.png)](18-lenses-2-sefi-1024.png) |
+
+## Telephoto layers
+
+> A lone hiker in a red jacket on the nearest mountain ridge. Many layers of distant blue mountains appear stacked behind the hiker in a compressed telephoto landscape photograph.
+
+Seed **1483**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Telephoto layers · GenFirst · 512 × 512](18-lenses-3-genfirst.png)](18-lenses-3-genfirst.png) | [![Telephoto layers · SeFi Turbo · 1024 × 1024](18-lenses-3-sefi-1024.png)](18-lenses-3-sefi-1024.png) |
