@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**4 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**5 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Autumn lake · seed 7](00-first-look/README.md)
+## Latest comparison · [The fruit plate](03-count/README.md)
 
-> An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.
+> A top-down photograph of a white circular plate holding exactly three red strawberries and two green pears. All five fruits are separate and visible against a navy tablecloth.
 
-Seed **7**
+Seed **1331**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Autumn lake · seed 7 · GenFirst · 512 × 512](00-first-look/deer-seven-genfirst.png)](00-first-look/deer-seven-genfirst.png) | [![Autumn lake · seed 7 · SeFi Turbo · 1024 × 1024](00-first-look/deer-seven-sefi-1024.png)](00-first-look/deer-seven-sefi-1024.png) |
+| [![The fruit plate · GenFirst · 512 × 512](03-count/03-count-1-genfirst.png)](03-count/03-count-1-genfirst.png) | [![The fruit plate · SeFi Turbo · 1024 × 1024](03-count/03-count-1-sefi-1024.png)](03-count/03-count-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -21,7 +21,7 @@ Seed **7**
 | [First comparisons](00-first-look/README.md) | 2 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 1 / 5 |
 | [Close encounters](02-wildlife/README.md) | 1 / 5 |
-| Count and color | 0 / 5 |
+| [Count and color](03-count/README.md) | 1 / 5 |
 | Light after dark | 0 / 5 |
 | People at work | 0 / 5 |
 | Signs and lettering | 0 / 5 |
