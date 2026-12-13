@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**18 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**19 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Watercolor](13-medium/README.md)
+## Latest comparison · [Tea for two](14-space/README.md)
 
-> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Transparent watercolor on rough ivory paper, loose washes, soft edges and pigment blooms.
+> A red ceramic teapot on the left and two small green matcha cups on the right, sitting on a woven bamboo mat. Straight-on studio photograph against a beige wall.
 
-Seed **1430**
+Seed **1441**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Watercolor · GenFirst · 512 × 512](13-medium/13-medium-1-genfirst.png)](13-medium/13-medium-1-genfirst.png) | [![Watercolor · SeFi Turbo · 1024 × 1024](13-medium/13-medium-1-sefi-1024.png)](13-medium/13-medium-1-sefi-1024.png) |
+| [![Tea for two · GenFirst · 512 × 512](14-space/14-space-1-genfirst.png)](14-space/14-space-1-genfirst.png) | [![Tea for two · SeFi Turbo · 1024 × 1024](14-space/14-space-1-sefi-1024.png)](14-space/14-space-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -32,7 +32,7 @@ Seed **1430**
 | [Faces and expression](11-portraits/README.md) | 1 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 1 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 1 / 5 |
-| Spatial instructions | 0 / 5 |
+| [Spatial instructions](14-space/README.md) | 1 / 5 |
 | Kitchens and food | 0 / 5 |
 | A story in one frame | 0 / 5 |
 | Imagined worlds | 0 / 5 |
