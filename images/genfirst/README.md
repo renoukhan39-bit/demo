@@ -22,9 +22,9 @@ Seed 43
 
 > An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.
 
-Seed 44
-
-[![Deer at the lake](deer-at-the-lake.png)](deer-at-the-lake.png)
+| Seed 44 | Seed 7 |
+| --- | --- |
+| [![Deer at the lake, seed 44](deer-at-the-lake.png)](deer-at-the-lake.png) | [![Deer at the lake, seed 7](deer-at-the-lake-7.png)](deer-at-the-lake-7.png) |
 
 ## Model and license
 
