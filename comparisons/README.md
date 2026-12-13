@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**46 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**47 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Three kites](03-count/README.md)
+## Latest comparison · [Night train](04-night/README.md)
 
-> A photograph of exactly three diamond-shaped kites flying high in a clear blue sky. One red kite is above two smaller yellow kites. Each kite has a long thin ribbon tail.
+> Long-exposure photograph from a footbridge above a railway junction at night. Parallel red and white light trails curve below, stationary track signals remain sharply defined in the mist.
 
-Seed **1333**
+Seed **1343**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Three kites · GenFirst · 512 × 512](03-count/03-count-3-genfirst.png)](03-count/03-count-3-genfirst.png) | [![Three kites · SeFi Turbo · 1024 × 1024](03-count/03-count-3-sefi-1024.png)](03-count/03-count-3-sefi-1024.png) |
+| [![Night train · GenFirst · 512 × 512](04-night/04-night-3-genfirst.png)](04-night/04-night-3-genfirst.png) | [![Night train · SeFi Turbo · 1024 × 1024](04-night/04-night-3-sefi-1024.png)](04-night/04-night-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -22,7 +22,7 @@ Seed **1333**
 | [Five views of Jaipur](01-camera/README.md) | 3 / 5 |
 | [Close encounters](02-wildlife/README.md) | 3 / 5 |
 | [Count and color](03-count/README.md) | 3 / 5 |
-| [Light after dark](04-night/README.md) | 2 / 5 |
+| [Light after dark](04-night/README.md) | 3 / 5 |
 | [People at work](05-people/README.md) | 2 / 5 |
 | [Signs and lettering](06-text/README.md) | 2 / 5 |
 | [Macro and miniature](07-scale/README.md) | 2 / 5 |

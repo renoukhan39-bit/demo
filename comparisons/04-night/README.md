@@ -25,3 +25,13 @@ Seed **1342**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Lanterns on the lake · GenFirst · 512 × 512](04-night-2-genfirst.png)](04-night-2-genfirst.png) | [![Lanterns on the lake · SeFi Turbo · 1024 × 1024](04-night-2-sefi-1024.png)](04-night-2-sefi-1024.png) |
+
+## Night train
+
+> Long-exposure photograph from a footbridge above a railway junction at night. Parallel red and white light trails curve below, stationary track signals remain sharply defined in the mist.
+
+Seed **1343**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Night train · GenFirst · 512 × 512](04-night-3-genfirst.png)](04-night-3-genfirst.png) | [![Night train · SeFi Turbo · 1024 × 1024](04-night-3-sefi-1024.png)](04-night-3-sefi-1024.png) |
