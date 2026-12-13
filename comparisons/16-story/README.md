@@ -1,0 +1,17 @@
+[All comparisons](../README.md)
+
+# A story in one frame
+
+Look for a clear relationship between the characters, a readable action and a setting that supports the story.
+
+Select an image to open the original PNG.
+
+## Missed connection
+
+> A woman in a yellow raincoat stands on a railway platform with an unopened letter as the last blue carriage disappears into the fog. Wide cinematic still with empty space ahead of her.
+
+Seed **1461**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Missed connection · GenFirst · 512 × 512](16-story-1-genfirst.png)](16-story-1-genfirst.png) | [![Missed connection · SeFi Turbo · 1024 × 1024](16-story-1-sefi-1024.png)](16-story-1-sefi-1024.png) |
