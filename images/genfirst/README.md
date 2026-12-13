@@ -1,5 +1,7 @@
 # GenFirst at 512 × 512
 
+[Open the latest GenFirst and SeFi comparisons](../../comparisons/README.md) to see new images as they finish. The five original samples are below.
+
 These images were generated locally with [ByteDance-Seed GenFirst](https://huggingface.co/ByteDance-Seed/GenFirst/tree/5a2fdd943c444e2b019cab922e0391bf8f9163c3/text-to-image/variant-a), MMDiT-XL/2 Variant A. Each image uses the original prompt, 50 Euler steps and guidance 7.0 over the interval [0.35, 1.0]. Select an image to open the original PNG.
 
 ## Mug and lemons

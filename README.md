@@ -1,8 +1,18 @@
 # Music and image gallery
 
+## Jab Tak Hai Dam Mein Dam
+
+**जब तक है दम में दम · Hindi folk rock · Version 2 · 5:08**
+
+[Play or download the MP3](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v2.mp3) · [Download the lossless FLAC](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v2.flac) · [Original version and all songs](music/README.md)
+
+## Latest image comparisons
+
 [Compare GenFirst and SeFi-Image across 100 prompts and seeds](comparisons/README.md)
 
-## GenFirst image tests
+The comparison gallery shows the latest pair and completion count. Browse [Jaipur](comparisons/01-camera/README.md), [wildlife](comparisons/02-wildlife/README.md) or [signs and lettering](comparisons/06-text/README.md) to see both models side by side.
+
+## Original GenFirst image tests
 
 [View the original PNGs, prompts and seeds](images/genfirst/README.md)
 
