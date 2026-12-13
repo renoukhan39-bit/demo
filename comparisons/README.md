@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**85 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**86 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Lightning over the sea](04-night/README.md)
+## Latest comparison · [Flower market](05-people/README.md)
 
-> A tiny white lighthouse on black rocks in a night storm. A single fork of lightning lights up the clouds behind it while the lighthouse projects a narrow golden beam through rain.
+> Two adult florists passing a long orange marigold garland between them over a stall piled with white jasmine. Candid waist-level photograph in the morning sun.
 
-Seed **1345**
+Seed **1355**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Lightning over the sea · GenFirst · 512 × 512](04-night/04-night-5-genfirst.png)](04-night/04-night-5-genfirst.png) | [![Lightning over the sea · SeFi Turbo · 1024 × 1024](04-night/04-night-5-sefi-1024.png)](04-night/04-night-5-sefi-1024.png) |
+| [![Flower market · GenFirst · 512 × 512](05-people/05-people-5-genfirst.png)](05-people/05-people-5-genfirst.png) | [![Flower market · SeFi Turbo · 1024 × 1024](05-people/05-people-5-sefi-1024.png)](05-people/05-people-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -23,7 +23,7 @@ Seed **1345**
 | [Close encounters](02-wildlife/README.md) | 5 / 5 |
 | [Count and color](03-count/README.md) | 5 / 5 |
 | [Light after dark](04-night/README.md) | 5 / 5 |
-| [People at work](05-people/README.md) | 4 / 5 |
+| [People at work](05-people/README.md) | 5 / 5 |
 | [Signs and lettering](06-text/README.md) | 4 / 5 |
 | [Macro and miniature](07-scale/README.md) | 4 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 4 / 5 |

@@ -45,3 +45,13 @@ Seed **1354**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Bread dough · GenFirst · 512 × 512](05-people-4-genfirst.png)](05-people-4-genfirst.png) | [![Bread dough · SeFi Turbo · 1024 × 1024](05-people-4-sefi-1024.png)](05-people-4-sefi-1024.png) |
+
+## Flower market
+
+> Two adult florists passing a long orange marigold garland between them over a stall piled with white jasmine. Candid waist-level photograph in the morning sun.
+
+Seed **1355**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Flower market · GenFirst · 512 × 512](05-people-5-genfirst.png)](05-people-5-genfirst.png) | [![Flower market · SeFi Turbo · 1024 × 1024](05-people-5-sefi-1024.png)](05-people-5-sefi-1024.png) |
