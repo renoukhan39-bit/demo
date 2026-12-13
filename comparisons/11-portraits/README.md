@@ -35,3 +35,13 @@ Seed **1413**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![The mechanic · GenFirst · 512 × 512](11-portraits-3-genfirst.png)](11-portraits-3-genfirst.png) | [![The mechanic · SeFi Turbo · 1024 × 1024](11-portraits-3-sefi-1024.png)](11-portraits-3-sefi-1024.png) |
+
+## Quiet determination
+
+> A black-and-white close-up of an adult marathon runner just after finishing a race, eyes closed, sweat on the forehead, a small relieved smile. Shallow depth of field, soft overcast light.
+
+Seed **1414**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Quiet determination · GenFirst · 512 × 512](11-portraits-4-genfirst.png)](11-portraits-4-genfirst.png) | [![Quiet determination · SeFi Turbo · 1024 × 1024](11-portraits-4-sefi-1024.png)](11-portraits-4-sefi-1024.png) |

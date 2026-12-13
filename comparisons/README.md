@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**72 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**73 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Courtyard framed](10-architecture/README.md)
+## Latest comparison · [Quiet determination](11-portraits/README.md)
 
-> View through a carved wooden doorway into a sunlit courtyard with a small fountain. A second arch frames a distant flowering tree. Deep shadows in the foreground, bright plaster walls.
+> A black-and-white close-up of an adult marathon runner just after finishing a race, eyes closed, sweat on the forehead, a small relieved smile. Shallow depth of field, soft overcast light.
 
-Seed **1404**
+Seed **1414**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Courtyard framed · GenFirst · 512 × 512](10-architecture/10-architecture-4-genfirst.png)](10-architecture/10-architecture-4-genfirst.png) | [![Courtyard framed · SeFi Turbo · 1024 × 1024](10-architecture/10-architecture-4-sefi-1024.png)](10-architecture/10-architecture-4-sefi-1024.png) |
+| [![Quiet determination · GenFirst · 512 × 512](11-portraits/11-portraits-4-genfirst.png)](11-portraits/11-portraits-4-genfirst.png) | [![Quiet determination · SeFi Turbo · 1024 × 1024](11-portraits/11-portraits-4-sefi-1024.png)](11-portraits/11-portraits-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -29,7 +29,7 @@ Seed **1404**
 | [Glass, metal and mirrors](08-materials/README.md) | 4 / 5 |
 | [Motion and timing](09-action/README.md) | 4 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 4 / 5 |
-| [Faces and expression](11-portraits/README.md) | 3 / 5 |
+| [Faces and expression](11-portraits/README.md) | 4 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 3 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 3 / 5 |
 | [Spatial instructions](14-space/README.md) | 3 / 5 |
