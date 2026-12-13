@@ -25,3 +25,13 @@ Seed **1332**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Rain boots · GenFirst · 512 × 512](03-count-2-genfirst.png)](03-count-2-genfirst.png) | [![Rain boots · SeFi Turbo · 1024 × 1024](03-count-2-sefi-1024.png)](03-count-2-sefi-1024.png) |
+
+## Three kites
+
+> A photograph of exactly three diamond-shaped kites flying high in a clear blue sky. One red kite is above two smaller yellow kites. Each kite has a long thin ribbon tail.
+
+Seed **1333**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Three kites · GenFirst · 512 × 512](03-count-3-genfirst.png)](03-count-3-genfirst.png) | [![Three kites · SeFi Turbo · 1024 × 1024](03-count-3-sefi-1024.png)](03-count-3-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**45 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**46 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Snow leopard](02-wildlife/README.md)
+## Latest comparison · [Three kites](03-count/README.md)
 
-> A distant snow leopard standing on a snow-covered rocky ledge in the Himalayas. Its long tail curves downward. Compressed telephoto view through fine blowing snow, pale overcast light.
+> A photograph of exactly three diamond-shaped kites flying high in a clear blue sky. One red kite is above two smaller yellow kites. Each kite has a long thin ribbon tail.
 
-Seed **1323**
+Seed **1333**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Snow leopard · GenFirst · 512 × 512](02-wildlife/02-wildlife-3-genfirst.png)](02-wildlife/02-wildlife-3-genfirst.png) | [![Snow leopard · SeFi Turbo · 1024 × 1024](02-wildlife/02-wildlife-3-sefi-1024.png)](02-wildlife/02-wildlife-3-sefi-1024.png) |
+| [![Three kites · GenFirst · 512 × 512](03-count/03-count-3-genfirst.png)](03-count/03-count-3-genfirst.png) | [![Three kites · SeFi Turbo · 1024 × 1024](03-count/03-count-3-sefi-1024.png)](03-count/03-count-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -21,7 +21,7 @@ Seed **1323**
 | [First comparisons](00-first-look/README.md) | 5 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 3 / 5 |
 | [Close encounters](02-wildlife/README.md) | 3 / 5 |
-| [Count and color](03-count/README.md) | 2 / 5 |
+| [Count and color](03-count/README.md) | 3 / 5 |
 | [Light after dark](04-night/README.md) | 2 / 5 |
 | [People at work](05-people/README.md) | 2 / 5 |
 | [Signs and lettering](06-text/README.md) | 2 / 5 |
