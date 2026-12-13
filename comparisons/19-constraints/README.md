@@ -45,3 +45,13 @@ Seed **1494**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Mountain campsite · GenFirst · 512 × 512](19-constraints-4-genfirst.png)](19-constraints-4-genfirst.png) | [![Mountain campsite · SeFi Turbo · 1024 × 1024](19-constraints-4-sefi-1024.png)](19-constraints-4-sefi-1024.png) |
+
+## The illustrator
+
+> Overhead photograph of an open sketchbook showing a drawing of a green parrot. A real green parrot perches on the top edge of the book. A yellow pencil lies across the blank left page.
+
+Seed **1495**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![The illustrator · GenFirst · 512 × 512](19-constraints-5-genfirst.png)](19-constraints-5-genfirst.png) | [![The illustrator · SeFi Turbo · 1024 × 1024](19-constraints-5-sefi-1024.png)](19-constraints-5-sefi-1024.png) |

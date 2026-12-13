@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**99 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**100 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Inside the fridge](18-lenses/README.md)
+## Latest comparison · [The illustrator](19-constraints/README.md)
 
-> View from inside an open refrigerator looking outward at a surprised adult cook in a yellow apron. Glass jars and a carton of milk frame the foreground on both sides.
+> Overhead photograph of an open sketchbook showing a drawing of a green parrot. A real green parrot perches on the top edge of the book. A yellow pencil lies across the blank left page.
 
-Seed **1485**
+Seed **1495**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Inside the fridge · GenFirst · 512 × 512](18-lenses/18-lenses-5-genfirst.png)](18-lenses/18-lenses-5-genfirst.png) | [![Inside the fridge · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-5-sefi-1024.png)](18-lenses/18-lenses-5-sefi-1024.png) |
+| [![The illustrator · GenFirst · 512 × 512](19-constraints/19-constraints-5-genfirst.png)](19-constraints/19-constraints-5-genfirst.png) | [![The illustrator · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-5-sefi-1024.png)](19-constraints/19-constraints-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -37,7 +37,7 @@ Seed **1485**
 | [A story in one frame](16-story/README.md) | 5 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 5 / 5 |
 | [Framing and optics](18-lenses/README.md) | 5 / 5 |
-| [Complex scenes](19-constraints/README.md) | 4 / 5 |
+| [Complex scenes](19-constraints/README.md) | 5 / 5 |
 
 ## How to read the results
 
