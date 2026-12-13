@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**8 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**9 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Chai in the rain](04-night/README.md)
+## Latest comparison · [The potter](05-people/README.md)
 
-> A cinematic photograph from inside a tiny Mumbai tea stall during a midnight downpour, steam rising from a brass kettle, a single bare amber bulb overhead, cyan bus headlights on wet asphalt outside.
+> Over-the-shoulder photograph of an adult potter shaping a tall wet clay vase on a spinning wheel. Both hands cradle the rim, wet clay on the fingertips, soft daylight from a side window.
 
-Seed **1341**
+Seed **1351**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Chai in the rain · GenFirst · 512 × 512](04-night/04-night-1-genfirst.png)](04-night/04-night-1-genfirst.png) | [![Chai in the rain · SeFi Turbo · 1024 × 1024](04-night/04-night-1-sefi-1024.png)](04-night/04-night-1-sefi-1024.png) |
+| [![The potter · GenFirst · 512 × 512](05-people/05-people-1-genfirst.png)](05-people/05-people-1-genfirst.png) | [![The potter · SeFi Turbo · 1024 × 1024](05-people/05-people-1-sefi-1024.png)](05-people/05-people-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -23,7 +23,7 @@ Seed **1341**
 | [Close encounters](02-wildlife/README.md) | 1 / 5 |
 | [Count and color](03-count/README.md) | 1 / 5 |
 | [Light after dark](04-night/README.md) | 1 / 5 |
-| People at work | 0 / 5 |
+| [People at work](05-people/README.md) | 1 / 5 |
 | Signs and lettering | 0 / 5 |
 | Macro and miniature | 0 / 5 |
 | Glass, metal and mirrors | 0 / 5 |
