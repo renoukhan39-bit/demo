@@ -15,3 +15,13 @@ Seed **1411**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![A shared joke · GenFirst · 512 × 512](11-portraits-1-genfirst.png)](11-portraits-1-genfirst.png) | [![A shared joke · SeFi Turbo · 1024 × 1024](11-portraits-1-sefi-1024.png)](11-portraits-1-sefi-1024.png) |
+
+## Window seat
+
+> A profile portrait of an adult Indian woman seated beside a train window, looking out thoughtfully. Soft side light, a faint reflection of her face on the glass, green fields outside.
+
+Seed **1412**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Window seat · GenFirst · 512 × 512](11-portraits-2-genfirst.png)](11-portraits-2-genfirst.png) | [![Window seat · SeFi Turbo · 1024 × 1024](11-portraits-2-sefi-1024.png)](11-portraits-2-sefi-1024.png) |

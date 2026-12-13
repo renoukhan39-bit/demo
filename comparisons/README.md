@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**34 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**35 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Staircase spiral](10-architecture/README.md)
+## Latest comparison · [Window seat](11-portraits/README.md)
 
-> Looking straight up through the center of a spiral staircase in an old library. Dark wooden railings coil toward a circular stained-glass skylight. Wide-angle architectural photograph.
+> A profile portrait of an adult Indian woman seated beside a train window, looking out thoughtfully. Soft side light, a faint reflection of her face on the glass, green fields outside.
 
-Seed **1402**
+Seed **1412**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Staircase spiral · GenFirst · 512 × 512](10-architecture/10-architecture-2-genfirst.png)](10-architecture/10-architecture-2-genfirst.png) | [![Staircase spiral · SeFi Turbo · 1024 × 1024](10-architecture/10-architecture-2-sefi-1024.png)](10-architecture/10-architecture-2-sefi-1024.png) |
+| [![Window seat · GenFirst · 512 × 512](11-portraits/11-portraits-2-genfirst.png)](11-portraits/11-portraits-2-genfirst.png) | [![Window seat · SeFi Turbo · 1024 × 1024](11-portraits/11-portraits-2-sefi-1024.png)](11-portraits/11-portraits-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -29,7 +29,7 @@ Seed **1402**
 | [Glass, metal and mirrors](08-materials/README.md) | 2 / 5 |
 | [Motion and timing](09-action/README.md) | 2 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 2 / 5 |
-| [Faces and expression](11-portraits/README.md) | 1 / 5 |
+| [Faces and expression](11-portraits/README.md) | 2 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 1 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 1 / 5 |
 | [Spatial instructions](14-space/README.md) | 1 / 5 |
