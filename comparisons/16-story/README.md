@@ -25,3 +25,13 @@ Seed **1462**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![The reunion · GenFirst · 512 × 512](16-story-2-genfirst.png)](16-story-2-genfirst.png) | [![The reunion · SeFi Turbo · 1024 × 1024](16-story-2-sefi-1024.png)](16-story-2-sefi-1024.png) |
+
+## Guarded treasure
+
+> A golden retriever sitting proudly beside a muddy garden hole with a single clean red shoe in its mouth. A matching shoe lies on the garden path. Warm comic photograph.
+
+Seed **1463**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Guarded treasure · GenFirst · 512 × 512](16-story-3-genfirst.png)](16-story-3-genfirst.png) | [![Guarded treasure · SeFi Turbo · 1024 × 1024](16-story-3-sefi-1024.png)](16-story-3-sefi-1024.png) |

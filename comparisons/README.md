@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**58 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**59 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Tea pour](15-food/README.md)
+## Latest comparison · [Guarded treasure](16-story/README.md)
 
-> A close photograph of a long smooth stream of milky tea pouring from a dented brass kettle into a small clay cup. Dusty rose wall and a blurred market stall in the background.
+> A golden retriever sitting proudly beside a muddy garden hole with a single clean red shoe in its mouth. A matching shoe lies on the garden path. Warm comic photograph.
 
-Seed **1453**
+Seed **1463**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Tea pour · GenFirst · 512 × 512](15-food/15-food-3-genfirst.png)](15-food/15-food-3-genfirst.png) | [![Tea pour · SeFi Turbo · 1024 × 1024](15-food/15-food-3-sefi-1024.png)](15-food/15-food-3-sefi-1024.png) |
+| [![Guarded treasure · GenFirst · 512 × 512](16-story/16-story-3-genfirst.png)](16-story/16-story-3-genfirst.png) | [![Guarded treasure · SeFi Turbo · 1024 × 1024](16-story/16-story-3-sefi-1024.png)](16-story/16-story-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -34,7 +34,7 @@ Seed **1453**
 | [One subject, five art materials](13-medium/README.md) | 3 / 5 |
 | [Spatial instructions](14-space/README.md) | 3 / 5 |
 | [Kitchens and food](15-food/README.md) | 3 / 5 |
-| [A story in one frame](16-story/README.md) | 2 / 5 |
+| [A story in one frame](16-story/README.md) | 3 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 2 / 5 |
 | [Framing and optics](18-lenses/README.md) | 2 / 5 |
 | [Complex scenes](19-constraints/README.md) | 2 / 5 |
