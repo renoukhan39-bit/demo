@@ -15,3 +15,13 @@ Seed **1481**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Through a keyhole · GenFirst · 512 × 512](18-lenses-1-genfirst.png)](18-lenses-1-genfirst.png) | [![Through a keyhole · SeFi Turbo · 1024 × 1024](18-lenses-1-sefi-1024.png)](18-lenses-1-sefi-1024.png) |
+
+## Fisheye library
+
+> Extreme fisheye view inside a circular library, curving bookshelves wrapping around the edges of the frame. A round globe stands in the exact center, directly below a chandelier.
+
+Seed **1482**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Fisheye library · GenFirst · 512 × 512](18-lenses-2-genfirst.png)](18-lenses-2-genfirst.png) | [![Fisheye library · SeFi Turbo · 1024 × 1024](18-lenses-2-sefi-1024.png)](18-lenses-2-sefi-1024.png) |

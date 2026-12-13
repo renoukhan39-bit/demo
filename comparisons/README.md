@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**41 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**42 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Cloud harbor](17-worlds/README.md)
+## Latest comparison · [Fisheye library](18-lenses/README.md)
 
-> Wooden sailing ships docked at a harbor on the edge of a floating island, waterfalls dissolving into clouds far below. Wide fantasy landscape painting with tiny sailors for scale.
+> Extreme fisheye view inside a circular library, curving bookshelves wrapping around the edges of the frame. A round globe stands in the exact center, directly below a chandelier.
 
-Seed **1472**
+Seed **1482**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Cloud harbor · GenFirst · 512 × 512](17-worlds/17-worlds-2-genfirst.png)](17-worlds/17-worlds-2-genfirst.png) | [![Cloud harbor · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-2-sefi-1024.png)](17-worlds/17-worlds-2-sefi-1024.png) |
+| [![Fisheye library · GenFirst · 512 × 512](18-lenses/18-lenses-2-genfirst.png)](18-lenses/18-lenses-2-genfirst.png) | [![Fisheye library · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-2-sefi-1024.png)](18-lenses/18-lenses-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -36,7 +36,7 @@ Seed **1472**
 | [Kitchens and food](15-food/README.md) | 2 / 5 |
 | [A story in one frame](16-story/README.md) | 2 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 2 / 5 |
-| [Framing and optics](18-lenses/README.md) | 1 / 5 |
+| [Framing and optics](18-lenses/README.md) | 2 / 5 |
 | [Complex scenes](19-constraints/README.md) | 1 / 5 |
 
 ## How to read the results
