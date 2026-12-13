@@ -40,9 +40,9 @@ Check the handle, two lemons and left-to-right placement.
 
 Seed **42**
 
-| GenFirst · 512 × 512 | SeFi Turbo · 512 × 512 |
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Red mug · seed 42 · GenFirst · 512 × 512](mug-forty-two-genfirst.png)](mug-forty-two-genfirst.png) | [![Red mug · seed 42 · SeFi Turbo · 512 × 512](mug-forty-two-sefi-512.png)](mug-forty-two-sefi-512.png) |
+| [![Red mug · seed 42 · GenFirst · 512 × 512](mug-forty-two-genfirst.png)](mug-forty-two-genfirst.png) | [![Red mug · seed 42 · SeFi Turbo · 1024 × 1024](mug-forty-two-sefi-1024.png)](mug-forty-two-sefi-1024.png) |
 
 ## Autumn lake · seed 44
 
