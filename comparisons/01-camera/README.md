@@ -15,3 +15,13 @@ Seed **1310**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Puddle level · GenFirst · 512 × 512](01-camera-1-genfirst.png)](01-camera-1-genfirst.png) | [![Puddle level · SeFi Turbo · 1024 × 1024](01-camera-1-sefi-1024.png)](01-camera-1-sefi-1024.png) |
+
+## Straight down
+
+> A vertical overhead drone photograph looking straight down at a yellow auto rickshaw beside a turquoise shop shutter on a pink street in Jaipur. Its rectangular roof and long shadow are clearly visible.
+
+Seed **1310**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Straight down · GenFirst · 512 × 512](01-camera-2-genfirst.png)](01-camera-2-genfirst.png) | [![Straight down · SeFi Turbo · 1024 × 1024](01-camera-2-sefi-1024.png)](01-camera-2-sefi-1024.png) |

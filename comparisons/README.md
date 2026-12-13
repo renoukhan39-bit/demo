@@ -1,25 +1,25 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**24 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**25 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Market crossing](19-constraints/README.md)
+## Latest comparison · [Straight down](01-camera/README.md)
 
-> A high-angle photograph of a busy Indian flower market, a blue bicycle leaning against a yellow cart full of orange marigolds, a white dog asleep in the cart's shadow, pink umbrellas in the distance.
+> A vertical overhead drone photograph looking straight down at a yellow auto rickshaw beside a turquoise shop shutter on a pink street in Jaipur. Its rectangular roof and long shadow are clearly visible.
 
-Seed **1491**
+Seed **1310**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Market crossing · GenFirst · 512 × 512](19-constraints/19-constraints-1-genfirst.png)](19-constraints/19-constraints-1-genfirst.png) | [![Market crossing · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-1-sefi-1024.png)](19-constraints/19-constraints-1-sefi-1024.png) |
+| [![Straight down · GenFirst · 512 × 512](01-camera/01-camera-2-genfirst.png)](01-camera/01-camera-2-genfirst.png) | [![Straight down · SeFi Turbo · 1024 × 1024](01-camera/01-camera-2-sefi-1024.png)](01-camera/01-camera-2-sefi-1024.png) |
 
 ## Browse by subject
 
 | Collection | Default-size pairs |
 | --- | ---: |
 | [First comparisons](00-first-look/README.md) | 5 / 5 |
-| [Five views of Jaipur](01-camera/README.md) | 1 / 5 |
+| [Five views of Jaipur](01-camera/README.md) | 2 / 5 |
 | [Close encounters](02-wildlife/README.md) | 1 / 5 |
 | [Count and color](03-count/README.md) | 1 / 5 |
 | [Light after dark](04-night/README.md) | 1 / 5 |
