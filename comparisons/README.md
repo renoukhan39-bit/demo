@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**31 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**32 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Bee in flight](07-scale/README.md)
+## Latest comparison · [Glass prism](08-materials/README.md)
 
-> A honeybee hovering beside a purple lavender flower, side view through a macro lens. Tiny pollen grains on its legs and translucent wings catching the morning sun.
+> A triangular glass prism on a white desk splitting a narrow beam of sunlight into a band of rainbow colors on the wall. Clean side view, sharp caustics and subtle shadows.
 
-Seed **1372**
+Seed **1382**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Bee in flight · GenFirst · 512 × 512](07-scale/07-scale-2-genfirst.png)](07-scale/07-scale-2-genfirst.png) | [![Bee in flight · SeFi Turbo · 1024 × 1024](07-scale/07-scale-2-sefi-1024.png)](07-scale/07-scale-2-sefi-1024.png) |
+| [![Glass prism · GenFirst · 512 × 512](08-materials/08-materials-2-genfirst.png)](08-materials/08-materials-2-genfirst.png) | [![Glass prism · SeFi Turbo · 1024 × 1024](08-materials/08-materials-2-sefi-1024.png)](08-materials/08-materials-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -26,7 +26,7 @@ Seed **1372**
 | [People at work](05-people/README.md) | 2 / 5 |
 | [Signs and lettering](06-text/README.md) | 2 / 5 |
 | [Macro and miniature](07-scale/README.md) | 2 / 5 |
-| [Glass, metal and mirrors](08-materials/README.md) | 1 / 5 |
+| [Glass, metal and mirrors](08-materials/README.md) | 2 / 5 |
 | [Motion and timing](09-action/README.md) | 1 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 1 / 5 |
 | [Faces and expression](11-portraits/README.md) | 1 / 5 |
