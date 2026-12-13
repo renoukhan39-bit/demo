@@ -43,3 +43,15 @@ Seed **42**
 | GenFirst · 512 × 512 | SeFi Turbo · 512 × 512 |
 | --- | --- |
 | [![Red mug · seed 42 · GenFirst · 512 × 512](mug-forty-two-genfirst.png)](mug-forty-two-genfirst.png) | [![Red mug · seed 42 · SeFi Turbo · 512 × 512](mug-forty-two-sefi-512.png)](mug-forty-two-sefi-512.png) |
+
+## Autumn lake · seed 44
+
+Keep the prompt fixed and see whether the deer count holds.
+
+> An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.
+
+Seed **44**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 512 × 512 |
+| --- | --- |
+| [![Autumn lake · seed 44 · GenFirst · 512 × 512](deer-forty-four-genfirst.png)](deer-forty-four-genfirst.png) | [![Autumn lake · seed 44 · SeFi Turbo · 512 × 512](deer-forty-four-sefi-512.png)](deer-forty-four-sefi-512.png) |
