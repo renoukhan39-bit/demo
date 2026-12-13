@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**39 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**40 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Sizzling wok](15-food/README.md)
+## Latest comparison · [The reunion](16-story/README.md)
 
-> Street food at night, seen just over the rim of a hot wok. An adult chef tosses noodles and sliced red peppers through a burst of steam, warm light from below.
+> Two adult brothers hugging outside a tiny rural bus station. A worn suitcase has fallen over beside them, an old bus receding into the distance. Candid documentary photograph.
 
-Seed **1452**
+Seed **1462**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Sizzling wok · GenFirst · 512 × 512](15-food/15-food-2-genfirst.png)](15-food/15-food-2-genfirst.png) | [![Sizzling wok · SeFi Turbo · 1024 × 1024](15-food/15-food-2-sefi-1024.png)](15-food/15-food-2-sefi-1024.png) |
+| [![The reunion · GenFirst · 512 × 512](16-story/16-story-2-genfirst.png)](16-story/16-story-2-genfirst.png) | [![The reunion · SeFi Turbo · 1024 × 1024](16-story/16-story-2-sefi-1024.png)](16-story/16-story-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -34,7 +34,7 @@ Seed **1452**
 | [One subject, five art materials](13-medium/README.md) | 2 / 5 |
 | [Spatial instructions](14-space/README.md) | 2 / 5 |
 | [Kitchens and food](15-food/README.md) | 2 / 5 |
-| [A story in one frame](16-story/README.md) | 1 / 5 |
+| [A story in one frame](16-story/README.md) | 2 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 1 / 5 |
 | [Framing and optics](18-lenses/README.md) | 1 / 5 |
 | [Complex scenes](19-constraints/README.md) | 1 / 5 |

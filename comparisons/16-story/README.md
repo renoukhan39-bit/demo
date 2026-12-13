@@ -15,3 +15,13 @@ Seed **1461**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Missed connection · GenFirst · 512 × 512](16-story-1-genfirst.png)](16-story-1-genfirst.png) | [![Missed connection · SeFi Turbo · 1024 × 1024](16-story-1-sefi-1024.png)](16-story-1-sefi-1024.png) |
+
+## The reunion
+
+> Two adult brothers hugging outside a tiny rural bus station. A worn suitcase has fallen over beside them, an old bus receding into the distance. Candid documentary photograph.
+
+Seed **1462**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![The reunion · GenFirst · 512 × 512](16-story-2-genfirst.png)](16-story-2-genfirst.png) | [![The reunion · SeFi Turbo · 1024 × 1024](16-story-2-sefi-1024.png)](16-story-2-sefi-1024.png) |
