@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**28 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**29 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Lanterns on the lake](04-night/README.md)
+## Latest comparison · [Repair bench](05-people/README.md)
 
-> At blue hour, a wooden canoe carrying a single glowing paper lantern drifts across a dark mountain lake. A long golden reflection leads toward the camera. Photographed from a low dock.
+> Macro photograph of a watchmaker's hands placing a tiny brass gear into an open mechanical watch with fine tweezers. Felt work surface, sharply focused watch mechanism, soft amber task light.
 
-Seed **1342**
+Seed **1352**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Lanterns on the lake · GenFirst · 512 × 512](04-night/04-night-2-genfirst.png)](04-night/04-night-2-genfirst.png) | [![Lanterns on the lake · SeFi Turbo · 1024 × 1024](04-night/04-night-2-sefi-1024.png)](04-night/04-night-2-sefi-1024.png) |
+| [![Repair bench · GenFirst · 512 × 512](05-people/05-people-2-genfirst.png)](05-people/05-people-2-genfirst.png) | [![Repair bench · SeFi Turbo · 1024 × 1024](05-people/05-people-2-sefi-1024.png)](05-people/05-people-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -23,7 +23,7 @@ Seed **1342**
 | [Close encounters](02-wildlife/README.md) | 2 / 5 |
 | [Count and color](03-count/README.md) | 2 / 5 |
 | [Light after dark](04-night/README.md) | 2 / 5 |
-| [People at work](05-people/README.md) | 1 / 5 |
+| [People at work](05-people/README.md) | 2 / 5 |
 | [Signs and lettering](06-text/README.md) | 1 / 5 |
 | [Macro and miniature](07-scale/README.md) | 1 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 1 / 5 |

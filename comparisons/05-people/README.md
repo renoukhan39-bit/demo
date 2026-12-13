@@ -15,3 +15,13 @@ Seed **1351**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![The potter · GenFirst · 512 × 512](05-people-1-genfirst.png)](05-people-1-genfirst.png) | [![The potter · SeFi Turbo · 1024 × 1024](05-people-1-sefi-1024.png)](05-people-1-sefi-1024.png) |
+
+## Repair bench
+
+> Macro photograph of a watchmaker's hands placing a tiny brass gear into an open mechanical watch with fine tweezers. Felt work surface, sharply focused watch mechanism, soft amber task light.
+
+Seed **1352**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Repair bench · GenFirst · 512 × 512](05-people-2-genfirst.png)](05-people-2-genfirst.png) | [![Repair bench · SeFi Turbo · 1024 × 1024](05-people-2-sefi-1024.png)](05-people-2-sefi-1024.png) |
