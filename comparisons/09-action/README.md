@@ -15,3 +15,13 @@ Seed **1391**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Flying colors · GenFirst · 512 × 512](09-action-1-genfirst.png)](09-action-1-genfirst.png) | [![Flying colors · SeFi Turbo · 1024 × 1024](09-action-1-sefi-1024.png)](09-action-1-sefi-1024.png) |
+
+## Panning shot
+
+> A panning photograph of a blue bicycle and an adult cyclist racing past flowering trees. The rider is sharp and the background streaks horizontally in soft pink and green.
+
+Seed **1392**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Panning shot · GenFirst · 512 × 512](09-action-2-genfirst.png)](09-action-2-genfirst.png) | [![Panning shot · SeFi Turbo · 1024 × 1024](09-action-2-sefi-1024.png)](09-action-2-sefi-1024.png) |
