@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**2 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**3 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Platform at sunrise](00-first-look/README.md)
+## Latest comparison · [River crossing](02-wildlife/README.md)
 
-> A majestic male lion sitting on a railway station platform, a red train in the background, golden morning light, wildlife photograph.
+> A water-level wildlife photograph of a Bengal tiger swimming toward the camera in a misty mangrove channel, just the head and top of the striped back above water, ripples spreading from the whiskers.
 
-Seed **43**
+Seed **1321**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Platform at sunrise · GenFirst · 512 × 512](00-first-look/lion-platform-genfirst.png)](00-first-look/lion-platform-genfirst.png) | [![Platform at sunrise · SeFi Turbo · 1024 × 1024](00-first-look/lion-platform-sefi-1024.png)](00-first-look/lion-platform-sefi-1024.png) |
+| [![River crossing · GenFirst · 512 × 512](02-wildlife/02-wildlife-1-genfirst.png)](02-wildlife/02-wildlife-1-genfirst.png) | [![River crossing · SeFi Turbo · 1024 × 1024](02-wildlife/02-wildlife-1-sefi-1024.png)](02-wildlife/02-wildlife-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -20,7 +20,7 @@ Seed **43**
 | --- | ---: |
 | [First comparisons](00-first-look/README.md) | 1 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 1 / 5 |
-| Close encounters | 0 / 5 |
+| [Close encounters](02-wildlife/README.md) | 1 / 5 |
 | Count and color | 0 / 5 |
 | Light after dark | 0 / 5 |
 | People at work | 0 / 5 |
