@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**95 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**96 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Stacked books](14-space/README.md)
+## Latest comparison · [Market still life](15-food/README.md)
 
-> A still life of three closed hardcover books stacked on a table, red on the bottom, green in the middle, blue on top. A single brass key lies on the blue book.
+> A basket of fresh purple figs on striped linen, one fig cut in half revealing its red interior, a bee beside it. Painterly food photograph in raking late summer light.
 
-Seed **1445**
+Seed **1455**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Stacked books · GenFirst · 512 × 512](14-space/14-space-5-genfirst.png)](14-space/14-space-5-genfirst.png) | [![Stacked books · SeFi Turbo · 1024 × 1024](14-space/14-space-5-sefi-1024.png)](14-space/14-space-5-sefi-1024.png) |
+| [![Market still life · GenFirst · 512 × 512](15-food/15-food-5-genfirst.png)](15-food/15-food-5-genfirst.png) | [![Market still life · SeFi Turbo · 1024 × 1024](15-food/15-food-5-sefi-1024.png)](15-food/15-food-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -33,7 +33,7 @@ Seed **1445**
 | [One cabin, five conditions](12-weather/README.md) | 5 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 5 / 5 |
 | [Spatial instructions](14-space/README.md) | 5 / 5 |
-| [Kitchens and food](15-food/README.md) | 4 / 5 |
+| [Kitchens and food](15-food/README.md) | 5 / 5 |
 | [A story in one frame](16-story/README.md) | 4 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 4 / 5 |
 | [Framing and optics](18-lenses/README.md) | 4 / 5 |

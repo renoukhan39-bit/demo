@@ -45,3 +45,13 @@ Seed **1454**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![A slice of cake · GenFirst · 512 × 512](15-food-4-genfirst.png)](15-food-4-genfirst.png) | [![A slice of cake · SeFi Turbo · 1024 × 1024](15-food-4-sefi-1024.png)](15-food-4-sefi-1024.png) |
+
+## Market still life
+
+> A basket of fresh purple figs on striped linen, one fig cut in half revealing its red interior, a bee beside it. Painterly food photograph in raking late summer light.
+
+Seed **1455**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Market still life · GenFirst · 512 × 512](15-food-5-genfirst.png)](15-food-5-genfirst.png) | [![Market still life · SeFi Turbo · 1024 × 1024](15-food-5-sefi-1024.png)](15-food-5-sefi-1024.png) |
