@@ -45,3 +45,13 @@ Seed **1364**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Ticket number · GenFirst · 512 × 512](06-text-4-genfirst.png)](06-text-4-genfirst.png) | [![Ticket number · SeFi Turbo · 1024 × 1024](06-text-4-sefi-1024.png)](06-text-4-sefi-1024.png) |
+
+## Jazz poster
+
+> A screen-printed concert poster with the title "BLUE MOON" above a yellow saxophone and the words "LIVE AT NINE" beneath it. Midnight blue background, bold cream typography.
+
+Seed **1365**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Jazz poster · GenFirst · 512 × 512](06-text-5-genfirst.png)](06-text-5-genfirst.png) | [![Jazz poster · SeFi Turbo · 1024 × 1024](06-text-5-sefi-1024.png)](06-text-5-sefi-1024.png) |
