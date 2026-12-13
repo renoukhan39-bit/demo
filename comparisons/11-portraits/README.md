@@ -45,3 +45,13 @@ Seed **1414**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Quiet determination · GenFirst · 512 × 512](11-portraits-4-genfirst.png)](11-portraits-4-genfirst.png) | [![Quiet determination · SeFi Turbo · 1024 × 1024](11-portraits-4-sefi-1024.png)](11-portraits-4-sefi-1024.png) |
+
+## Half light
+
+> A studio portrait of an adult man with short curly hair. A narrow vertical stripe of warm sunlight crosses one eye. The other half of his face is lit by soft blue window light.
+
+Seed **1415**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Half light · GenFirst · 512 × 512](11-portraits-5-genfirst.png)](11-portraits-5-genfirst.png) | [![Half light · SeFi Turbo · 1024 × 1024](11-portraits-5-sefi-1024.png)](11-portraits-5-sefi-1024.png) |
