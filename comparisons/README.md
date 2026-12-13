@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**66 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**67 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Candlelit dinner](04-night/README.md)
+## Latest comparison · [Bread dough](05-people/README.md)
 
-> An intimate photograph of an adult woman reading a letter at a wooden kitchen table by candlelight. The candle lights one cheek and casts a soft shadow behind her. Deep brown background.
+> A flour-dusted pair of adult hands pulling a sheet of dough into a thin translucent circle in a small bakery, backlit by a window. Close documentary photograph.
 
-Seed **1344**
+Seed **1354**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Candlelit dinner · GenFirst · 512 × 512](04-night/04-night-4-genfirst.png)](04-night/04-night-4-genfirst.png) | [![Candlelit dinner · SeFi Turbo · 1024 × 1024](04-night/04-night-4-sefi-1024.png)](04-night/04-night-4-sefi-1024.png) |
+| [![Bread dough · GenFirst · 512 × 512](05-people/05-people-4-genfirst.png)](05-people/05-people-4-genfirst.png) | [![Bread dough · SeFi Turbo · 1024 × 1024](05-people/05-people-4-sefi-1024.png)](05-people/05-people-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -23,7 +23,7 @@ Seed **1344**
 | [Close encounters](02-wildlife/README.md) | 4 / 5 |
 | [Count and color](03-count/README.md) | 4 / 5 |
 | [Light after dark](04-night/README.md) | 4 / 5 |
-| [People at work](05-people/README.md) | 3 / 5 |
+| [People at work](05-people/README.md) | 4 / 5 |
 | [Signs and lettering](06-text/README.md) | 3 / 5 |
 | [Macro and miniature](07-scale/README.md) | 3 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 3 / 5 |
