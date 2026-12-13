@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**97 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**98 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [The last customer](16-story/README.md)
+## Latest comparison · [Desert observatory](17-worlds/README.md)
 
-> A lone elderly man sits at a counter in a nearly empty diner while an adult waitress turns the door sign. Rain streaks the windows, all other chairs stacked upside down on tables.
+> A monumental radio telescope half buried in rust-colored desert dunes. A small caravan of camels passes beneath its curved dish in the last light of two suns. Epic panoramic composition.
 
-Seed **1465**
+Seed **1475**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![The last customer · GenFirst · 512 × 512](16-story/16-story-5-genfirst.png)](16-story/16-story-5-genfirst.png) | [![The last customer · SeFi Turbo · 1024 × 1024](16-story/16-story-5-sefi-1024.png)](16-story/16-story-5-sefi-1024.png) |
+| [![Desert observatory · GenFirst · 512 × 512](17-worlds/17-worlds-5-genfirst.png)](17-worlds/17-worlds-5-genfirst.png) | [![Desert observatory · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-5-sefi-1024.png)](17-worlds/17-worlds-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -35,7 +35,7 @@ Seed **1465**
 | [Spatial instructions](14-space/README.md) | 5 / 5 |
 | [Kitchens and food](15-food/README.md) | 5 / 5 |
 | [A story in one frame](16-story/README.md) | 5 / 5 |
-| [Imagined worlds](17-worlds/README.md) | 4 / 5 |
+| [Imagined worlds](17-worlds/README.md) | 5 / 5 |
 | [Framing and optics](18-lenses/README.md) | 4 / 5 |
 | [Complex scenes](19-constraints/README.md) | 4 / 5 |
 

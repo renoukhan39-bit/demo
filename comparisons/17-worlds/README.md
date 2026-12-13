@@ -45,3 +45,13 @@ Seed **1474**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Clockwork garden · GenFirst · 512 × 512](17-worlds-4-genfirst.png)](17-worlds-4-genfirst.png) | [![Clockwork garden · SeFi Turbo · 1024 × 1024](17-worlds-4-sefi-1024.png)](17-worlds-4-sefi-1024.png) |
+
+## Desert observatory
+
+> A monumental radio telescope half buried in rust-colored desert dunes. A small caravan of camels passes beneath its curved dish in the last light of two suns. Epic panoramic composition.
+
+Seed **1475**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Desert observatory · GenFirst · 512 × 512](17-worlds-5-genfirst.png)](17-worlds-5-genfirst.png) | [![Desert observatory · SeFi Turbo · 1024 × 1024](17-worlds-5-sefi-1024.png)](17-worlds-5-sefi-1024.png) |
