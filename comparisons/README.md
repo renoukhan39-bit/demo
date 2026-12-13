@@ -1,25 +1,25 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**81 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**82 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Mountain campsite](19-constraints/README.md)
+## Latest comparison · [Behind the bend](01-camera/README.md)
 
-> A bright orange tent to the left of a small alpine lake. Two hikers stand to its right, one pointing at a snowy peak reflected in the lake. A campfire glows in the foreground.
+> A telephoto photograph from behind a yellow auto rickshaw driving away around a bend on a pink street in Jaipur, a turquoise shop shutter in the foreground, compressed layers of distant traffic.
 
-Seed **1494**
+Seed **1310**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Mountain campsite · GenFirst · 512 × 512](19-constraints/19-constraints-4-genfirst.png)](19-constraints/19-constraints-4-genfirst.png) | [![Mountain campsite · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-4-sefi-1024.png)](19-constraints/19-constraints-4-sefi-1024.png) |
+| [![Behind the bend · GenFirst · 512 × 512](01-camera/01-camera-5-genfirst.png)](01-camera/01-camera-5-genfirst.png) | [![Behind the bend · SeFi Turbo · 1024 × 1024](01-camera/01-camera-5-sefi-1024.png)](01-camera/01-camera-5-sefi-1024.png) |
 
 ## Browse by subject
 
 | Collection | Default-size pairs |
 | --- | ---: |
 | [First comparisons](00-first-look/README.md) | 5 / 5 |
-| [Five views of Jaipur](01-camera/README.md) | 4 / 5 |
+| [Five views of Jaipur](01-camera/README.md) | 5 / 5 |
 | [Close encounters](02-wildlife/README.md) | 4 / 5 |
 | [Count and color](03-count/README.md) | 4 / 5 |
 | [Light after dark](04-night/README.md) | 4 / 5 |

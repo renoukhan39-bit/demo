@@ -45,3 +45,13 @@ Seed **1310**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Across the road · GenFirst · 512 × 512](01-camera-4-genfirst.png)](01-camera-4-genfirst.png) | [![Across the road · SeFi Turbo · 1024 × 1024](01-camera-4-sefi-1024.png)](01-camera-4-sefi-1024.png) |
+
+## Behind the bend
+
+> A telephoto photograph from behind a yellow auto rickshaw driving away around a bend on a pink street in Jaipur, a turquoise shop shutter in the foreground, compressed layers of distant traffic.
+
+Seed **1310**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Behind the bend · GenFirst · 512 × 512](01-camera-5-genfirst.png)](01-camera-5-genfirst.png) | [![Behind the bend · SeFi Turbo · 1024 × 1024](01-camera-5-sefi-1024.png)](01-camera-5-sefi-1024.png) |
