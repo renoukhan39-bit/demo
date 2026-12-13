@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**87 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**88 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Jazz poster](06-text/README.md)
+## Latest comparison · [Salt crystal](07-scale/README.md)
 
-> A screen-printed concert poster with the title "BLUE MOON" above a yellow saxophone and the words "LIVE AT NINE" beneath it. Midnight blue background, bold cream typography.
+> Extreme macro photograph of a single cubic salt crystal on black slate beside the tip of a sewing needle. Hard sidelight reveals fine chipped edges and a sharp shadow.
 
-Seed **1365**
+Seed **1375**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Jazz poster · GenFirst · 512 × 512](06-text/06-text-5-genfirst.png)](06-text/06-text-5-genfirst.png) | [![Jazz poster · SeFi Turbo · 1024 × 1024](06-text/06-text-5-sefi-1024.png)](06-text/06-text-5-sefi-1024.png) |
+| [![Salt crystal · GenFirst · 512 × 512](07-scale/07-scale-5-genfirst.png)](07-scale/07-scale-5-genfirst.png) | [![Salt crystal · SeFi Turbo · 1024 × 1024](07-scale/07-scale-5-sefi-1024.png)](07-scale/07-scale-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -25,7 +25,7 @@ Seed **1365**
 | [Light after dark](04-night/README.md) | 5 / 5 |
 | [People at work](05-people/README.md) | 5 / 5 |
 | [Signs and lettering](06-text/README.md) | 5 / 5 |
-| [Macro and miniature](07-scale/README.md) | 4 / 5 |
+| [Macro and miniature](07-scale/README.md) | 5 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 4 / 5 |
 | [Motion and timing](09-action/README.md) | 4 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 4 / 5 |

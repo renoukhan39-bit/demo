@@ -45,3 +45,13 @@ Seed **1374**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Ocean in a cup · GenFirst · 512 × 512](07-scale-4-genfirst.png)](07-scale-4-genfirst.png) | [![Ocean in a cup · SeFi Turbo · 1024 × 1024](07-scale-4-sefi-1024.png)](07-scale-4-sefi-1024.png) |
+
+## Salt crystal
+
+> Extreme macro photograph of a single cubic salt crystal on black slate beside the tip of a sewing needle. Hard sidelight reveals fine chipped edges and a sharp shadow.
+
+Seed **1375**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Salt crystal · GenFirst · 512 × 512](07-scale-5-genfirst.png)](07-scale-5-genfirst.png) | [![Salt crystal · SeFi Turbo · 1024 × 1024](07-scale-5-sefi-1024.png)](07-scale-5-sefi-1024.png) |
