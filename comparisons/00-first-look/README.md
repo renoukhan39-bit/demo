@@ -16,9 +16,9 @@ Place the lion on the platform and the train behind it.
 
 Seed **43**
 
-| GenFirst · 512 × 512 | SeFi Turbo · 512 × 512 |
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Platform at sunrise · GenFirst · 512 × 512](lion-platform-genfirst.png)](lion-platform-genfirst.png) | [![Platform at sunrise · SeFi Turbo · 512 × 512](lion-platform-sefi-512.png)](lion-platform-sefi-512.png) |
+| [![Platform at sunrise · GenFirst · 512 × 512](lion-platform-genfirst.png)](lion-platform-genfirst.png) | [![Platform at sunrise · SeFi Turbo · 1024 × 1024](lion-platform-sefi-1024.png)](lion-platform-sefi-1024.png) |
 
 ## Autumn lake · seed 7
 

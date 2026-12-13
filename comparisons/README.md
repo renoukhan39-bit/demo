@@ -1,24 +1,24 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**1 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**2 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Puddle level](01-camera/README.md)
+## Latest comparison · [Platform at sunrise](00-first-look/README.md)
 
-> A ground-level photograph beside a puddle. A yellow auto rickshaw passes a turquoise shop shutter on a pink street in Jaipur. The front wheel towers over the camera, reflected in the rainwater.
+> A majestic male lion sitting on a railway station platform, a red train in the background, golden morning light, wildlife photograph.
 
-Seed **1310**
+Seed **43**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Puddle level · GenFirst · 512 × 512](01-camera/01-camera-1-genfirst.png)](01-camera/01-camera-1-genfirst.png) | [![Puddle level · SeFi Turbo · 1024 × 1024](01-camera/01-camera-1-sefi-1024.png)](01-camera/01-camera-1-sefi-1024.png) |
+| [![Platform at sunrise · GenFirst · 512 × 512](00-first-look/lion-platform-genfirst.png)](00-first-look/lion-platform-genfirst.png) | [![Platform at sunrise · SeFi Turbo · 1024 × 1024](00-first-look/lion-platform-sefi-1024.png)](00-first-look/lion-platform-sefi-1024.png) |
 
 ## Browse by subject
 
 | Collection | Default-size pairs |
 | --- | ---: |
-| [First comparisons](00-first-look/README.md) | 0 / 5 |
+| [First comparisons](00-first-look/README.md) | 1 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 1 / 5 |
 | Close encounters | 0 / 5 |
 | Count and color | 0 / 5 |
