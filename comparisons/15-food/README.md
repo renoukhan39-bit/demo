@@ -1,0 +1,17 @@
+[All comparisons](../README.md)
+
+# Kitchens and food
+
+Inspect ingredients, texture, heat, shadows and contact between utensils and food.
+
+Select an image to open the original PNG.
+
+## Breakfast
+
+> A top-down editorial photograph of a South Indian breakfast on a fresh banana leaf, three fluffy white idlis, a folded golden dosa and two small steel bowls of chutney, morning window light.
+
+Seed **1451**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Breakfast · GenFirst · 512 × 512](15-food-1-genfirst.png)](15-food-1-genfirst.png) | [![Breakfast · SeFi Turbo · 1024 × 1024](15-food-1-sefi-1024.png)](15-food-1-sefi-1024.png) |

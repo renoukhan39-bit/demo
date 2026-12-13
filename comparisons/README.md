@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**19 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**20 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Tea for two](14-space/README.md)
+## Latest comparison · [Breakfast](15-food/README.md)
 
-> A red ceramic teapot on the left and two small green matcha cups on the right, sitting on a woven bamboo mat. Straight-on studio photograph against a beige wall.
+> A top-down editorial photograph of a South Indian breakfast on a fresh banana leaf, three fluffy white idlis, a folded golden dosa and two small steel bowls of chutney, morning window light.
 
-Seed **1441**
+Seed **1451**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Tea for two · GenFirst · 512 × 512](14-space/14-space-1-genfirst.png)](14-space/14-space-1-genfirst.png) | [![Tea for two · SeFi Turbo · 1024 × 1024](14-space/14-space-1-sefi-1024.png)](14-space/14-space-1-sefi-1024.png) |
+| [![Breakfast · GenFirst · 512 × 512](15-food/15-food-1-genfirst.png)](15-food/15-food-1-genfirst.png) | [![Breakfast · SeFi Turbo · 1024 × 1024](15-food/15-food-1-sefi-1024.png)](15-food/15-food-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -33,7 +33,7 @@ Seed **1441**
 | [One cabin, five conditions](12-weather/README.md) | 1 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 1 / 5 |
 | [Spatial instructions](14-space/README.md) | 1 / 5 |
-| Kitchens and food | 0 / 5 |
+| [Kitchens and food](15-food/README.md) | 1 / 5 |
 | A story in one frame | 0 / 5 |
 | Imagined worlds | 0 / 5 |
 | Framing and optics | 0 / 5 |
