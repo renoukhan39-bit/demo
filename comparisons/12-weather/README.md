@@ -45,3 +45,13 @@ Seed **1420**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Snowfall · GenFirst · 512 × 512](12-weather-4-genfirst.png)](12-weather-4-genfirst.png) | [![Snowfall · SeFi Turbo · 1024 × 1024](12-weather-4-sefi-1024.png)](12-weather-4-sefi-1024.png) |
+
+## Northern lights
+
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at night, green aurora reflected on black water, a glowing amber window.
+
+Seed **1420**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Northern lights · GenFirst · 512 × 512](12-weather-5-genfirst.png)](12-weather-5-genfirst.png) | [![Northern lights · SeFi Turbo · 1024 × 1024](12-weather-5-sefi-1024.png)](12-weather-5-sefi-1024.png) |
