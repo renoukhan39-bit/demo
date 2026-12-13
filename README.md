@@ -1,5 +1,7 @@
 # Music and image gallery
 
+[Compare GenFirst and SeFi-Image across 100 prompts and seeds](comparisons/README.md)
+
 ## GenFirst image tests
 
 [View the original PNGs, prompts and seeds](images/genfirst/README.md)

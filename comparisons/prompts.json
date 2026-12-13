@@ -1,0 +1,802 @@
+[
+  {
+    "number": 1,
+    "group": "First comparisons",
+    "title": "Platform at sunrise",
+    "prompt": "A majestic male lion sitting on a railway station platform, a red train in the background, golden morning light, wildlife photograph.",
+    "seed": 43,
+    "focus": "Place the lion on the platform and the train behind it."
+  },
+  {
+    "number": 2,
+    "group": "First comparisons",
+    "title": "Autumn lake · seed 7",
+    "prompt": "An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.",
+    "seed": 7,
+    "focus": "Count the deer and check their reflections and legs."
+  },
+  {
+    "number": 3,
+    "group": "First comparisons",
+    "title": "Red mug · seed 42",
+    "prompt": "A photo of a red ceramic mug to the left of two yellow lemons on a pale blue table.",
+    "seed": 42,
+    "focus": "Check the handle, two lemons and left-to-right placement."
+  },
+  {
+    "number": 4,
+    "group": "First comparisons",
+    "title": "Autumn lake · seed 44",
+    "prompt": "An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.",
+    "seed": 44,
+    "focus": "Keep the prompt fixed and see whether the deer count holds."
+  },
+  {
+    "number": 5,
+    "group": "First comparisons",
+    "title": "Red mug · seed 8",
+    "prompt": "A photo of a red ceramic mug to the left of two yellow lemons on a pale blue table.",
+    "seed": 8,
+    "focus": "Compare the same object layout under a new seed."
+  },
+  {
+    "number": 6,
+    "group": "Five views of Jaipur",
+    "title": "Puddle level",
+    "prompt": "A ground-level photograph beside a puddle. A yellow auto rickshaw passes a turquoise shop shutter on a pink street in Jaipur. The front wheel towers over the camera, reflected in the rainwater.",
+    "seed": 1310,
+    "focus": "Look for the specified camera position, where the road goes and which parts of the rickshaw are visible."
+  },
+  {
+    "number": 7,
+    "group": "Close encounters",
+    "title": "River crossing",
+    "prompt": "A water-level wildlife photograph of a Bengal tiger swimming toward the camera in a misty mangrove channel, just the head and top of the striped back above water, ripples spreading from the whiskers.",
+    "seed": 1321,
+    "focus": "Check anatomy, species, movement and whether the animal interacts naturally with its surroundings."
+  },
+  {
+    "number": 8,
+    "group": "Count and color",
+    "title": "The fruit plate",
+    "prompt": "A top-down photograph of a white circular plate holding exactly three red strawberries and two green pears. All five fruits are separate and visible against a navy tablecloth.",
+    "seed": 1331,
+    "focus": "Count distinct objects, then check that the right colors and materials belong to them."
+  },
+  {
+    "number": 9,
+    "group": "Light after dark",
+    "title": "Chai in the rain",
+    "prompt": "A cinematic photograph from inside a tiny Mumbai tea stall during a midnight downpour, steam rising from a brass kettle, a single bare amber bulb overhead, cyan bus headlights on wet asphalt outside.",
+    "seed": 1341,
+    "focus": "Check the direction, color and falloff of each light source and its reflections."
+  },
+  {
+    "number": 10,
+    "group": "People at work",
+    "title": "The potter",
+    "prompt": "Over-the-shoulder photograph of an adult potter shaping a tall wet clay vase on a spinning wheel. Both hands cradle the rim, wet clay on the fingertips, soft daylight from a side window.",
+    "seed": 1351,
+    "focus": "Inspect the grip, number of fingers, tools and contact between hands and objects."
+  },
+  {
+    "number": 11,
+    "group": "Signs and lettering",
+    "title": "Last train",
+    "prompt": "A railway platform at dusk with a single large enamel sign reading \"LAST TRAIN\" in clear white capital letters on dark blue. Straight-on photograph, sign fills most of the frame.",
+    "seed": 1361,
+    "focus": "Read every letter, including the order, spelling and spacing of the words."
+  },
+  {
+    "number": 12,
+    "group": "Macro and miniature",
+    "title": "Dew lens",
+    "prompt": "An extreme macro photograph of one round dewdrop suspended from a curved blade of grass. A small inverted image of a yellow daisy is visible inside the drop. Soft green bokeh.",
+    "seed": 1371,
+    "focus": "Check depth of field, scale cues and whether the fine details remain connected to the subject."
+  },
+  {
+    "number": 13,
+    "group": "Glass, metal and mirrors",
+    "title": "Mirror in the rain",
+    "prompt": "Close photograph of a rain-speckled motorcycle rear-view mirror showing a bright orange sunset behind the rider. Beyond the mirror the road ahead is dark blue and softly blurred.",
+    "seed": 1381,
+    "focus": "Compare direct and reflected views. Look for believable shadows, transparency and surface texture."
+  },
+  {
+    "number": 14,
+    "group": "Motion and timing",
+    "title": "Flying colors",
+    "prompt": "Low-angle sports photograph of an adult skateboarder in a red jacket mid-jump above a concrete skate bowl. Board beneath both shoes, one arm raised for balance, clear blue sky.",
+    "seed": 1391,
+    "focus": "Compare frozen action with camera motion, believable poses and the direction of moving objects."
+  },
+  {
+    "number": 15,
+    "group": "Architecture and depth",
+    "title": "Stepwell geometry",
+    "prompt": "Wide architectural photograph from the top edge of a deep sandstone stepwell in Rajasthan, zigzag stairs descending symmetrically to a small emerald pool, one person in a red shawl for scale.",
+    "seed": 1401,
+    "focus": "Follow vanishing lines, repeated structures, scale and occlusion through the frame."
+  },
+  {
+    "number": 16,
+    "group": "Faces and expression",
+    "title": "A shared joke",
+    "prompt": "An unposed close photograph of two elderly sisters laughing together on a veranda, one wearing round reading glasses and the other a blue shawl. Afternoon light brings out fine smile lines.",
+    "seed": 1411,
+    "focus": "Look for natural eyes, skin, hair, lighting and whether the emotion reads clearly."
+  },
+  {
+    "number": 17,
+    "group": "One cabin, five conditions",
+    "title": "First light",
+    "prompt": "A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at sunrise, thin mist, peach sky, still water.",
+    "seed": 1420,
+    "focus": "Compare the same cabin and framing across weather and time of day. Watch the roof, trees and lake."
+  },
+  {
+    "number": 18,
+    "group": "One subject, five art materials",
+    "title": "Watercolor",
+    "prompt": "A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Transparent watercolor on rough ivory paper, loose washes, soft edges and pigment blooms.",
+    "seed": 1430,
+    "focus": "Follow the same scene through five styles. Compare texture, color and line work."
+  },
+  {
+    "number": 19,
+    "group": "Spatial instructions",
+    "title": "Tea for two",
+    "prompt": "A red ceramic teapot on the left and two small green matcha cups on the right, sitting on a woven bamboo mat. Straight-on studio photograph against a beige wall.",
+    "seed": 1441,
+    "focus": "Check left, right, inside, behind, above and below independently of color and style."
+  },
+  {
+    "number": 20,
+    "group": "Kitchens and food",
+    "title": "Breakfast",
+    "prompt": "A top-down editorial photograph of a South Indian breakfast on a fresh banana leaf, three fluffy white idlis, a folded golden dosa and two small steel bowls of chutney, morning window light.",
+    "seed": 1451,
+    "focus": "Inspect ingredients, texture, heat, shadows and contact between utensils and food."
+  },
+  {
+    "number": 21,
+    "group": "A story in one frame",
+    "title": "Missed connection",
+    "prompt": "A woman in a yellow raincoat stands on a railway platform with an unopened letter as the last blue carriage disappears into the fog. Wide cinematic still with empty space ahead of her.",
+    "seed": 1461,
+    "focus": "Look for a clear relationship between the characters, a readable action and a setting that supports the story."
+  },
+  {
+    "number": 22,
+    "group": "Imagined worlds",
+    "title": "Whale library",
+    "prompt": "An immense blue whale floating in the air between towering bookshelves in a vaulted library, a tiny adult librarian on a ladder looks up. Sunbeams full of dust, detailed surreal illustration.",
+    "seed": 1471,
+    "focus": "Check whether the picture gives unfamiliar ideas a convincing sense of scale and structure."
+  },
+  {
+    "number": 23,
+    "group": "Framing and optics",
+    "title": "Through a keyhole",
+    "prompt": "View through a large dark keyhole into a sunlit garden. A single bright red bicycle rests beside a white bench. The recognizable keyhole silhouette frames the scene on all sides.",
+    "seed": 1481,
+    "focus": "Check what is sharp, what is blurred and where the viewer stands relative to the subject."
+  },
+  {
+    "number": 24,
+    "group": "Complex scenes",
+    "title": "Market crossing",
+    "prompt": "A high-angle photograph of a busy Indian flower market, a blue bicycle leaning against a yellow cart full of orange marigolds, a white dog asleep in the cart's shadow, pink umbrellas in the distance.",
+    "seed": 1491,
+    "focus": "Check each requested element separately. One convincing detail can hide a missing object or a wrong relation."
+  },
+  {
+    "number": 25,
+    "group": "Five views of Jaipur",
+    "title": "Straight down",
+    "prompt": "A vertical overhead drone photograph looking straight down at a yellow auto rickshaw beside a turquoise shop shutter on a pink street in Jaipur. Its rectangular roof and long shadow are clearly visible.",
+    "seed": 1310,
+    "focus": "Look for the specified camera position, where the road goes and which parts of the rickshaw are visible."
+  },
+  {
+    "number": 26,
+    "group": "Close encounters",
+    "title": "First flight",
+    "prompt": "A kingfisher rising out of a glassy river with a tiny silver fish in its beak, droplets suspended like beads, wings spread wide. High-speed wildlife photograph from the riverbank.",
+    "seed": 1322,
+    "focus": "Check anatomy, species, movement and whether the animal interacts naturally with its surroundings."
+  },
+  {
+    "number": 27,
+    "group": "Count and color",
+    "title": "Rain boots",
+    "prompt": "A front-facing studio photograph of exactly four single rubber rain boots in a row on a white floor. From left to right the boots are red, yellow, blue and green.",
+    "seed": 1332,
+    "focus": "Count distinct objects, then check that the right colors and materials belong to them."
+  },
+  {
+    "number": 28,
+    "group": "Light after dark",
+    "title": "Lanterns on the lake",
+    "prompt": "At blue hour, a wooden canoe carrying a single glowing paper lantern drifts across a dark mountain lake. A long golden reflection leads toward the camera. Photographed from a low dock.",
+    "seed": 1342,
+    "focus": "Check the direction, color and falloff of each light source and its reflections."
+  },
+  {
+    "number": 29,
+    "group": "People at work",
+    "title": "Repair bench",
+    "prompt": "Macro photograph of a watchmaker's hands placing a tiny brass gear into an open mechanical watch with fine tweezers. Felt work surface, sharply focused watch mechanism, soft amber task light.",
+    "seed": 1352,
+    "focus": "Inspect the grip, number of fingers, tools and contact between hands and objects."
+  },
+  {
+    "number": 30,
+    "group": "Signs and lettering",
+    "title": "Fresh bread",
+    "prompt": "A vintage wooden bakery sign hanging outside a brick shop that clearly reads \"FRESH SOURDOUGH DAILY\" in crisp painted letters.",
+    "seed": 1362,
+    "focus": "Read every letter, including the order, spelling and spacing of the words."
+  },
+  {
+    "number": 31,
+    "group": "Macro and miniature",
+    "title": "Bee in flight",
+    "prompt": "A honeybee hovering beside a purple lavender flower, side view through a macro lens. Tiny pollen grains on its legs and translucent wings catching the morning sun.",
+    "seed": 1372,
+    "focus": "Check depth of field, scale cues and whether the fine details remain connected to the subject."
+  },
+  {
+    "number": 32,
+    "group": "Glass, metal and mirrors",
+    "title": "Glass prism",
+    "prompt": "A triangular glass prism on a white desk splitting a narrow beam of sunlight into a band of rainbow colors on the wall. Clean side view, sharp caustics and subtle shadows.",
+    "seed": 1382,
+    "focus": "Compare direct and reflected views. Look for believable shadows, transparency and surface texture."
+  },
+  {
+    "number": 33,
+    "group": "Motion and timing",
+    "title": "Panning shot",
+    "prompt": "A panning photograph of a blue bicycle and an adult cyclist racing past flowering trees. The rider is sharp and the background streaks horizontally in soft pink and green.",
+    "seed": 1392,
+    "focus": "Compare frozen action with camera motion, believable poses and the direction of moving objects."
+  },
+  {
+    "number": 34,
+    "group": "Architecture and depth",
+    "title": "Staircase spiral",
+    "prompt": "Looking straight up through the center of a spiral staircase in an old library. Dark wooden railings coil toward a circular stained-glass skylight. Wide-angle architectural photograph.",
+    "seed": 1402,
+    "focus": "Follow vanishing lines, repeated structures, scale and occlusion through the frame."
+  },
+  {
+    "number": 35,
+    "group": "Faces and expression",
+    "title": "Window seat",
+    "prompt": "A profile portrait of an adult Indian woman seated beside a train window, looking out thoughtfully. Soft side light, a faint reflection of her face on the glass, green fields outside.",
+    "seed": 1412,
+    "focus": "Look for natural eyes, skin, hair, lighting and whether the emotion reads clearly."
+  },
+  {
+    "number": 36,
+    "group": "One cabin, five conditions",
+    "title": "Midday",
+    "prompt": "A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at noon, vivid blue sky, crisp shadows, rippled water.",
+    "seed": 1420,
+    "focus": "Compare the same cabin and framing across weather and time of day. Watch the roof, trees and lake."
+  },
+  {
+    "number": 37,
+    "group": "One subject, five art materials",
+    "title": "Woodcut",
+    "prompt": "A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Two-color woodcut print, hand-carved hatching, flat navy ink and bold negative space.",
+    "seed": 1430,
+    "focus": "Follow the same scene through five styles. Compare texture, color and line work."
+  },
+  {
+    "number": 38,
+    "group": "Spatial instructions",
+    "title": "Suspended forms",
+    "prompt": "A glossy blue sphere floating directly above a matte yellow cube. A tiny red pyramid sits to the right of the cube. Minimal studio still life, soft shadows on a white floor.",
+    "seed": 1442,
+    "focus": "Check left, right, inside, behind, above and below independently of color and style."
+  },
+  {
+    "number": 39,
+    "group": "Kitchens and food",
+    "title": "Sizzling wok",
+    "prompt": "Street food at night, seen just over the rim of a hot wok. An adult chef tosses noodles and sliced red peppers through a burst of steam, warm light from below.",
+    "seed": 1452,
+    "focus": "Inspect ingredients, texture, heat, shadows and contact between utensils and food."
+  },
+  {
+    "number": 40,
+    "group": "A story in one frame",
+    "title": "The reunion",
+    "prompt": "Two adult brothers hugging outside a tiny rural bus station. A worn suitcase has fallen over beside them, an old bus receding into the distance. Candid documentary photograph.",
+    "seed": 1462,
+    "focus": "Look for a clear relationship between the characters, a readable action and a setting that supports the story."
+  },
+  {
+    "number": 41,
+    "group": "Imagined worlds",
+    "title": "Cloud harbor",
+    "prompt": "Wooden sailing ships docked at a harbor on the edge of a floating island, waterfalls dissolving into clouds far below. Wide fantasy landscape painting with tiny sailors for scale.",
+    "seed": 1472,
+    "focus": "Check whether the picture gives unfamiliar ideas a convincing sense of scale and structure."
+  },
+  {
+    "number": 42,
+    "group": "Framing and optics",
+    "title": "Fisheye library",
+    "prompt": "Extreme fisheye view inside a circular library, curving bookshelves wrapping around the edges of the frame. A round globe stands in the exact center, directly below a chandelier.",
+    "seed": 1482,
+    "focus": "Check what is sharp, what is blurred and where the viewer stands relative to the subject."
+  },
+  {
+    "number": 43,
+    "group": "Complex scenes",
+    "title": "Chess café",
+    "prompt": "Two elderly men facing each other over a chessboard at an outdoor cafe. A red mug sits beside the player in white. A black-and-white cat sleeps on the empty third chair.",
+    "seed": 1492,
+    "focus": "Check each requested element separately. One convincing detail can hide a missing object or a wrong relation."
+  },
+  {
+    "number": 44,
+    "group": "Five views of Jaipur",
+    "title": "Driver’s seat",
+    "prompt": "A first-person photograph from inside a yellow auto rickshaw on a pink street in Jaipur. The driver's hands grip the handlebars. A turquoise shop shutter is visible through the windscreen.",
+    "seed": 1310,
+    "focus": "Look for the specified camera position, where the road goes and which parts of the rickshaw are visible."
+  },
+  {
+    "number": 45,
+    "group": "Close encounters",
+    "title": "Snow leopard",
+    "prompt": "A distant snow leopard standing on a snow-covered rocky ledge in the Himalayas. Its long tail curves downward. Compressed telephoto view through fine blowing snow, pale overcast light.",
+    "seed": 1323,
+    "focus": "Check anatomy, species, movement and whether the animal interacts naturally with its surroundings."
+  },
+  {
+    "number": 46,
+    "group": "Count and color",
+    "title": "Three kites",
+    "prompt": "A photograph of exactly three diamond-shaped kites flying high in a clear blue sky. One red kite is above two smaller yellow kites. Each kite has a long thin ribbon tail.",
+    "seed": 1333,
+    "focus": "Count distinct objects, then check that the right colors and materials belong to them."
+  },
+  {
+    "number": 47,
+    "group": "Light after dark",
+    "title": "Night train",
+    "prompt": "Long-exposure photograph from a footbridge above a railway junction at night. Parallel red and white light trails curve below, stationary track signals remain sharply defined in the mist.",
+    "seed": 1343,
+    "focus": "Check the direction, color and falloff of each light source and its reflections."
+  },
+  {
+    "number": 48,
+    "group": "People at work",
+    "title": "Tabla lesson",
+    "prompt": "Close-up of an adult musician's two hands playing a pair of tabla drums, one palm on the large metal drum and fingers tapping the smaller wooden drum. Candid photograph from above.",
+    "seed": 1353,
+    "focus": "Inspect the grip, number of fingers, tools and contact between hands and objects."
+  },
+  {
+    "number": 49,
+    "group": "Signs and lettering",
+    "title": "Hindi shop sign",
+    "prompt": "A close photograph of a bright yellow shop sign painted with the single Hindi word \"चाय\" in bold black Devanagari letters, centered above a small tea stall in Delhi.",
+    "seed": 1363,
+    "focus": "Read every letter, including the order, spelling and spacing of the words."
+  },
+  {
+    "number": 50,
+    "group": "Macro and miniature",
+    "title": "Station in a suitcase",
+    "prompt": "A miniature railway station built inside an open vintage leather suitcase, tiny lamps glowing beside the tracks, full-size brass latch in the foreground. Tilt-shift photograph on a desk.",
+    "seed": 1373,
+    "focus": "Check depth of field, scale cues and whether the fine details remain connected to the subject."
+  },
+  {
+    "number": 51,
+    "group": "Glass, metal and mirrors",
+    "title": "Chrome coffee pot",
+    "prompt": "A polished chrome coffee pot beside a matte black cup on a walnut table, a large arched window reflected across its curved surface. Quiet studio photograph.",
+    "seed": 1383,
+    "focus": "Compare direct and reflected views. Look for believable shadows, transparency and surface texture."
+  },
+  {
+    "number": 52,
+    "group": "Motion and timing",
+    "title": "The catch",
+    "prompt": "A yellow tennis ball just touching the strings of a racket, the strings flexing at the point of impact. Extreme close-up high-speed sports photograph against a dark court.",
+    "seed": 1393,
+    "focus": "Compare frozen action with camera motion, believable poses and the direction of moving objects."
+  },
+  {
+    "number": 53,
+    "group": "Architecture and depth",
+    "title": "Long corridor",
+    "prompt": "A single-point perspective photograph of a long corridor of white stone arches. One blue door sits exactly at the vanishing point. Strong afternoon shadows cross the checkered floor.",
+    "seed": 1403,
+    "focus": "Follow vanishing lines, repeated structures, scale and occlusion through the frame."
+  },
+  {
+    "number": 54,
+    "group": "Faces and expression",
+    "title": "The mechanic",
+    "prompt": "Environmental portrait of a middle-aged motorcycle mechanic with gray curls and a small streak of grease on his cheek. He stands with folded arms in a sunlit workshop, looking calmly into the lens.",
+    "seed": 1413,
+    "focus": "Look for natural eyes, skin, hair, lighting and whether the emotion reads clearly."
+  },
+  {
+    "number": 55,
+    "group": "One cabin, five conditions",
+    "title": "Autumn storm",
+    "prompt": "A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph in a thunderstorm, wind-driven rain, choppy water and purple clouds.",
+    "seed": 1420,
+    "focus": "Compare the same cabin and framing across weather and time of day. Watch the roof, trees and lake."
+  },
+  {
+    "number": 56,
+    "group": "One subject, five art materials",
+    "title": "Impasto",
+    "prompt": "A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Thick impasto oil painting, palette knife ridges, orange sunset reflected in violet waves.",
+    "seed": 1430,
+    "focus": "Follow the same scene through five styles. Compare texture, color and line work."
+  },
+  {
+    "number": 57,
+    "group": "Spatial instructions",
+    "title": "Inside the bowl",
+    "prompt": "A glass bowl contains a single red apple. A green apple sits outside the bowl on its left. A silver spoon rests in front of the bowl. Clear product photograph.",
+    "seed": 1443,
+    "focus": "Check left, right, inside, behind, above and below independently of color and style."
+  },
+  {
+    "number": 58,
+    "group": "Kitchens and food",
+    "title": "Tea pour",
+    "prompt": "A close photograph of a long smooth stream of milky tea pouring from a dented brass kettle into a small clay cup. Dusty rose wall and a blurred market stall in the background.",
+    "seed": 1453,
+    "focus": "Inspect ingredients, texture, heat, shadows and contact between utensils and food."
+  },
+  {
+    "number": 59,
+    "group": "A story in one frame",
+    "title": "Guarded treasure",
+    "prompt": "A golden retriever sitting proudly beside a muddy garden hole with a single clean red shoe in its mouth. A matching shoe lies on the garden path. Warm comic photograph.",
+    "seed": 1463,
+    "focus": "Look for a clear relationship between the characters, a readable action and a setting that supports the story."
+  },
+  {
+    "number": 60,
+    "group": "Imagined worlds",
+    "title": "Moon greenhouse",
+    "prompt": "A clear glass greenhouse filled with orange trees on the gray surface of the moon, Earth visible in the black sky. A lone astronaut tends a small sapling inside. Photorealistic wide shot.",
+    "seed": 1473,
+    "focus": "Check whether the picture gives unfamiliar ideas a convincing sense of scale and structure."
+  },
+  {
+    "number": 61,
+    "group": "Framing and optics",
+    "title": "Telephoto layers",
+    "prompt": "A lone hiker in a red jacket on the nearest mountain ridge. Many layers of distant blue mountains appear stacked behind the hiker in a compressed telephoto landscape photograph.",
+    "seed": 1483,
+    "focus": "Check what is sharp, what is blurred and where the viewer stands relative to the subject."
+  },
+  {
+    "number": 62,
+    "group": "Complex scenes",
+    "title": "After the concert",
+    "prompt": "An empty theater viewed from the back row, a single cello on a wooden chair at center stage, a blue scarf over the chair back, a round white spotlight, dark red curtains on both sides.",
+    "seed": 1493,
+    "focus": "Check each requested element separately. One convincing detail can hide a missing object or a wrong relation."
+  },
+  {
+    "number": 63,
+    "group": "Five views of Jaipur",
+    "title": "Across the road",
+    "prompt": "A side-on street photograph of a yellow auto rickshaw parked parallel to a turquoise shop shutter on a pink street in Jaipur. A perfectly level horizon. The whole vehicle is visible.",
+    "seed": 1310,
+    "focus": "Look for the specified camera position, where the road goes and which parts of the rickshaw are visible."
+  },
+  {
+    "number": 64,
+    "group": "Close encounters",
+    "title": "Blackbuck at dusk",
+    "prompt": "Two blackbuck antelopes leaping over tall grass at sunset, seen in profile. One animal is higher than the other. Wide amber sky and sharply outlined spiral horns.",
+    "seed": 1324,
+    "focus": "Check anatomy, species, movement and whether the animal interacts naturally with its surroundings."
+  },
+  {
+    "number": 65,
+    "group": "Count and color",
+    "title": "Two shelves",
+    "prompt": "A wooden wall shelf with two levels against a plain cream wall. Two identical blue ceramic bowls sit on the top shelf. One tall yellow vase stands alone on the bottom shelf. Front view.",
+    "seed": 1334,
+    "focus": "Count distinct objects, then check that the right colors and materials belong to them."
+  },
+  {
+    "number": 66,
+    "group": "Light after dark",
+    "title": "Candlelit dinner",
+    "prompt": "An intimate photograph of an adult woman reading a letter at a wooden kitchen table by candlelight. The candle lights one cheek and casts a soft shadow behind her. Deep brown background.",
+    "seed": 1344,
+    "focus": "Check the direction, color and falloff of each light source and its reflections."
+  },
+  {
+    "number": 67,
+    "group": "People at work",
+    "title": "Bread dough",
+    "prompt": "A flour-dusted pair of adult hands pulling a sheet of dough into a thin translucent circle in a small bakery, backlit by a window. Close documentary photograph.",
+    "seed": 1354,
+    "focus": "Inspect the grip, number of fingers, tools and contact between hands and objects."
+  },
+  {
+    "number": 68,
+    "group": "Signs and lettering",
+    "title": "Ticket number",
+    "prompt": "A minimalist red paper ticket lying flat on a cream table. The large black number \"2047\" is centered on the ticket between two perforated edges. Overhead studio photograph.",
+    "seed": 1364,
+    "focus": "Read every letter, including the order, spelling and spacing of the words."
+  },
+  {
+    "number": 69,
+    "group": "Macro and miniature",
+    "title": "Ocean in a cup",
+    "prompt": "A tiny wooden sailboat riding a wave inside a blue porcelain teacup on a kitchen counter, full-size teaspoon beside the cup, whimsical photorealistic close-up.",
+    "seed": 1374,
+    "focus": "Check depth of field, scale cues and whether the fine details remain connected to the subject."
+  },
+  {
+    "number": 70,
+    "group": "Glass, metal and mirrors",
+    "title": "Split surface",
+    "prompt": "A split-level underwater photograph. Above the waterline is a small wooden canoe on a clear turquoise lagoon. Below it a sea turtle glides above white sand. The waterline crosses the middle of the frame.",
+    "seed": 1384,
+    "focus": "Compare direct and reflected views. Look for believable shadows, transparency and surface texture."
+  },
+  {
+    "number": 71,
+    "group": "Motion and timing",
+    "title": "Monsoon dance",
+    "prompt": "An adult dancer in a flowing crimson sari spins in a stone courtyard after rain, the fabric fanning into a circle. A high-angle photograph captures the reflection in a shallow puddle.",
+    "seed": 1394,
+    "focus": "Compare frozen action with camera motion, believable poses and the direction of moving objects."
+  },
+  {
+    "number": 72,
+    "group": "Architecture and depth",
+    "title": "Courtyard framed",
+    "prompt": "View through a carved wooden doorway into a sunlit courtyard with a small fountain. A second arch frames a distant flowering tree. Deep shadows in the foreground, bright plaster walls.",
+    "seed": 1404,
+    "focus": "Follow vanishing lines, repeated structures, scale and occlusion through the frame."
+  },
+  {
+    "number": 73,
+    "group": "Faces and expression",
+    "title": "Quiet determination",
+    "prompt": "A black-and-white close-up of an adult marathon runner just after finishing a race, eyes closed, sweat on the forehead, a small relieved smile. Shallow depth of field, soft overcast light.",
+    "seed": 1414,
+    "focus": "Look for natural eyes, skin, hair, lighting and whether the emotion reads clearly."
+  },
+  {
+    "number": 74,
+    "group": "One cabin, five conditions",
+    "title": "Snowfall",
+    "prompt": "A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph in winter, heavy falling snow, frozen water, a thin plume of chimney smoke.",
+    "seed": 1420,
+    "focus": "Compare the same cabin and framing across weather and time of day. Watch the roof, trees and lake."
+  },
+  {
+    "number": 75,
+    "group": "One subject, five art materials",
+    "title": "Paper layers",
+    "prompt": "A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Hand-cut layered paper illustration, visible paper edges, delicate shadows between layers, soft pastel colors.",
+    "seed": 1430,
+    "focus": "Follow the same scene through five styles. Compare texture, color and line work."
+  },
+  {
+    "number": 76,
+    "group": "Spatial instructions",
+    "title": "Cat under chair",
+    "prompt": "A black cat sleeping underneath a yellow wooden chair. A white cat sits on the chair looking down at the black cat. A plain green wall in the background, full view from the side.",
+    "seed": 1444,
+    "focus": "Check left, right, inside, behind, above and below independently of color and style."
+  },
+  {
+    "number": 77,
+    "group": "Kitchens and food",
+    "title": "A slice of cake",
+    "prompt": "A slice missing from a round pistachio layer cake, the cut face revealing three sponge layers separated by pale cream. A matching slice on a smaller plate, bakery window light.",
+    "seed": 1454,
+    "focus": "Inspect ingredients, texture, heat, shadows and contact between utensils and food."
+  },
+  {
+    "number": 78,
+    "group": "A story in one frame",
+    "title": "Opening night",
+    "prompt": "An adult violinist waiting just behind a red velvet curtain, one hand resting on the curtain edge, bright stage lights visible through a narrow gap. Quiet cinematic photograph.",
+    "seed": 1464,
+    "focus": "Look for a clear relationship between the characters, a readable action and a setting that supports the story."
+  },
+  {
+    "number": 79,
+    "group": "Imagined worlds",
+    "title": "Clockwork garden",
+    "prompt": "A copper hummingbird made of tiny interlocking gears hovers beside a living red hibiscus. Botanical illustration with precise metal textures against cream paper.",
+    "seed": 1474,
+    "focus": "Check whether the picture gives unfamiliar ideas a convincing sense of scale and structure."
+  },
+  {
+    "number": 80,
+    "group": "Framing and optics",
+    "title": "Selective focus",
+    "prompt": "A tiny purple flower in sharp focus in a crack between paving stones. A crowded city street dissolves into large soft circles of light behind it. Photograph taken at pavement level.",
+    "seed": 1484,
+    "focus": "Check what is sharp, what is blurred and where the viewer stands relative to the subject."
+  },
+  {
+    "number": 81,
+    "group": "Complex scenes",
+    "title": "Mountain campsite",
+    "prompt": "A bright orange tent to the left of a small alpine lake. Two hikers stand to its right, one pointing at a snowy peak reflected in the lake. A campfire glows in the foreground.",
+    "seed": 1494,
+    "focus": "Check each requested element separately. One convincing detail can hide a missing object or a wrong relation."
+  },
+  {
+    "number": 82,
+    "group": "Five views of Jaipur",
+    "title": "Behind the bend",
+    "prompt": "A telephoto photograph from behind a yellow auto rickshaw driving away around a bend on a pink street in Jaipur, a turquoise shop shutter in the foreground, compressed layers of distant traffic.",
+    "seed": 1310,
+    "focus": "Look for the specified camera position, where the road goes and which parts of the rickshaw are visible."
+  },
+  {
+    "number": 83,
+    "group": "Close encounters",
+    "title": "Elephants in the dust",
+    "prompt": "A low, wide wildlife photograph of an adult elephant and its calf walking side by side through red dust, the calf sheltered under the adult's ear, late sunlight shining through the dust.",
+    "seed": 1325,
+    "focus": "Check anatomy, species, movement and whether the animal interacts naturally with its surroundings."
+  },
+  {
+    "number": 84,
+    "group": "Count and color",
+    "title": "Small fleet",
+    "prompt": "Aerial photograph of exactly five red fishing boats floating separately on turquoise water, arranged in a loose circle around one white buoy, clear midday light.",
+    "seed": 1335,
+    "focus": "Count distinct objects, then check that the right colors and materials belong to them."
+  },
+  {
+    "number": 85,
+    "group": "Light after dark",
+    "title": "Lightning over the sea",
+    "prompt": "A tiny white lighthouse on black rocks in a night storm. A single fork of lightning lights up the clouds behind it while the lighthouse projects a narrow golden beam through rain.",
+    "seed": 1345,
+    "focus": "Check the direction, color and falloff of each light source and its reflections."
+  },
+  {
+    "number": 86,
+    "group": "People at work",
+    "title": "Flower market",
+    "prompt": "Two adult florists passing a long orange marigold garland between them over a stall piled with white jasmine. Candid waist-level photograph in the morning sun.",
+    "seed": 1355,
+    "focus": "Inspect the grip, number of fingers, tools and contact between hands and objects."
+  },
+  {
+    "number": 87,
+    "group": "Signs and lettering",
+    "title": "Jazz poster",
+    "prompt": "A screen-printed concert poster with the title \"BLUE MOON\" above a yellow saxophone and the words \"LIVE AT NINE\" beneath it. Midnight blue background, bold cream typography.",
+    "seed": 1365,
+    "focus": "Read every letter, including the order, spelling and spacing of the words."
+  },
+  {
+    "number": 88,
+    "group": "Macro and miniature",
+    "title": "Salt crystal",
+    "prompt": "Extreme macro photograph of a single cubic salt crystal on black slate beside the tip of a sewing needle. Hard sidelight reveals fine chipped edges and a sharp shadow.",
+    "seed": 1375,
+    "focus": "Check depth of field, scale cues and whether the fine details remain connected to the subject."
+  },
+  {
+    "number": 89,
+    "group": "Glass, metal and mirrors",
+    "title": "Silk and stone",
+    "prompt": "A sheer red silk scarf draped over a carved white marble bust. The stone features are faintly visible through the folds. Soft side-lit gallery photograph.",
+    "seed": 1385,
+    "focus": "Compare direct and reflected views. Look for believable shadows, transparency and surface texture."
+  },
+  {
+    "number": 90,
+    "group": "Motion and timing",
+    "title": "The splash",
+    "prompt": "A single ripe orange dropping into a square glass tank of water, a crown-shaped splash above and bubbles streaming below. High-speed studio photograph against deep blue.",
+    "seed": 1395,
+    "focus": "Compare frozen action with camera motion, believable poses and the direction of moving objects."
+  },
+  {
+    "number": 91,
+    "group": "Architecture and depth",
+    "title": "Cutaway home",
+    "prompt": "An isometric architectural cutaway of a compact two-story house with a kitchen downstairs and bedroom upstairs, an internal staircase connects the floors. Precise ink lines and muted watercolor on white.",
+    "seed": 1405,
+    "focus": "Follow vanishing lines, repeated structures, scale and occlusion through the frame."
+  },
+  {
+    "number": 92,
+    "group": "Faces and expression",
+    "title": "Half light",
+    "prompt": "A studio portrait of an adult man with short curly hair. A narrow vertical stripe of warm sunlight crosses one eye. The other half of his face is lit by soft blue window light.",
+    "seed": 1415,
+    "focus": "Look for natural eyes, skin, hair, lighting and whether the emotion reads clearly."
+  },
+  {
+    "number": 93,
+    "group": "One cabin, five conditions",
+    "title": "Northern lights",
+    "prompt": "A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at night, green aurora reflected on black water, a glowing amber window.",
+    "seed": 1420,
+    "focus": "Compare the same cabin and framing across weather and time of day. Watch the roof, trees and lake."
+  },
+  {
+    "number": 94,
+    "group": "One subject, five art materials",
+    "title": "Clay sculpture",
+    "prompt": "A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Handmade miniature clay diorama, visible fingerprints, rounded shapes, studio lighting and a pale turquoise backdrop.",
+    "seed": 1430,
+    "focus": "Follow the same scene through five styles. Compare texture, color and line work."
+  },
+  {
+    "number": 95,
+    "group": "Spatial instructions",
+    "title": "Stacked books",
+    "prompt": "A still life of three closed hardcover books stacked on a table, red on the bottom, green in the middle, blue on top. A single brass key lies on the blue book.",
+    "seed": 1445,
+    "focus": "Check left, right, inside, behind, above and below independently of color and style."
+  },
+  {
+    "number": 96,
+    "group": "Kitchens and food",
+    "title": "Market still life",
+    "prompt": "A basket of fresh purple figs on striped linen, one fig cut in half revealing its red interior, a bee beside it. Painterly food photograph in raking late summer light.",
+    "seed": 1455,
+    "focus": "Inspect ingredients, texture, heat, shadows and contact between utensils and food."
+  },
+  {
+    "number": 97,
+    "group": "A story in one frame",
+    "title": "The last customer",
+    "prompt": "A lone elderly man sits at a counter in a nearly empty diner while an adult waitress turns the door sign. Rain streaks the windows, all other chairs stacked upside down on tables.",
+    "seed": 1465,
+    "focus": "Look for a clear relationship between the characters, a readable action and a setting that supports the story."
+  },
+  {
+    "number": 98,
+    "group": "Imagined worlds",
+    "title": "Desert observatory",
+    "prompt": "A monumental radio telescope half buried in rust-colored desert dunes. A small caravan of camels passes beneath its curved dish in the last light of two suns. Epic panoramic composition.",
+    "seed": 1475,
+    "focus": "Check whether the picture gives unfamiliar ideas a convincing sense of scale and structure."
+  },
+  {
+    "number": 99,
+    "group": "Framing and optics",
+    "title": "Inside the fridge",
+    "prompt": "View from inside an open refrigerator looking outward at a surprised adult cook in a yellow apron. Glass jars and a carton of milk frame the foreground on both sides.",
+    "seed": 1485,
+    "focus": "Check what is sharp, what is blurred and where the viewer stands relative to the subject."
+  },
+  {
+    "number": 100,
+    "group": "Complex scenes",
+    "title": "The illustrator",
+    "prompt": "Overhead photograph of an open sketchbook showing a drawing of a green parrot. A real green parrot perches on the top edge of the book. A yellow pencil lies across the blank left page.",
+    "seed": 1495,
+    "focus": "Check each requested element separately. One convincing detail can hide a missing object or a wrong relation."
+  }
+]
