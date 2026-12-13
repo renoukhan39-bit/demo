@@ -15,3 +15,13 @@ Seed **1321**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![River crossing · GenFirst · 512 × 512](02-wildlife-1-genfirst.png)](02-wildlife-1-genfirst.png) | [![River crossing · SeFi Turbo · 1024 × 1024](02-wildlife-1-sefi-1024.png)](02-wildlife-1-sefi-1024.png) |
+
+## First flight
+
+> A kingfisher rising out of a glassy river with a tiny silver fish in its beak, droplets suspended like beads, wings spread wide. High-speed wildlife photograph from the riverbank.
+
+Seed **1322**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![First flight · GenFirst · 512 × 512](02-wildlife-2-genfirst.png)](02-wildlife-2-genfirst.png) | [![First flight · SeFi Turbo · 1024 × 1024](02-wildlife-2-sefi-1024.png)](02-wildlife-2-sefi-1024.png) |
