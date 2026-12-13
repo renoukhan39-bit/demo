@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**16 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**17 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [A shared joke](11-portraits/README.md)
+## Latest comparison · [First light](12-weather/README.md)
 
-> An unposed close photograph of two elderly sisters laughing together on a veranda, one wearing round reading glasses and the other a blue shawl. Afternoon light brings out fine smile lines.
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at sunrise, thin mist, peach sky, still water.
 
-Seed **1411**
+Seed **1420**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![A shared joke · GenFirst · 512 × 512](11-portraits/11-portraits-1-genfirst.png)](11-portraits/11-portraits-1-genfirst.png) | [![A shared joke · SeFi Turbo · 1024 × 1024](11-portraits/11-portraits-1-sefi-1024.png)](11-portraits/11-portraits-1-sefi-1024.png) |
+| [![First light · GenFirst · 512 × 512](12-weather/12-weather-1-genfirst.png)](12-weather/12-weather-1-genfirst.png) | [![First light · SeFi Turbo · 1024 × 1024](12-weather/12-weather-1-sefi-1024.png)](12-weather/12-weather-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -30,7 +30,7 @@ Seed **1411**
 | [Motion and timing](09-action/README.md) | 1 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 1 / 5 |
 | [Faces and expression](11-portraits/README.md) | 1 / 5 |
-| One cabin, five conditions | 0 / 5 |
+| [One cabin, five conditions](12-weather/README.md) | 1 / 5 |
 | One subject, five art materials | 0 / 5 |
 | Spatial instructions | 0 / 5 |
 | Kitchens and food | 0 / 5 |

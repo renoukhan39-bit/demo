@@ -1,0 +1,17 @@
+[All comparisons](../README.md)
+
+# One cabin, five conditions
+
+Compare the same cabin and framing across weather and time of day. Watch the roof, trees and lake.
+
+Select an image to open the original PNG.
+
+## First light
+
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at sunrise, thin mist, peach sky, still water.
+
+Seed **1420**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![First light · GenFirst · 512 × 512](12-weather-1-genfirst.png)](12-weather-1-genfirst.png) | [![First light · SeFi Turbo · 1024 × 1024](12-weather-1-sefi-1024.png)](12-weather-1-sefi-1024.png) |
