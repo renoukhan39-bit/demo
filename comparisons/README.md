@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**29 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**30 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Repair bench](05-people/README.md)
+## Latest comparison · [Fresh bread](06-text/README.md)
 
-> Macro photograph of a watchmaker's hands placing a tiny brass gear into an open mechanical watch with fine tweezers. Felt work surface, sharply focused watch mechanism, soft amber task light.
+> A vintage wooden bakery sign hanging outside a brick shop that clearly reads "FRESH SOURDOUGH DAILY" in crisp painted letters.
 
-Seed **1352**
+Seed **1362**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Repair bench · GenFirst · 512 × 512](05-people/05-people-2-genfirst.png)](05-people/05-people-2-genfirst.png) | [![Repair bench · SeFi Turbo · 1024 × 1024](05-people/05-people-2-sefi-1024.png)](05-people/05-people-2-sefi-1024.png) |
+| [![Fresh bread · GenFirst · 512 × 512](06-text/06-text-2-genfirst.png)](06-text/06-text-2-genfirst.png) | [![Fresh bread · SeFi Turbo · 1024 × 1024](06-text/06-text-2-sefi-1024.png)](06-text/06-text-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -24,7 +24,7 @@ Seed **1352**
 | [Count and color](03-count/README.md) | 2 / 5 |
 | [Light after dark](04-night/README.md) | 2 / 5 |
 | [People at work](05-people/README.md) | 2 / 5 |
-| [Signs and lettering](06-text/README.md) | 1 / 5 |
+| [Signs and lettering](06-text/README.md) | 2 / 5 |
 | [Macro and miniature](07-scale/README.md) | 1 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 1 / 5 |
 | [Motion and timing](09-action/README.md) | 1 / 5 |
