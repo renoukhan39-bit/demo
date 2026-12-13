@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**80 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**81 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Selective focus](18-lenses/README.md)
+## Latest comparison · [Mountain campsite](19-constraints/README.md)
 
-> A tiny purple flower in sharp focus in a crack between paving stones. A crowded city street dissolves into large soft circles of light behind it. Photograph taken at pavement level.
+> A bright orange tent to the left of a small alpine lake. Two hikers stand to its right, one pointing at a snowy peak reflected in the lake. A campfire glows in the foreground.
 
-Seed **1484**
+Seed **1494**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Selective focus · GenFirst · 512 × 512](18-lenses/18-lenses-4-genfirst.png)](18-lenses/18-lenses-4-genfirst.png) | [![Selective focus · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-4-sefi-1024.png)](18-lenses/18-lenses-4-sefi-1024.png) |
+| [![Mountain campsite · GenFirst · 512 × 512](19-constraints/19-constraints-4-genfirst.png)](19-constraints/19-constraints-4-genfirst.png) | [![Mountain campsite · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-4-sefi-1024.png)](19-constraints/19-constraints-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -37,7 +37,7 @@ Seed **1484**
 | [A story in one frame](16-story/README.md) | 4 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 4 / 5 |
 | [Framing and optics](18-lenses/README.md) | 4 / 5 |
-| [Complex scenes](19-constraints/README.md) | 3 / 5 |
+| [Complex scenes](19-constraints/README.md) | 4 / 5 |
 
 ## How to read the results
 

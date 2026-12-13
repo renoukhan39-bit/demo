@@ -35,3 +35,13 @@ Seed **1493**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![After the concert · GenFirst · 512 × 512](19-constraints-3-genfirst.png)](19-constraints-3-genfirst.png) | [![After the concert · SeFi Turbo · 1024 × 1024](19-constraints-3-sefi-1024.png)](19-constraints-3-sefi-1024.png) |
+
+## Mountain campsite
+
+> A bright orange tent to the left of a small alpine lake. Two hikers stand to its right, one pointing at a snowy peak reflected in the lake. A campfire glows in the foreground.
+
+Seed **1494**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Mountain campsite · GenFirst · 512 × 512](19-constraints-4-genfirst.png)](19-constraints-4-genfirst.png) | [![Mountain campsite · SeFi Turbo · 1024 × 1024](19-constraints-4-sefi-1024.png)](19-constraints-4-sefi-1024.png) |
