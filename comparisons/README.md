@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**27 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**28 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Rain boots](03-count/README.md)
+## Latest comparison · [Lanterns on the lake](04-night/README.md)
 
-> A front-facing studio photograph of exactly four single rubber rain boots in a row on a white floor. From left to right the boots are red, yellow, blue and green.
+> At blue hour, a wooden canoe carrying a single glowing paper lantern drifts across a dark mountain lake. A long golden reflection leads toward the camera. Photographed from a low dock.
 
-Seed **1332**
+Seed **1342**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Rain boots · GenFirst · 512 × 512](03-count/03-count-2-genfirst.png)](03-count/03-count-2-genfirst.png) | [![Rain boots · SeFi Turbo · 1024 × 1024](03-count/03-count-2-sefi-1024.png)](03-count/03-count-2-sefi-1024.png) |
+| [![Lanterns on the lake · GenFirst · 512 × 512](04-night/04-night-2-genfirst.png)](04-night/04-night-2-genfirst.png) | [![Lanterns on the lake · SeFi Turbo · 1024 × 1024](04-night/04-night-2-sefi-1024.png)](04-night/04-night-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -22,7 +22,7 @@ Seed **1332**
 | [Five views of Jaipur](01-camera/README.md) | 2 / 5 |
 | [Close encounters](02-wildlife/README.md) | 2 / 5 |
 | [Count and color](03-count/README.md) | 2 / 5 |
-| [Light after dark](04-night/README.md) | 1 / 5 |
+| [Light after dark](04-night/README.md) | 2 / 5 |
 | [People at work](05-people/README.md) | 1 / 5 |
 | [Signs and lettering](06-text/README.md) | 1 / 5 |
 | [Macro and miniature](07-scale/README.md) | 1 / 5 |

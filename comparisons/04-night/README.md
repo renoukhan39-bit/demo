@@ -15,3 +15,13 @@ Seed **1341**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Chai in the rain · GenFirst · 512 × 512](04-night-1-genfirst.png)](04-night-1-genfirst.png) | [![Chai in the rain · SeFi Turbo · 1024 × 1024](04-night-1-sefi-1024.png)](04-night-1-sefi-1024.png) |
+
+## Lanterns on the lake
+
+> At blue hour, a wooden canoe carrying a single glowing paper lantern drifts across a dark mountain lake. A long golden reflection leads toward the camera. Photographed from a low dock.
+
+Seed **1342**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Lanterns on the lake · GenFirst · 512 × 512](04-night-2-genfirst.png)](04-night-2-genfirst.png) | [![Lanterns on the lake · SeFi Turbo · 1024 × 1024](04-night-2-sefi-1024.png)](04-night-2-sefi-1024.png) |
