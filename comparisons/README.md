@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**82 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**83 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Behind the bend](01-camera/README.md)
+## Latest comparison · [Elephants in the dust](02-wildlife/README.md)
 
-> A telephoto photograph from behind a yellow auto rickshaw driving away around a bend on a pink street in Jaipur, a turquoise shop shutter in the foreground, compressed layers of distant traffic.
+> A low, wide wildlife photograph of an adult elephant and its calf walking side by side through red dust, the calf sheltered under the adult's ear, late sunlight shining through the dust.
 
-Seed **1310**
+Seed **1325**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Behind the bend · GenFirst · 512 × 512](01-camera/01-camera-5-genfirst.png)](01-camera/01-camera-5-genfirst.png) | [![Behind the bend · SeFi Turbo · 1024 × 1024](01-camera/01-camera-5-sefi-1024.png)](01-camera/01-camera-5-sefi-1024.png) |
+| [![Elephants in the dust · GenFirst · 512 × 512](02-wildlife/02-wildlife-5-genfirst.png)](02-wildlife/02-wildlife-5-genfirst.png) | [![Elephants in the dust · SeFi Turbo · 1024 × 1024](02-wildlife/02-wildlife-5-sefi-1024.png)](02-wildlife/02-wildlife-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -20,7 +20,7 @@ Seed **1310**
 | --- | ---: |
 | [First comparisons](00-first-look/README.md) | 5 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 5 / 5 |
-| [Close encounters](02-wildlife/README.md) | 4 / 5 |
+| [Close encounters](02-wildlife/README.md) | 5 / 5 |
 | [Count and color](03-count/README.md) | 4 / 5 |
 | [Light after dark](04-night/README.md) | 4 / 5 |
 | [People at work](05-people/README.md) | 4 / 5 |

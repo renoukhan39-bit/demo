@@ -45,3 +45,13 @@ Seed **1324**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Blackbuck at dusk · GenFirst · 512 × 512](02-wildlife-4-genfirst.png)](02-wildlife-4-genfirst.png) | [![Blackbuck at dusk · SeFi Turbo · 1024 × 1024](02-wildlife-4-sefi-1024.png)](02-wildlife-4-sefi-1024.png) |
+
+## Elephants in the dust
+
+> A low, wide wildlife photograph of an adult elephant and its calf walking side by side through red dust, the calf sheltered under the adult's ear, late sunlight shining through the dust.
+
+Seed **1325**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Elephants in the dust · GenFirst · 512 × 512](02-wildlife-5-genfirst.png)](02-wildlife-5-genfirst.png) | [![Elephants in the dust · SeFi Turbo · 1024 × 1024](02-wildlife-5-sefi-1024.png)](02-wildlife-5-sefi-1024.png) |
