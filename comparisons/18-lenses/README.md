@@ -35,3 +35,13 @@ Seed **1483**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Telephoto layers · GenFirst · 512 × 512](18-lenses-3-genfirst.png)](18-lenses-3-genfirst.png) | [![Telephoto layers · SeFi Turbo · 1024 × 1024](18-lenses-3-sefi-1024.png)](18-lenses-3-sefi-1024.png) |
+
+## Selective focus
+
+> A tiny purple flower in sharp focus in a crack between paving stones. A crowded city street dissolves into large soft circles of light behind it. Photograph taken at pavement level.
+
+Seed **1484**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Selective focus · GenFirst · 512 × 512](18-lenses-4-genfirst.png)](18-lenses-4-genfirst.png) | [![Selective focus · SeFi Turbo · 1024 × 1024](18-lenses-4-sefi-1024.png)](18-lenses-4-sefi-1024.png) |
