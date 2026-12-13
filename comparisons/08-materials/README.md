@@ -45,3 +45,13 @@ Seed **1384**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Split surface · GenFirst · 512 × 512](08-materials-4-genfirst.png)](08-materials-4-genfirst.png) | [![Split surface · SeFi Turbo · 1024 × 1024](08-materials-4-sefi-1024.png)](08-materials-4-sefi-1024.png) |
+
+## Silk and stone
+
+> A sheer red silk scarf draped over a carved white marble bust. The stone features are faintly visible through the folds. Soft side-lit gallery photograph.
+
+Seed **1385**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Silk and stone · GenFirst · 512 × 512](08-materials-5-genfirst.png)](08-materials-5-genfirst.png) | [![Silk and stone · SeFi Turbo · 1024 × 1024](08-materials-5-sefi-1024.png)](08-materials-5-sefi-1024.png) |

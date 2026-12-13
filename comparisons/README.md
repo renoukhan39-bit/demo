@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**88 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**89 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Salt crystal](07-scale/README.md)
+## Latest comparison · [Silk and stone](08-materials/README.md)
 
-> Extreme macro photograph of a single cubic salt crystal on black slate beside the tip of a sewing needle. Hard sidelight reveals fine chipped edges and a sharp shadow.
+> A sheer red silk scarf draped over a carved white marble bust. The stone features are faintly visible through the folds. Soft side-lit gallery photograph.
 
-Seed **1375**
+Seed **1385**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Salt crystal · GenFirst · 512 × 512](07-scale/07-scale-5-genfirst.png)](07-scale/07-scale-5-genfirst.png) | [![Salt crystal · SeFi Turbo · 1024 × 1024](07-scale/07-scale-5-sefi-1024.png)](07-scale/07-scale-5-sefi-1024.png) |
+| [![Silk and stone · GenFirst · 512 × 512](08-materials/08-materials-5-genfirst.png)](08-materials/08-materials-5-genfirst.png) | [![Silk and stone · SeFi Turbo · 1024 × 1024](08-materials/08-materials-5-sefi-1024.png)](08-materials/08-materials-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -26,7 +26,7 @@ Seed **1375**
 | [People at work](05-people/README.md) | 5 / 5 |
 | [Signs and lettering](06-text/README.md) | 5 / 5 |
 | [Macro and miniature](07-scale/README.md) | 5 / 5 |
-| [Glass, metal and mirrors](08-materials/README.md) | 4 / 5 |
+| [Glass, metal and mirrors](08-materials/README.md) | 5 / 5 |
 | [Motion and timing](09-action/README.md) | 4 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 4 / 5 |
 | [Faces and expression](11-portraits/README.md) | 4 / 5 |
