@@ -25,3 +25,13 @@ Seed **1430**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Woodcut · GenFirst · 512 × 512](13-medium-2-genfirst.png)](13-medium-2-genfirst.png) | [![Woodcut · SeFi Turbo · 1024 × 1024](13-medium-2-sefi-1024.png)](13-medium-2-sefi-1024.png) |
+
+## Impasto
+
+> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Thick impasto oil painting, palette knife ridges, orange sunset reflected in violet waves.
+
+Seed **1430**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Impasto · GenFirst · 512 × 512](13-medium-3-genfirst.png)](13-medium-3-genfirst.png) | [![Impasto · SeFi Turbo · 1024 × 1024](13-medium-3-sefi-1024.png)](13-medium-3-sefi-1024.png) |
