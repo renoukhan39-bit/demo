@@ -35,3 +35,13 @@ Seed **1373**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Station in a suitcase · GenFirst · 512 × 512](07-scale-3-genfirst.png)](07-scale-3-genfirst.png) | [![Station in a suitcase · SeFi Turbo · 1024 × 1024](07-scale-3-sefi-1024.png)](07-scale-3-sefi-1024.png) |
+
+## Ocean in a cup
+
+> A tiny wooden sailboat riding a wave inside a blue porcelain teacup on a kitchen counter, full-size teaspoon beside the cup, whimsical photorealistic close-up.
+
+Seed **1374**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Ocean in a cup · GenFirst · 512 × 512](07-scale-4-genfirst.png)](07-scale-4-genfirst.png) | [![Ocean in a cup · SeFi Turbo · 1024 × 1024](07-scale-4-sefi-1024.png)](07-scale-4-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**68 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**69 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Ticket number](06-text/README.md)
+## Latest comparison · [Ocean in a cup](07-scale/README.md)
 
-> A minimalist red paper ticket lying flat on a cream table. The large black number "2047" is centered on the ticket between two perforated edges. Overhead studio photograph.
+> A tiny wooden sailboat riding a wave inside a blue porcelain teacup on a kitchen counter, full-size teaspoon beside the cup, whimsical photorealistic close-up.
 
-Seed **1364**
+Seed **1374**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Ticket number · GenFirst · 512 × 512](06-text/06-text-4-genfirst.png)](06-text/06-text-4-genfirst.png) | [![Ticket number · SeFi Turbo · 1024 × 1024](06-text/06-text-4-sefi-1024.png)](06-text/06-text-4-sefi-1024.png) |
+| [![Ocean in a cup · GenFirst · 512 × 512](07-scale/07-scale-4-genfirst.png)](07-scale/07-scale-4-genfirst.png) | [![Ocean in a cup · SeFi Turbo · 1024 × 1024](07-scale/07-scale-4-sefi-1024.png)](07-scale/07-scale-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -25,7 +25,7 @@ Seed **1364**
 | [Light after dark](04-night/README.md) | 4 / 5 |
 | [People at work](05-people/README.md) | 4 / 5 |
 | [Signs and lettering](06-text/README.md) | 4 / 5 |
-| [Macro and miniature](07-scale/README.md) | 3 / 5 |
+| [Macro and miniature](07-scale/README.md) | 4 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 3 / 5 |
 | [Motion and timing](09-action/README.md) | 3 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 3 / 5 |
