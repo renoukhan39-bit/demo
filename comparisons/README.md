@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**84 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**85 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Small fleet](03-count/README.md)
+## Latest comparison · [Lightning over the sea](04-night/README.md)
 
-> Aerial photograph of exactly five red fishing boats floating separately on turquoise water, arranged in a loose circle around one white buoy, clear midday light.
+> A tiny white lighthouse on black rocks in a night storm. A single fork of lightning lights up the clouds behind it while the lighthouse projects a narrow golden beam through rain.
 
-Seed **1335**
+Seed **1345**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Small fleet · GenFirst · 512 × 512](03-count/03-count-5-genfirst.png)](03-count/03-count-5-genfirst.png) | [![Small fleet · SeFi Turbo · 1024 × 1024](03-count/03-count-5-sefi-1024.png)](03-count/03-count-5-sefi-1024.png) |
+| [![Lightning over the sea · GenFirst · 512 × 512](04-night/04-night-5-genfirst.png)](04-night/04-night-5-genfirst.png) | [![Lightning over the sea · SeFi Turbo · 1024 × 1024](04-night/04-night-5-sefi-1024.png)](04-night/04-night-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -22,7 +22,7 @@ Seed **1335**
 | [Five views of Jaipur](01-camera/README.md) | 5 / 5 |
 | [Close encounters](02-wildlife/README.md) | 5 / 5 |
 | [Count and color](03-count/README.md) | 5 / 5 |
-| [Light after dark](04-night/README.md) | 4 / 5 |
+| [Light after dark](04-night/README.md) | 5 / 5 |
 | [People at work](05-people/README.md) | 4 / 5 |
 | [Signs and lettering](06-text/README.md) | 4 / 5 |
 | [Macro and miniature](07-scale/README.md) | 4 / 5 |

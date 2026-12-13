@@ -45,3 +45,13 @@ Seed **1344**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Candlelit dinner · GenFirst · 512 × 512](04-night-4-genfirst.png)](04-night-4-genfirst.png) | [![Candlelit dinner · SeFi Turbo · 1024 × 1024](04-night-4-sefi-1024.png)](04-night-4-sefi-1024.png) |
+
+## Lightning over the sea
+
+> A tiny white lighthouse on black rocks in a night storm. A single fork of lightning lights up the clouds behind it while the lighthouse projects a narrow golden beam through rain.
+
+Seed **1345**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Lightning over the sea · GenFirst · 512 × 512](04-night-5-genfirst.png)](04-night-5-genfirst.png) | [![Lightning over the sea · SeFi Turbo · 1024 × 1024](04-night-5-sefi-1024.png)](04-night-5-sefi-1024.png) |
