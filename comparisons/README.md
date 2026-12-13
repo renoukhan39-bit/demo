@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**17 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**18 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [First light](12-weather/README.md)
+## Latest comparison · [Watercolor](13-medium/README.md)
 
-> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at sunrise, thin mist, peach sky, still water.
+> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Transparent watercolor on rough ivory paper, loose washes, soft edges and pigment blooms.
 
-Seed **1420**
+Seed **1430**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![First light · GenFirst · 512 × 512](12-weather/12-weather-1-genfirst.png)](12-weather/12-weather-1-genfirst.png) | [![First light · SeFi Turbo · 1024 × 1024](12-weather/12-weather-1-sefi-1024.png)](12-weather/12-weather-1-sefi-1024.png) |
+| [![Watercolor · GenFirst · 512 × 512](13-medium/13-medium-1-genfirst.png)](13-medium/13-medium-1-genfirst.png) | [![Watercolor · SeFi Turbo · 1024 × 1024](13-medium/13-medium-1-sefi-1024.png)](13-medium/13-medium-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -31,7 +31,7 @@ Seed **1420**
 | [Architecture and depth](10-architecture/README.md) | 1 / 5 |
 | [Faces and expression](11-portraits/README.md) | 1 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 1 / 5 |
-| One subject, five art materials | 0 / 5 |
+| [One subject, five art materials](13-medium/README.md) | 1 / 5 |
 | Spatial instructions | 0 / 5 |
 | Kitchens and food | 0 / 5 |
 | A story in one frame | 0 / 5 |
