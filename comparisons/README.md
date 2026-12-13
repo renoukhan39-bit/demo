@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**0 of 100** pairs at each model’s default resolution · [**4 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**0 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest equal-size check · [Autumn lake · seed 44](00-first-look/README.md)
+## Latest equal-size check · [Red mug · seed 8](00-first-look/README.md)
 
-> An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.
+> A photo of a red ceramic mug to the left of two yellow lemons on a pale blue table.
 
-Seed **44**
+Seed **8**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 512 × 512 |
 | --- | --- |
-| [![Autumn lake · seed 44 · GenFirst · 512 × 512](00-first-look/deer-forty-four-genfirst.png)](00-first-look/deer-forty-four-genfirst.png) | [![Autumn lake · seed 44 · SeFi Turbo · 512 × 512](00-first-look/deer-forty-four-sefi-512.png)](00-first-look/deer-forty-four-sefi-512.png) |
+| [![Red mug · seed 8 · GenFirst · 512 × 512](00-first-look/mug-eight-genfirst.png)](00-first-look/mug-eight-genfirst.png) | [![Red mug · seed 8 · SeFi Turbo · 512 × 512](00-first-look/mug-eight-sefi-512.png)](00-first-look/mug-eight-sefi-512.png) |
 
 ## Browse by subject
 
