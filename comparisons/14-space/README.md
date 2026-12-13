@@ -35,3 +35,13 @@ Seed **1443**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Inside the bowl · GenFirst · 512 × 512](14-space-3-genfirst.png)](14-space-3-genfirst.png) | [![Inside the bowl · SeFi Turbo · 1024 × 1024](14-space-3-sefi-1024.png)](14-space-3-sefi-1024.png) |
+
+## Cat under chair
+
+> A black cat sleeping underneath a yellow wooden chair. A white cat sits on the chair looking down at the black cat. A plain green wall in the background, full view from the side.
+
+Seed **1444**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Cat under chair · GenFirst · 512 × 512](14-space-4-genfirst.png)](14-space-4-genfirst.png) | [![Cat under chair · SeFi Turbo · 1024 × 1024](14-space-4-sefi-1024.png)](14-space-4-sefi-1024.png) |
