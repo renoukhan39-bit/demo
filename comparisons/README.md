@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**22 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**23 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Whale library](17-worlds/README.md)
+## Latest comparison · [Through a keyhole](18-lenses/README.md)
 
-> An immense blue whale floating in the air between towering bookshelves in a vaulted library, a tiny adult librarian on a ladder looks up. Sunbeams full of dust, detailed surreal illustration.
+> View through a large dark keyhole into a sunlit garden. A single bright red bicycle rests beside a white bench. The recognizable keyhole silhouette frames the scene on all sides.
 
-Seed **1471**
+Seed **1481**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Whale library · GenFirst · 512 × 512](17-worlds/17-worlds-1-genfirst.png)](17-worlds/17-worlds-1-genfirst.png) | [![Whale library · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-1-sefi-1024.png)](17-worlds/17-worlds-1-sefi-1024.png) |
+| [![Through a keyhole · GenFirst · 512 × 512](18-lenses/18-lenses-1-genfirst.png)](18-lenses/18-lenses-1-genfirst.png) | [![Through a keyhole · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-1-sefi-1024.png)](18-lenses/18-lenses-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -36,7 +36,7 @@ Seed **1471**
 | [Kitchens and food](15-food/README.md) | 1 / 5 |
 | [A story in one frame](16-story/README.md) | 1 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 1 / 5 |
-| Framing and optics | 0 / 5 |
+| [Framing and optics](18-lenses/README.md) | 1 / 5 |
 | Complex scenes | 0 / 5 |
 
 ## How to read the results

@@ -1,0 +1,17 @@
+[All comparisons](../README.md)
+
+# Framing and optics
+
+Check what is sharp, what is blurred and where the viewer stands relative to the subject.
+
+Select an image to open the original PNG.
+
+## Through a keyhole
+
+> View through a large dark keyhole into a sunlit garden. A single bright red bicycle rests beside a white bench. The recognizable keyhole silhouette frames the scene on all sides.
+
+Seed **1481**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Through a keyhole · GenFirst · 512 × 512](18-lenses-1-genfirst.png)](18-lenses-1-genfirst.png) | [![Through a keyhole · SeFi Turbo · 1024 × 1024](18-lenses-1-sefi-1024.png)](18-lenses-1-sefi-1024.png) |
