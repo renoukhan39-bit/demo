@@ -15,3 +15,13 @@ Seed **1441**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Tea for two · GenFirst · 512 × 512](14-space-1-genfirst.png)](14-space-1-genfirst.png) | [![Tea for two · SeFi Turbo · 1024 × 1024](14-space-1-sefi-1024.png)](14-space-1-sefi-1024.png) |
+
+## Suspended forms
+
+> A glossy blue sphere floating directly above a matte yellow cube. A tiny red pyramid sits to the right of the cube. Minimal studio still life, soft shadows on a white floor.
+
+Seed **1442**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Suspended forms · GenFirst · 512 × 512](14-space-2-genfirst.png)](14-space-2-genfirst.png) | [![Suspended forms · SeFi Turbo · 1024 × 1024](14-space-2-sefi-1024.png)](14-space-2-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**37 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**38 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Woodcut](13-medium/README.md)
+## Latest comparison · [Suspended forms](14-space/README.md)
 
-> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Two-color woodcut print, hand-carved hatching, flat navy ink and bold negative space.
+> A glossy blue sphere floating directly above a matte yellow cube. A tiny red pyramid sits to the right of the cube. Minimal studio still life, soft shadows on a white floor.
 
-Seed **1430**
+Seed **1442**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Woodcut · GenFirst · 512 × 512](13-medium/13-medium-2-genfirst.png)](13-medium/13-medium-2-genfirst.png) | [![Woodcut · SeFi Turbo · 1024 × 1024](13-medium/13-medium-2-sefi-1024.png)](13-medium/13-medium-2-sefi-1024.png) |
+| [![Suspended forms · GenFirst · 512 × 512](14-space/14-space-2-genfirst.png)](14-space/14-space-2-genfirst.png) | [![Suspended forms · SeFi Turbo · 1024 × 1024](14-space/14-space-2-sefi-1024.png)](14-space/14-space-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -32,7 +32,7 @@ Seed **1430**
 | [Faces and expression](11-portraits/README.md) | 2 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 2 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 2 / 5 |
-| [Spatial instructions](14-space/README.md) | 1 / 5 |
+| [Spatial instructions](14-space/README.md) | 2 / 5 |
 | [Kitchens and food](15-food/README.md) | 1 / 5 |
 | [A story in one frame](16-story/README.md) | 1 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 1 / 5 |
