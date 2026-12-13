@@ -25,3 +25,13 @@ Seed **1442**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Suspended forms · GenFirst · 512 × 512](14-space-2-genfirst.png)](14-space-2-genfirst.png) | [![Suspended forms · SeFi Turbo · 1024 × 1024](14-space-2-sefi-1024.png)](14-space-2-sefi-1024.png) |
+
+## Inside the bowl
+
+> A glass bowl contains a single red apple. A green apple sits outside the bowl on its left. A silver spoon rests in front of the bowl. Clear product photograph.
+
+Seed **1443**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Inside the bowl · GenFirst · 512 × 512](14-space-3-genfirst.png)](14-space-3-genfirst.png) | [![Inside the bowl · SeFi Turbo · 1024 × 1024](14-space-3-sefi-1024.png)](14-space-3-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**56 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**57 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Impasto](13-medium/README.md)
+## Latest comparison · [Inside the bowl](14-space/README.md)
 
-> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Thick impasto oil painting, palette knife ridges, orange sunset reflected in violet waves.
+> A glass bowl contains a single red apple. A green apple sits outside the bowl on its left. A silver spoon rests in front of the bowl. Clear product photograph.
 
-Seed **1430**
+Seed **1443**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Impasto · GenFirst · 512 × 512](13-medium/13-medium-3-genfirst.png)](13-medium/13-medium-3-genfirst.png) | [![Impasto · SeFi Turbo · 1024 × 1024](13-medium/13-medium-3-sefi-1024.png)](13-medium/13-medium-3-sefi-1024.png) |
+| [![Inside the bowl · GenFirst · 512 × 512](14-space/14-space-3-genfirst.png)](14-space/14-space-3-genfirst.png) | [![Inside the bowl · SeFi Turbo · 1024 × 1024](14-space/14-space-3-sefi-1024.png)](14-space/14-space-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -32,7 +32,7 @@ Seed **1430**
 | [Faces and expression](11-portraits/README.md) | 3 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 3 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 3 / 5 |
-| [Spatial instructions](14-space/README.md) | 2 / 5 |
+| [Spatial instructions](14-space/README.md) | 3 / 5 |
 | [Kitchens and food](15-food/README.md) | 2 / 5 |
 | [A story in one frame](16-story/README.md) | 2 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 2 / 5 |
