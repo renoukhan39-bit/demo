@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**13 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**14 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Mirror in the rain](08-materials/README.md)
+## Latest comparison · [Flying colors](09-action/README.md)
 
-> Close photograph of a rain-speckled motorcycle rear-view mirror showing a bright orange sunset behind the rider. Beyond the mirror the road ahead is dark blue and softly blurred.
+> Low-angle sports photograph of an adult skateboarder in a red jacket mid-jump above a concrete skate bowl. Board beneath both shoes, one arm raised for balance, clear blue sky.
 
-Seed **1381**
+Seed **1391**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Mirror in the rain · GenFirst · 512 × 512](08-materials/08-materials-1-genfirst.png)](08-materials/08-materials-1-genfirst.png) | [![Mirror in the rain · SeFi Turbo · 1024 × 1024](08-materials/08-materials-1-sefi-1024.png)](08-materials/08-materials-1-sefi-1024.png) |
+| [![Flying colors · GenFirst · 512 × 512](09-action/09-action-1-genfirst.png)](09-action/09-action-1-genfirst.png) | [![Flying colors · SeFi Turbo · 1024 × 1024](09-action/09-action-1-sefi-1024.png)](09-action/09-action-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -27,7 +27,7 @@ Seed **1381**
 | [Signs and lettering](06-text/README.md) | 1 / 5 |
 | [Macro and miniature](07-scale/README.md) | 1 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 1 / 5 |
-| Motion and timing | 0 / 5 |
+| [Motion and timing](09-action/README.md) | 1 / 5 |
 | Architecture and depth | 0 / 5 |
 | Faces and expression | 0 / 5 |
 | One cabin, five conditions | 0 / 5 |
