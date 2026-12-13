@@ -25,3 +25,13 @@ Seed **1372**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Bee in flight · GenFirst · 512 × 512](07-scale-2-genfirst.png)](07-scale-2-genfirst.png) | [![Bee in flight · SeFi Turbo · 1024 × 1024](07-scale-2-sefi-1024.png)](07-scale-2-sefi-1024.png) |
+
+## Station in a suitcase
+
+> A miniature railway station built inside an open vintage leather suitcase, tiny lamps glowing beside the tracks, full-size brass latch in the foreground. Tilt-shift photograph on a desk.
+
+Seed **1373**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Station in a suitcase · GenFirst · 512 × 512](07-scale-3-genfirst.png)](07-scale-3-genfirst.png) | [![Station in a suitcase · SeFi Turbo · 1024 × 1024](07-scale-3-sefi-1024.png)](07-scale-3-sefi-1024.png) |
