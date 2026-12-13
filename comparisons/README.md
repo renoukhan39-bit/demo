@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**94 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**95 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Clay sculpture](13-medium/README.md)
+## Latest comparison · [Stacked books](14-space/README.md)
 
-> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Handmade miniature clay diorama, visible fingerprints, rounded shapes, studio lighting and a pale turquoise backdrop.
+> A still life of three closed hardcover books stacked on a table, red on the bottom, green in the middle, blue on top. A single brass key lies on the blue book.
 
-Seed **1430**
+Seed **1445**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Clay sculpture · GenFirst · 512 × 512](13-medium/13-medium-5-genfirst.png)](13-medium/13-medium-5-genfirst.png) | [![Clay sculpture · SeFi Turbo · 1024 × 1024](13-medium/13-medium-5-sefi-1024.png)](13-medium/13-medium-5-sefi-1024.png) |
+| [![Stacked books · GenFirst · 512 × 512](14-space/14-space-5-genfirst.png)](14-space/14-space-5-genfirst.png) | [![Stacked books · SeFi Turbo · 1024 × 1024](14-space/14-space-5-sefi-1024.png)](14-space/14-space-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -32,7 +32,7 @@ Seed **1430**
 | [Faces and expression](11-portraits/README.md) | 5 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 5 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 5 / 5 |
-| [Spatial instructions](14-space/README.md) | 4 / 5 |
+| [Spatial instructions](14-space/README.md) | 5 / 5 |
 | [Kitchens and food](15-food/README.md) | 4 / 5 |
 | [A story in one frame](16-story/README.md) | 4 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 4 / 5 |

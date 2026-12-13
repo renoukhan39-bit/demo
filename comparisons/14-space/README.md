@@ -45,3 +45,13 @@ Seed **1444**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Cat under chair · GenFirst · 512 × 512](14-space-4-genfirst.png)](14-space-4-genfirst.png) | [![Cat under chair · SeFi Turbo · 1024 × 1024](14-space-4-sefi-1024.png)](14-space-4-sefi-1024.png) |
+
+## Stacked books
+
+> A still life of three closed hardcover books stacked on a table, red on the bottom, green in the middle, blue on top. A single brass key lies on the blue book.
+
+Seed **1445**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Stacked books · GenFirst · 512 × 512](14-space-5-genfirst.png)](14-space-5-genfirst.png) | [![Stacked books · SeFi Turbo · 1024 × 1024](14-space-5-sefi-1024.png)](14-space-5-sefi-1024.png) |
