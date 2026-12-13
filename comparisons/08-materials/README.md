@@ -35,3 +35,13 @@ Seed **1383**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Chrome coffee pot · GenFirst · 512 × 512](08-materials-3-genfirst.png)](08-materials-3-genfirst.png) | [![Chrome coffee pot · SeFi Turbo · 1024 × 1024](08-materials-3-sefi-1024.png)](08-materials-3-sefi-1024.png) |
+
+## Split surface
+
+> A split-level underwater photograph. Above the waterline is a small wooden canoe on a clear turquoise lagoon. Below it a sea turtle glides above white sand. The waterline crosses the middle of the frame.
+
+Seed **1384**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Split surface · GenFirst · 512 × 512](08-materials-4-genfirst.png)](08-materials-4-genfirst.png) | [![Split surface · SeFi Turbo · 1024 × 1024](08-materials-4-sefi-1024.png)](08-materials-4-sefi-1024.png) |

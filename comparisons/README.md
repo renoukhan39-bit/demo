@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**69 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**70 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Ocean in a cup](07-scale/README.md)
+## Latest comparison · [Split surface](08-materials/README.md)
 
-> A tiny wooden sailboat riding a wave inside a blue porcelain teacup on a kitchen counter, full-size teaspoon beside the cup, whimsical photorealistic close-up.
+> A split-level underwater photograph. Above the waterline is a small wooden canoe on a clear turquoise lagoon. Below it a sea turtle glides above white sand. The waterline crosses the middle of the frame.
 
-Seed **1374**
+Seed **1384**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Ocean in a cup · GenFirst · 512 × 512](07-scale/07-scale-4-genfirst.png)](07-scale/07-scale-4-genfirst.png) | [![Ocean in a cup · SeFi Turbo · 1024 × 1024](07-scale/07-scale-4-sefi-1024.png)](07-scale/07-scale-4-sefi-1024.png) |
+| [![Split surface · GenFirst · 512 × 512](08-materials/08-materials-4-genfirst.png)](08-materials/08-materials-4-genfirst.png) | [![Split surface · SeFi Turbo · 1024 × 1024](08-materials/08-materials-4-sefi-1024.png)](08-materials/08-materials-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -26,7 +26,7 @@ Seed **1374**
 | [People at work](05-people/README.md) | 4 / 5 |
 | [Signs and lettering](06-text/README.md) | 4 / 5 |
 | [Macro and miniature](07-scale/README.md) | 4 / 5 |
-| [Glass, metal and mirrors](08-materials/README.md) | 3 / 5 |
+| [Glass, metal and mirrors](08-materials/README.md) | 4 / 5 |
 | [Motion and timing](09-action/README.md) | 3 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 3 / 5 |
 | [Faces and expression](11-portraits/README.md) | 3 / 5 |
