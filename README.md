@@ -1,5 +1,13 @@
 # Music and image gallery
 
+## GenFirst image tests
+
+[View the original PNGs, prompts and seeds](images/genfirst/README.md)
+
+| Mug and lemons | Lion at the station | Deer at the lake |
+| --- | --- | --- |
+| [![Red mug and two lemons](images/genfirst/mug-and-lemons.png)](images/genfirst/mug-and-lemons.png) | [![Lion beside a red train](images/genfirst/lion-at-the-station.png)](images/genfirst/lion-at-the-station.png) | [![Deer drinking at sunset](images/genfirst/deer-at-the-lake.png)](images/genfirst/deer-at-the-lake.png) |
+
 ## Wide Awake
 
 [Listen to the MP3](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/wide-awake.mp3) · [Download the lossless FLAC](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/wide-awake.flac)
