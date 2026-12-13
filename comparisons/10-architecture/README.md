@@ -45,3 +45,13 @@ Seed **1404**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Courtyard framed · GenFirst · 512 × 512](10-architecture-4-genfirst.png)](10-architecture-4-genfirst.png) | [![Courtyard framed · SeFi Turbo · 1024 × 1024](10-architecture-4-sefi-1024.png)](10-architecture-4-sefi-1024.png) |
+
+## Cutaway home
+
+> An isometric architectural cutaway of a compact two-story house with a kitchen downstairs and bedroom upstairs, an internal staircase connects the floors. Precise ink lines and muted watercolor on white.
+
+Seed **1405**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Cutaway home · GenFirst · 512 × 512](10-architecture-5-genfirst.png)](10-architecture-5-genfirst.png) | [![Cutaway home · SeFi Turbo · 1024 × 1024](10-architecture-5-sefi-1024.png)](10-architecture-5-sefi-1024.png) |
