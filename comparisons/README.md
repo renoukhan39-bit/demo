@@ -1,24 +1,24 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**3 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**4 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [River crossing](02-wildlife/README.md)
+## Latest comparison · [Autumn lake · seed 7](00-first-look/README.md)
 
-> A water-level wildlife photograph of a Bengal tiger swimming toward the camera in a misty mangrove channel, just the head and top of the striped back above water, ripples spreading from the whiskers.
+> An oil painting of five deer drinking water at the edge of a woodland lake, autumn trees reflected in the water, warm evening light.
 
-Seed **1321**
+Seed **7**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![River crossing · GenFirst · 512 × 512](02-wildlife/02-wildlife-1-genfirst.png)](02-wildlife/02-wildlife-1-genfirst.png) | [![River crossing · SeFi Turbo · 1024 × 1024](02-wildlife/02-wildlife-1-sefi-1024.png)](02-wildlife/02-wildlife-1-sefi-1024.png) |
+| [![Autumn lake · seed 7 · GenFirst · 512 × 512](00-first-look/deer-seven-genfirst.png)](00-first-look/deer-seven-genfirst.png) | [![Autumn lake · seed 7 · SeFi Turbo · 1024 × 1024](00-first-look/deer-seven-sefi-1024.png)](00-first-look/deer-seven-sefi-1024.png) |
 
 ## Browse by subject
 
 | Collection | Default-size pairs |
 | --- | ---: |
-| [First comparisons](00-first-look/README.md) | 1 / 5 |
+| [First comparisons](00-first-look/README.md) | 2 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 1 / 5 |
 | [Close encounters](02-wildlife/README.md) | 1 / 5 |
 | Count and color | 0 / 5 |
