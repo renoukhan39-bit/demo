@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**30 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**31 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Fresh bread](06-text/README.md)
+## Latest comparison · [Bee in flight](07-scale/README.md)
 
-> A vintage wooden bakery sign hanging outside a brick shop that clearly reads "FRESH SOURDOUGH DAILY" in crisp painted letters.
+> A honeybee hovering beside a purple lavender flower, side view through a macro lens. Tiny pollen grains on its legs and translucent wings catching the morning sun.
 
-Seed **1362**
+Seed **1372**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Fresh bread · GenFirst · 512 × 512](06-text/06-text-2-genfirst.png)](06-text/06-text-2-genfirst.png) | [![Fresh bread · SeFi Turbo · 1024 × 1024](06-text/06-text-2-sefi-1024.png)](06-text/06-text-2-sefi-1024.png) |
+| [![Bee in flight · GenFirst · 512 × 512](07-scale/07-scale-2-genfirst.png)](07-scale/07-scale-2-genfirst.png) | [![Bee in flight · SeFi Turbo · 1024 × 1024](07-scale/07-scale-2-sefi-1024.png)](07-scale/07-scale-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -25,7 +25,7 @@ Seed **1362**
 | [Light after dark](04-night/README.md) | 2 / 5 |
 | [People at work](05-people/README.md) | 2 / 5 |
 | [Signs and lettering](06-text/README.md) | 2 / 5 |
-| [Macro and miniature](07-scale/README.md) | 1 / 5 |
+| [Macro and miniature](07-scale/README.md) | 2 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 1 / 5 |
 | [Motion and timing](09-action/README.md) | 1 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 1 / 5 |

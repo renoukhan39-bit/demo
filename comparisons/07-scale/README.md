@@ -15,3 +15,13 @@ Seed **1371**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Dew lens · GenFirst · 512 × 512](07-scale-1-genfirst.png)](07-scale-1-genfirst.png) | [![Dew lens · SeFi Turbo · 1024 × 1024](07-scale-1-sefi-1024.png)](07-scale-1-sefi-1024.png) |
+
+## Bee in flight
+
+> A honeybee hovering beside a purple lavender flower, side view through a macro lens. Tiny pollen grains on its legs and translucent wings catching the morning sun.
+
+Seed **1372**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Bee in flight · GenFirst · 512 × 512](07-scale-2-genfirst.png)](07-scale-2-genfirst.png) | [![Bee in flight · SeFi Turbo · 1024 × 1024](07-scale-2-sefi-1024.png)](07-scale-2-sefi-1024.png) |
