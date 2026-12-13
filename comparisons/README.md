@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**42 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**43 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Fisheye library](18-lenses/README.md)
+## Latest comparison · [Chess café](19-constraints/README.md)
 
-> Extreme fisheye view inside a circular library, curving bookshelves wrapping around the edges of the frame. A round globe stands in the exact center, directly below a chandelier.
+> Two elderly men facing each other over a chessboard at an outdoor cafe. A red mug sits beside the player in white. A black-and-white cat sleeps on the empty third chair.
 
-Seed **1482**
+Seed **1492**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Fisheye library · GenFirst · 512 × 512](18-lenses/18-lenses-2-genfirst.png)](18-lenses/18-lenses-2-genfirst.png) | [![Fisheye library · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-2-sefi-1024.png)](18-lenses/18-lenses-2-sefi-1024.png) |
+| [![Chess café · GenFirst · 512 × 512](19-constraints/19-constraints-2-genfirst.png)](19-constraints/19-constraints-2-genfirst.png) | [![Chess café · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-2-sefi-1024.png)](19-constraints/19-constraints-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -37,7 +37,7 @@ Seed **1482**
 | [A story in one frame](16-story/README.md) | 2 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 2 / 5 |
 | [Framing and optics](18-lenses/README.md) | 2 / 5 |
-| [Complex scenes](19-constraints/README.md) | 1 / 5 |
+| [Complex scenes](19-constraints/README.md) | 2 / 5 |
 
 ## How to read the results
 
