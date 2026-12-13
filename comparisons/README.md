@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**21 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**22 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Missed connection](16-story/README.md)
+## Latest comparison · [Whale library](17-worlds/README.md)
 
-> A woman in a yellow raincoat stands on a railway platform with an unopened letter as the last blue carriage disappears into the fog. Wide cinematic still with empty space ahead of her.
+> An immense blue whale floating in the air between towering bookshelves in a vaulted library, a tiny adult librarian on a ladder looks up. Sunbeams full of dust, detailed surreal illustration.
 
-Seed **1461**
+Seed **1471**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Missed connection · GenFirst · 512 × 512](16-story/16-story-1-genfirst.png)](16-story/16-story-1-genfirst.png) | [![Missed connection · SeFi Turbo · 1024 × 1024](16-story/16-story-1-sefi-1024.png)](16-story/16-story-1-sefi-1024.png) |
+| [![Whale library · GenFirst · 512 × 512](17-worlds/17-worlds-1-genfirst.png)](17-worlds/17-worlds-1-genfirst.png) | [![Whale library · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-1-sefi-1024.png)](17-worlds/17-worlds-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -35,7 +35,7 @@ Seed **1461**
 | [Spatial instructions](14-space/README.md) | 1 / 5 |
 | [Kitchens and food](15-food/README.md) | 1 / 5 |
 | [A story in one frame](16-story/README.md) | 1 / 5 |
-| Imagined worlds | 0 / 5 |
+| [Imagined worlds](17-worlds/README.md) | 1 / 5 |
 | Framing and optics | 0 / 5 |
 | Complex scenes | 0 / 5 |
 
