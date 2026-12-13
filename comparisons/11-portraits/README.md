@@ -25,3 +25,13 @@ Seed **1412**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Window seat · GenFirst · 512 × 512](11-portraits-2-genfirst.png)](11-portraits-2-genfirst.png) | [![Window seat · SeFi Turbo · 1024 × 1024](11-portraits-2-sefi-1024.png)](11-portraits-2-sefi-1024.png) |
+
+## The mechanic
+
+> Environmental portrait of a middle-aged motorcycle mechanic with gray curls and a small streak of grease on his cheek. He stands with folded arms in a sunlit workshop, looking calmly into the lens.
+
+Seed **1413**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![The mechanic · GenFirst · 512 × 512](11-portraits-3-genfirst.png)](11-portraits-3-genfirst.png) | [![The mechanic · SeFi Turbo · 1024 × 1024](11-portraits-3-sefi-1024.png)](11-portraits-3-sefi-1024.png) |

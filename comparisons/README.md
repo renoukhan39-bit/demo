@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**53 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**54 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Long corridor](10-architecture/README.md)
+## Latest comparison · [The mechanic](11-portraits/README.md)
 
-> A single-point perspective photograph of a long corridor of white stone arches. One blue door sits exactly at the vanishing point. Strong afternoon shadows cross the checkered floor.
+> Environmental portrait of a middle-aged motorcycle mechanic with gray curls and a small streak of grease on his cheek. He stands with folded arms in a sunlit workshop, looking calmly into the lens.
 
-Seed **1403**
+Seed **1413**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Long corridor · GenFirst · 512 × 512](10-architecture/10-architecture-3-genfirst.png)](10-architecture/10-architecture-3-genfirst.png) | [![Long corridor · SeFi Turbo · 1024 × 1024](10-architecture/10-architecture-3-sefi-1024.png)](10-architecture/10-architecture-3-sefi-1024.png) |
+| [![The mechanic · GenFirst · 512 × 512](11-portraits/11-portraits-3-genfirst.png)](11-portraits/11-portraits-3-genfirst.png) | [![The mechanic · SeFi Turbo · 1024 × 1024](11-portraits/11-portraits-3-sefi-1024.png)](11-portraits/11-portraits-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -29,7 +29,7 @@ Seed **1403**
 | [Glass, metal and mirrors](08-materials/README.md) | 3 / 5 |
 | [Motion and timing](09-action/README.md) | 3 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 3 / 5 |
-| [Faces and expression](11-portraits/README.md) | 2 / 5 |
+| [Faces and expression](11-portraits/README.md) | 3 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 2 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 2 / 5 |
 | [Spatial instructions](14-space/README.md) | 2 / 5 |
