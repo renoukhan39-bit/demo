@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**23 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**24 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Through a keyhole](18-lenses/README.md)
+## Latest comparison · [Market crossing](19-constraints/README.md)
 
-> View through a large dark keyhole into a sunlit garden. A single bright red bicycle rests beside a white bench. The recognizable keyhole silhouette frames the scene on all sides.
+> A high-angle photograph of a busy Indian flower market, a blue bicycle leaning against a yellow cart full of orange marigolds, a white dog asleep in the cart's shadow, pink umbrellas in the distance.
 
-Seed **1481**
+Seed **1491**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Through a keyhole · GenFirst · 512 × 512](18-lenses/18-lenses-1-genfirst.png)](18-lenses/18-lenses-1-genfirst.png) | [![Through a keyhole · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-1-sefi-1024.png)](18-lenses/18-lenses-1-sefi-1024.png) |
+| [![Market crossing · GenFirst · 512 × 512](19-constraints/19-constraints-1-genfirst.png)](19-constraints/19-constraints-1-genfirst.png) | [![Market crossing · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-1-sefi-1024.png)](19-constraints/19-constraints-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -37,7 +37,7 @@ Seed **1481**
 | [A story in one frame](16-story/README.md) | 1 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 1 / 5 |
 | [Framing and optics](18-lenses/README.md) | 1 / 5 |
-| Complex scenes | 0 / 5 |
+| [Complex scenes](19-constraints/README.md) | 1 / 5 |
 
 ## How to read the results
 
