@@ -35,3 +35,13 @@ Seed **1403**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Long corridor · GenFirst · 512 × 512](10-architecture-3-genfirst.png)](10-architecture-3-genfirst.png) | [![Long corridor · SeFi Turbo · 1024 × 1024](10-architecture-3-sefi-1024.png)](10-architecture-3-sefi-1024.png) |
+
+## Courtyard framed
+
+> View through a carved wooden doorway into a sunlit courtyard with a small fountain. A second arch frames a distant flowering tree. Deep shadows in the foreground, bright plaster walls.
+
+Seed **1404**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Courtyard framed · GenFirst · 512 × 512](10-architecture-4-genfirst.png)](10-architecture-4-genfirst.png) | [![Courtyard framed · SeFi Turbo · 1024 × 1024](10-architecture-4-sefi-1024.png)](10-architecture-4-sefi-1024.png) |

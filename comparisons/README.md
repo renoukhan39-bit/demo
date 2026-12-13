@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**71 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**72 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Monsoon dance](09-action/README.md)
+## Latest comparison · [Courtyard framed](10-architecture/README.md)
 
-> An adult dancer in a flowing crimson sari spins in a stone courtyard after rain, the fabric fanning into a circle. A high-angle photograph captures the reflection in a shallow puddle.
+> View through a carved wooden doorway into a sunlit courtyard with a small fountain. A second arch frames a distant flowering tree. Deep shadows in the foreground, bright plaster walls.
 
-Seed **1394**
+Seed **1404**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Monsoon dance · GenFirst · 512 × 512](09-action/09-action-4-genfirst.png)](09-action/09-action-4-genfirst.png) | [![Monsoon dance · SeFi Turbo · 1024 × 1024](09-action/09-action-4-sefi-1024.png)](09-action/09-action-4-sefi-1024.png) |
+| [![Courtyard framed · GenFirst · 512 × 512](10-architecture/10-architecture-4-genfirst.png)](10-architecture/10-architecture-4-genfirst.png) | [![Courtyard framed · SeFi Turbo · 1024 × 1024](10-architecture/10-architecture-4-sefi-1024.png)](10-architecture/10-architecture-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -28,7 +28,7 @@ Seed **1394**
 | [Macro and miniature](07-scale/README.md) | 4 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 4 / 5 |
 | [Motion and timing](09-action/README.md) | 4 / 5 |
-| [Architecture and depth](10-architecture/README.md) | 3 / 5 |
+| [Architecture and depth](10-architecture/README.md) | 4 / 5 |
 | [Faces and expression](11-portraits/README.md) | 3 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 3 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 3 / 5 |
