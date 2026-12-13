@@ -45,3 +45,13 @@ Seed **1394**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Monsoon dance · GenFirst · 512 × 512](09-action-4-genfirst.png)](09-action-4-genfirst.png) | [![Monsoon dance · SeFi Turbo · 1024 × 1024](09-action-4-sefi-1024.png)](09-action-4-sefi-1024.png) |
+
+## The splash
+
+> A single ripe orange dropping into a square glass tank of water, a crown-shaped splash above and bubbles streaming below. High-speed studio photograph against deep blue.
+
+Seed **1395**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![The splash · GenFirst · 512 × 512](09-action-5-genfirst.png)](09-action-5-genfirst.png) | [![The splash · SeFi Turbo · 1024 × 1024](09-action-5-sefi-1024.png)](09-action-5-sefi-1024.png) |
