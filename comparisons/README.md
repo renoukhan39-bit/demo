@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**48 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**49 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Tabla lesson](05-people/README.md)
+## Latest comparison · [Hindi shop sign](06-text/README.md)
 
-> Close-up of an adult musician's two hands playing a pair of tabla drums, one palm on the large metal drum and fingers tapping the smaller wooden drum. Candid photograph from above.
+> A close photograph of a bright yellow shop sign painted with the single Hindi word "चाय" in bold black Devanagari letters, centered above a small tea stall in Delhi.
 
-Seed **1353**
+Seed **1363**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Tabla lesson · GenFirst · 512 × 512](05-people/05-people-3-genfirst.png)](05-people/05-people-3-genfirst.png) | [![Tabla lesson · SeFi Turbo · 1024 × 1024](05-people/05-people-3-sefi-1024.png)](05-people/05-people-3-sefi-1024.png) |
+| [![Hindi shop sign · GenFirst · 512 × 512](06-text/06-text-3-genfirst.png)](06-text/06-text-3-genfirst.png) | [![Hindi shop sign · SeFi Turbo · 1024 × 1024](06-text/06-text-3-sefi-1024.png)](06-text/06-text-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -24,7 +24,7 @@ Seed **1353**
 | [Count and color](03-count/README.md) | 3 / 5 |
 | [Light after dark](04-night/README.md) | 3 / 5 |
 | [People at work](05-people/README.md) | 3 / 5 |
-| [Signs and lettering](06-text/README.md) | 2 / 5 |
+| [Signs and lettering](06-text/README.md) | 3 / 5 |
 | [Macro and miniature](07-scale/README.md) | 2 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 2 / 5 |
 | [Motion and timing](09-action/README.md) | 2 / 5 |

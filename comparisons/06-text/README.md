@@ -25,3 +25,13 @@ Seed **1362**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Fresh bread · GenFirst · 512 × 512](06-text-2-genfirst.png)](06-text-2-genfirst.png) | [![Fresh bread · SeFi Turbo · 1024 × 1024](06-text-2-sefi-1024.png)](06-text-2-sefi-1024.png) |
+
+## Hindi shop sign
+
+> A close photograph of a bright yellow shop sign painted with the single Hindi word "चाय" in bold black Devanagari letters, centered above a small tea stall in Delhi.
+
+Seed **1363**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Hindi shop sign · GenFirst · 512 × 512](06-text-3-genfirst.png)](06-text-3-genfirst.png) | [![Hindi shop sign · SeFi Turbo · 1024 × 1024](06-text-3-sefi-1024.png)](06-text-3-sefi-1024.png) |
