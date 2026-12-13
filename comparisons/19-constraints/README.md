@@ -25,3 +25,13 @@ Seed **1492**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Chess café · GenFirst · 512 × 512](19-constraints-2-genfirst.png)](19-constraints-2-genfirst.png) | [![Chess café · SeFi Turbo · 1024 × 1024](19-constraints-2-sefi-1024.png)](19-constraints-2-sefi-1024.png) |
+
+## After the concert
+
+> An empty theater viewed from the back row, a single cello on a wooden chair at center stage, a blue scarf over the chair back, a round white spotlight, dark red curtains on both sides.
+
+Seed **1493**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![After the concert · GenFirst · 512 × 512](19-constraints-3-genfirst.png)](19-constraints-3-genfirst.png) | [![After the concert · SeFi Turbo · 1024 × 1024](19-constraints-3-sefi-1024.png)](19-constraints-3-sefi-1024.png) |

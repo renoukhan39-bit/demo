@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**61 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**62 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Telephoto layers](18-lenses/README.md)
+## Latest comparison · [After the concert](19-constraints/README.md)
 
-> A lone hiker in a red jacket on the nearest mountain ridge. Many layers of distant blue mountains appear stacked behind the hiker in a compressed telephoto landscape photograph.
+> An empty theater viewed from the back row, a single cello on a wooden chair at center stage, a blue scarf over the chair back, a round white spotlight, dark red curtains on both sides.
 
-Seed **1483**
+Seed **1493**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Telephoto layers · GenFirst · 512 × 512](18-lenses/18-lenses-3-genfirst.png)](18-lenses/18-lenses-3-genfirst.png) | [![Telephoto layers · SeFi Turbo · 1024 × 1024](18-lenses/18-lenses-3-sefi-1024.png)](18-lenses/18-lenses-3-sefi-1024.png) |
+| [![After the concert · GenFirst · 512 × 512](19-constraints/19-constraints-3-genfirst.png)](19-constraints/19-constraints-3-genfirst.png) | [![After the concert · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-3-sefi-1024.png)](19-constraints/19-constraints-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -37,7 +37,7 @@ Seed **1483**
 | [A story in one frame](16-story/README.md) | 3 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 3 / 5 |
 | [Framing and optics](18-lenses/README.md) | 3 / 5 |
-| [Complex scenes](19-constraints/README.md) | 2 / 5 |
+| [Complex scenes](19-constraints/README.md) | 3 / 5 |
 
 ## How to read the results
 
