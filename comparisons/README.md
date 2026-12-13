@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**67 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**68 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Bread dough](05-people/README.md)
+## Latest comparison · [Ticket number](06-text/README.md)
 
-> A flour-dusted pair of adult hands pulling a sheet of dough into a thin translucent circle in a small bakery, backlit by a window. Close documentary photograph.
+> A minimalist red paper ticket lying flat on a cream table. The large black number "2047" is centered on the ticket between two perforated edges. Overhead studio photograph.
 
-Seed **1354**
+Seed **1364**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Bread dough · GenFirst · 512 × 512](05-people/05-people-4-genfirst.png)](05-people/05-people-4-genfirst.png) | [![Bread dough · SeFi Turbo · 1024 × 1024](05-people/05-people-4-sefi-1024.png)](05-people/05-people-4-sefi-1024.png) |
+| [![Ticket number · GenFirst · 512 × 512](06-text/06-text-4-genfirst.png)](06-text/06-text-4-genfirst.png) | [![Ticket number · SeFi Turbo · 1024 × 1024](06-text/06-text-4-sefi-1024.png)](06-text/06-text-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -24,7 +24,7 @@ Seed **1354**
 | [Count and color](03-count/README.md) | 4 / 5 |
 | [Light after dark](04-night/README.md) | 4 / 5 |
 | [People at work](05-people/README.md) | 4 / 5 |
-| [Signs and lettering](06-text/README.md) | 3 / 5 |
+| [Signs and lettering](06-text/README.md) | 4 / 5 |
 | [Macro and miniature](07-scale/README.md) | 3 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 3 / 5 |
 | [Motion and timing](09-action/README.md) | 3 / 5 |

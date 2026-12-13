@@ -35,3 +35,13 @@ Seed **1363**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Hindi shop sign · GenFirst · 512 × 512](06-text-3-genfirst.png)](06-text-3-genfirst.png) | [![Hindi shop sign · SeFi Turbo · 1024 × 1024](06-text-3-sefi-1024.png)](06-text-3-sefi-1024.png) |
+
+## Ticket number
+
+> A minimalist red paper ticket lying flat on a cream table. The large black number "2047" is centered on the ticket between two perforated edges. Overhead studio photograph.
+
+Seed **1364**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Ticket number · GenFirst · 512 × 512](06-text-4-genfirst.png)](06-text-4-genfirst.png) | [![Ticket number · SeFi Turbo · 1024 × 1024](06-text-4-sefi-1024.png)](06-text-4-sefi-1024.png) |
