@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**77 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**78 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [A slice of cake](15-food/README.md)
+## Latest comparison · [Opening night](16-story/README.md)
 
-> A slice missing from a round pistachio layer cake, the cut face revealing three sponge layers separated by pale cream. A matching slice on a smaller plate, bakery window light.
+> An adult violinist waiting just behind a red velvet curtain, one hand resting on the curtain edge, bright stage lights visible through a narrow gap. Quiet cinematic photograph.
 
-Seed **1454**
+Seed **1464**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![A slice of cake · GenFirst · 512 × 512](15-food/15-food-4-genfirst.png)](15-food/15-food-4-genfirst.png) | [![A slice of cake · SeFi Turbo · 1024 × 1024](15-food/15-food-4-sefi-1024.png)](15-food/15-food-4-sefi-1024.png) |
+| [![Opening night · GenFirst · 512 × 512](16-story/16-story-4-genfirst.png)](16-story/16-story-4-genfirst.png) | [![Opening night · SeFi Turbo · 1024 × 1024](16-story/16-story-4-sefi-1024.png)](16-story/16-story-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -34,7 +34,7 @@ Seed **1454**
 | [One subject, five art materials](13-medium/README.md) | 4 / 5 |
 | [Spatial instructions](14-space/README.md) | 4 / 5 |
 | [Kitchens and food](15-food/README.md) | 4 / 5 |
-| [A story in one frame](16-story/README.md) | 3 / 5 |
+| [A story in one frame](16-story/README.md) | 4 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 3 / 5 |
 | [Framing and optics](18-lenses/README.md) | 3 / 5 |
 | [Complex scenes](19-constraints/README.md) | 3 / 5 |

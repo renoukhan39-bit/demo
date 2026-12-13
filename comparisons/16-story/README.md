@@ -35,3 +35,13 @@ Seed **1463**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Guarded treasure · GenFirst · 512 × 512](16-story-3-genfirst.png)](16-story-3-genfirst.png) | [![Guarded treasure · SeFi Turbo · 1024 × 1024](16-story-3-sefi-1024.png)](16-story-3-sefi-1024.png) |
+
+## Opening night
+
+> An adult violinist waiting just behind a red velvet curtain, one hand resting on the curtain edge, bright stage lights visible through a narrow gap. Quiet cinematic photograph.
+
+Seed **1464**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Opening night · GenFirst · 512 × 512](16-story-4-genfirst.png)](16-story-4-genfirst.png) | [![Opening night · SeFi Turbo · 1024 × 1024](16-story-4-sefi-1024.png)](16-story-4-sefi-1024.png) |
