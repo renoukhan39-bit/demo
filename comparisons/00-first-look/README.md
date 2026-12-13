@@ -64,6 +64,6 @@ Compare the same object layout under a new seed.
 
 Seed **8**
 
-| GenFirst · 512 × 512 | SeFi Turbo · 512 × 512 |
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Red mug · seed 8 · GenFirst · 512 × 512](mug-eight-genfirst.png)](mug-eight-genfirst.png) | [![Red mug · seed 8 · SeFi Turbo · 512 × 512](mug-eight-sefi-512.png)](mug-eight-sefi-512.png) |
+| [![Red mug · seed 8 · GenFirst · 512 × 512](mug-eight-genfirst.png)](mug-eight-genfirst.png) | [![Red mug · seed 8 · SeFi Turbo · 1024 × 1024](mug-eight-sefi-1024.png)](mug-eight-sefi-1024.png) |
