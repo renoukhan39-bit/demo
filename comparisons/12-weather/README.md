@@ -15,3 +15,13 @@ Seed **1420**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![First light · GenFirst · 512 × 512](12-weather-1-genfirst.png)](12-weather-1-genfirst.png) | [![First light · SeFi Turbo · 1024 × 1024](12-weather-1-sefi-1024.png)](12-weather-1-sefi-1024.png) |
+
+## Midday
+
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at noon, vivid blue sky, crisp shadows, rippled water.
+
+Seed **1420**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Midday · GenFirst · 512 × 512](12-weather-2-genfirst.png)](12-weather-2-genfirst.png) | [![Midday · SeFi Turbo · 1024 × 1024](12-weather-2-sefi-1024.png)](12-weather-2-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**35 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**36 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Window seat](11-portraits/README.md)
+## Latest comparison · [Midday](12-weather/README.md)
 
-> A profile portrait of an adult Indian woman seated beside a train window, looking out thoughtfully. Soft side light, a faint reflection of her face on the glass, green fields outside.
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at noon, vivid blue sky, crisp shadows, rippled water.
 
-Seed **1412**
+Seed **1420**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Window seat · GenFirst · 512 × 512](11-portraits/11-portraits-2-genfirst.png)](11-portraits/11-portraits-2-genfirst.png) | [![Window seat · SeFi Turbo · 1024 × 1024](11-portraits/11-portraits-2-sefi-1024.png)](11-portraits/11-portraits-2-sefi-1024.png) |
+| [![Midday · GenFirst · 512 × 512](12-weather/12-weather-2-genfirst.png)](12-weather/12-weather-2-genfirst.png) | [![Midday · SeFi Turbo · 1024 × 1024](12-weather/12-weather-2-sefi-1024.png)](12-weather/12-weather-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -30,7 +30,7 @@ Seed **1412**
 | [Motion and timing](09-action/README.md) | 2 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 2 / 5 |
 | [Faces and expression](11-portraits/README.md) | 2 / 5 |
-| [One cabin, five conditions](12-weather/README.md) | 1 / 5 |
+| [One cabin, five conditions](12-weather/README.md) | 2 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 1 / 5 |
 | [Spatial instructions](14-space/README.md) | 1 / 5 |
 | [Kitchens and food](15-food/README.md) | 1 / 5 |
