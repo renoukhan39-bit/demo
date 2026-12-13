@@ -25,3 +25,13 @@ Seed **1310**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Straight down · GenFirst · 512 × 512](01-camera-2-genfirst.png)](01-camera-2-genfirst.png) | [![Straight down · SeFi Turbo · 1024 × 1024](01-camera-2-sefi-1024.png)](01-camera-2-sefi-1024.png) |
+
+## Driver’s seat
+
+> A first-person photograph from inside a yellow auto rickshaw on a pink street in Jaipur. The driver's hands grip the handlebars. A turquoise shop shutter is visible through the windscreen.
+
+Seed **1310**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Driver’s seat · GenFirst · 512 × 512](01-camera-3-genfirst.png)](01-camera-3-genfirst.png) | [![Driver’s seat · SeFi Turbo · 1024 × 1024](01-camera-3-sefi-1024.png)](01-camera-3-sefi-1024.png) |

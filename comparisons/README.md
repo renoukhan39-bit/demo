@@ -1,25 +1,25 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**43 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**44 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Chess café](19-constraints/README.md)
+## Latest comparison · [Driver’s seat](01-camera/README.md)
 
-> Two elderly men facing each other over a chessboard at an outdoor cafe. A red mug sits beside the player in white. A black-and-white cat sleeps on the empty third chair.
+> A first-person photograph from inside a yellow auto rickshaw on a pink street in Jaipur. The driver's hands grip the handlebars. A turquoise shop shutter is visible through the windscreen.
 
-Seed **1492**
+Seed **1310**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Chess café · GenFirst · 512 × 512](19-constraints/19-constraints-2-genfirst.png)](19-constraints/19-constraints-2-genfirst.png) | [![Chess café · SeFi Turbo · 1024 × 1024](19-constraints/19-constraints-2-sefi-1024.png)](19-constraints/19-constraints-2-sefi-1024.png) |
+| [![Driver’s seat · GenFirst · 512 × 512](01-camera/01-camera-3-genfirst.png)](01-camera/01-camera-3-genfirst.png) | [![Driver’s seat · SeFi Turbo · 1024 × 1024](01-camera/01-camera-3-sefi-1024.png)](01-camera/01-camera-3-sefi-1024.png) |
 
 ## Browse by subject
 
 | Collection | Default-size pairs |
 | --- | ---: |
 | [First comparisons](00-first-look/README.md) | 5 / 5 |
-| [Five views of Jaipur](01-camera/README.md) | 2 / 5 |
+| [Five views of Jaipur](01-camera/README.md) | 3 / 5 |
 | [Close encounters](02-wildlife/README.md) | 2 / 5 |
 | [Count and color](03-count/README.md) | 2 / 5 |
 | [Light after dark](04-night/README.md) | 2 / 5 |
