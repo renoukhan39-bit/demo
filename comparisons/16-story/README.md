@@ -45,3 +45,13 @@ Seed **1464**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Opening night · GenFirst · 512 × 512](16-story-4-genfirst.png)](16-story-4-genfirst.png) | [![Opening night · SeFi Turbo · 1024 × 1024](16-story-4-sefi-1024.png)](16-story-4-sefi-1024.png) |
+
+## The last customer
+
+> A lone elderly man sits at a counter in a nearly empty diner while an adult waitress turns the door sign. Rain streaks the windows, all other chairs stacked upside down on tables.
+
+Seed **1465**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![The last customer · GenFirst · 512 × 512](16-story-5-genfirst.png)](16-story-5-genfirst.png) | [![The last customer · SeFi Turbo · 1024 × 1024](16-story-5-sefi-1024.png)](16-story-5-sefi-1024.png) |
