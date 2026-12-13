@@ -35,3 +35,13 @@ Seed **1333**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Three kites · GenFirst · 512 × 512](03-count-3-genfirst.png)](03-count-3-genfirst.png) | [![Three kites · SeFi Turbo · 1024 × 1024](03-count-3-sefi-1024.png)](03-count-3-sefi-1024.png) |
+
+## Two shelves
+
+> A wooden wall shelf with two levels against a plain cream wall. Two identical blue ceramic bowls sit on the top shelf. One tall yellow vase stands alone on the bottom shelf. Front view.
+
+Seed **1334**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Two shelves · GenFirst · 512 × 512](03-count-4-genfirst.png)](03-count-4-genfirst.png) | [![Two shelves · SeFi Turbo · 1024 × 1024](03-count-4-sefi-1024.png)](03-count-4-sefi-1024.png) |
