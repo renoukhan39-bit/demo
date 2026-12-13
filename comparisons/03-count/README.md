@@ -45,3 +45,13 @@ Seed **1334**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Two shelves · GenFirst · 512 × 512](03-count-4-genfirst.png)](03-count-4-genfirst.png) | [![Two shelves · SeFi Turbo · 1024 × 1024](03-count-4-sefi-1024.png)](03-count-4-sefi-1024.png) |
+
+## Small fleet
+
+> Aerial photograph of exactly five red fishing boats floating separately on turquoise water, arranged in a loose circle around one white buoy, clear midday light.
+
+Seed **1335**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Small fleet · GenFirst · 512 × 512](03-count-5-genfirst.png)](03-count-5-genfirst.png) | [![Small fleet · SeFi Turbo · 1024 × 1024](03-count-5-sefi-1024.png)](03-count-5-sefi-1024.png) |

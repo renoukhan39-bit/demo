@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**83 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**84 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Elephants in the dust](02-wildlife/README.md)
+## Latest comparison · [Small fleet](03-count/README.md)
 
-> A low, wide wildlife photograph of an adult elephant and its calf walking side by side through red dust, the calf sheltered under the adult's ear, late sunlight shining through the dust.
+> Aerial photograph of exactly five red fishing boats floating separately on turquoise water, arranged in a loose circle around one white buoy, clear midday light.
 
-Seed **1325**
+Seed **1335**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Elephants in the dust · GenFirst · 512 × 512](02-wildlife/02-wildlife-5-genfirst.png)](02-wildlife/02-wildlife-5-genfirst.png) | [![Elephants in the dust · SeFi Turbo · 1024 × 1024](02-wildlife/02-wildlife-5-sefi-1024.png)](02-wildlife/02-wildlife-5-sefi-1024.png) |
+| [![Small fleet · GenFirst · 512 × 512](03-count/03-count-5-genfirst.png)](03-count/03-count-5-genfirst.png) | [![Small fleet · SeFi Turbo · 1024 × 1024](03-count/03-count-5-sefi-1024.png)](03-count/03-count-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -21,7 +21,7 @@ Seed **1325**
 | [First comparisons](00-first-look/README.md) | 5 / 5 |
 | [Five views of Jaipur](01-camera/README.md) | 5 / 5 |
 | [Close encounters](02-wildlife/README.md) | 5 / 5 |
-| [Count and color](03-count/README.md) | 4 / 5 |
+| [Count and color](03-count/README.md) | 5 / 5 |
 | [Light after dark](04-night/README.md) | 4 / 5 |
 | [People at work](05-people/README.md) | 4 / 5 |
 | [Signs and lettering](06-text/README.md) | 4 / 5 |
