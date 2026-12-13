@@ -35,3 +35,13 @@ Seed **1393**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![The catch · GenFirst · 512 × 512](09-action-3-genfirst.png)](09-action-3-genfirst.png) | [![The catch · SeFi Turbo · 1024 × 1024](09-action-3-sefi-1024.png)](09-action-3-sefi-1024.png) |
+
+## Monsoon dance
+
+> An adult dancer in a flowing crimson sari spins in a stone courtyard after rain, the fabric fanning into a circle. A high-angle photograph captures the reflection in a shallow puddle.
+
+Seed **1394**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Monsoon dance · GenFirst · 512 × 512](09-action-4-genfirst.png)](09-action-4-genfirst.png) | [![Monsoon dance · SeFi Turbo · 1024 × 1024](09-action-4-sefi-1024.png)](09-action-4-sefi-1024.png) |
