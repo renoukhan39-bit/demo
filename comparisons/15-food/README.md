@@ -35,3 +35,13 @@ Seed **1453**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Tea pour · GenFirst · 512 × 512](15-food-3-genfirst.png)](15-food-3-genfirst.png) | [![Tea pour · SeFi Turbo · 1024 × 1024](15-food-3-sefi-1024.png)](15-food-3-sefi-1024.png) |
+
+## A slice of cake
+
+> A slice missing from a round pistachio layer cake, the cut face revealing three sponge layers separated by pale cream. A matching slice on a smaller plate, bakery window light.
+
+Seed **1454**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![A slice of cake · GenFirst · 512 × 512](15-food-4-genfirst.png)](15-food-4-genfirst.png) | [![A slice of cake · SeFi Turbo · 1024 × 1024](15-food-4-sefi-1024.png)](15-food-4-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**76 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**77 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Cat under chair](14-space/README.md)
+## Latest comparison · [A slice of cake](15-food/README.md)
 
-> A black cat sleeping underneath a yellow wooden chair. A white cat sits on the chair looking down at the black cat. A plain green wall in the background, full view from the side.
+> A slice missing from a round pistachio layer cake, the cut face revealing three sponge layers separated by pale cream. A matching slice on a smaller plate, bakery window light.
 
-Seed **1444**
+Seed **1454**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Cat under chair · GenFirst · 512 × 512](14-space/14-space-4-genfirst.png)](14-space/14-space-4-genfirst.png) | [![Cat under chair · SeFi Turbo · 1024 × 1024](14-space/14-space-4-sefi-1024.png)](14-space/14-space-4-sefi-1024.png) |
+| [![A slice of cake · GenFirst · 512 × 512](15-food/15-food-4-genfirst.png)](15-food/15-food-4-genfirst.png) | [![A slice of cake · SeFi Turbo · 1024 × 1024](15-food/15-food-4-sefi-1024.png)](15-food/15-food-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -33,7 +33,7 @@ Seed **1444**
 | [One cabin, five conditions](12-weather/README.md) | 4 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 4 / 5 |
 | [Spatial instructions](14-space/README.md) | 4 / 5 |
-| [Kitchens and food](15-food/README.md) | 3 / 5 |
+| [Kitchens and food](15-food/README.md) | 4 / 5 |
 | [A story in one frame](16-story/README.md) | 3 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 3 / 5 |
 | [Framing and optics](18-lenses/README.md) | 3 / 5 |
