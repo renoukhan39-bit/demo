@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**10 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**11 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Red mug · seed 8](00-first-look/README.md)
+## Latest comparison · [Last train](06-text/README.md)
 
-> A photo of a red ceramic mug to the left of two yellow lemons on a pale blue table.
+> A railway platform at dusk with a single large enamel sign reading "LAST TRAIN" in clear white capital letters on dark blue. Straight-on photograph, sign fills most of the frame.
 
-Seed **8**
+Seed **1361**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Red mug · seed 8 · GenFirst · 512 × 512](00-first-look/mug-eight-genfirst.png)](00-first-look/mug-eight-genfirst.png) | [![Red mug · seed 8 · SeFi Turbo · 1024 × 1024](00-first-look/mug-eight-sefi-1024.png)](00-first-look/mug-eight-sefi-1024.png) |
+| [![Last train · GenFirst · 512 × 512](06-text/06-text-1-genfirst.png)](06-text/06-text-1-genfirst.png) | [![Last train · SeFi Turbo · 1024 × 1024](06-text/06-text-1-sefi-1024.png)](06-text/06-text-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -24,7 +24,7 @@ Seed **8**
 | [Count and color](03-count/README.md) | 1 / 5 |
 | [Light after dark](04-night/README.md) | 1 / 5 |
 | [People at work](05-people/README.md) | 1 / 5 |
-| Signs and lettering | 0 / 5 |
+| [Signs and lettering](06-text/README.md) | 1 / 5 |
 | Macro and miniature | 0 / 5 |
 | Glass, metal and mirrors | 0 / 5 |
 | Motion and timing | 0 / 5 |
