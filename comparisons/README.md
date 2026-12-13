@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**57 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**58 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Inside the bowl](14-space/README.md)
+## Latest comparison · [Tea pour](15-food/README.md)
 
-> A glass bowl contains a single red apple. A green apple sits outside the bowl on its left. A silver spoon rests in front of the bowl. Clear product photograph.
+> A close photograph of a long smooth stream of milky tea pouring from a dented brass kettle into a small clay cup. Dusty rose wall and a blurred market stall in the background.
 
-Seed **1443**
+Seed **1453**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Inside the bowl · GenFirst · 512 × 512](14-space/14-space-3-genfirst.png)](14-space/14-space-3-genfirst.png) | [![Inside the bowl · SeFi Turbo · 1024 × 1024](14-space/14-space-3-sefi-1024.png)](14-space/14-space-3-sefi-1024.png) |
+| [![Tea pour · GenFirst · 512 × 512](15-food/15-food-3-genfirst.png)](15-food/15-food-3-genfirst.png) | [![Tea pour · SeFi Turbo · 1024 × 1024](15-food/15-food-3-sefi-1024.png)](15-food/15-food-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -33,7 +33,7 @@ Seed **1443**
 | [One cabin, five conditions](12-weather/README.md) | 3 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 3 / 5 |
 | [Spatial instructions](14-space/README.md) | 3 / 5 |
-| [Kitchens and food](15-food/README.md) | 2 / 5 |
+| [Kitchens and food](15-food/README.md) | 3 / 5 |
 | [A story in one frame](16-story/README.md) | 2 / 5 |
 | [Imagined worlds](17-worlds/README.md) | 2 / 5 |
 | [Framing and optics](18-lenses/README.md) | 2 / 5 |

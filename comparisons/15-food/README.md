@@ -25,3 +25,13 @@ Seed **1452**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Sizzling wok · GenFirst · 512 × 512](15-food-2-genfirst.png)](15-food-2-genfirst.png) | [![Sizzling wok · SeFi Turbo · 1024 × 1024](15-food-2-sefi-1024.png)](15-food-2-sefi-1024.png) |
+
+## Tea pour
+
+> A close photograph of a long smooth stream of milky tea pouring from a dented brass kettle into a small clay cup. Dusty rose wall and a blurred market stall in the background.
+
+Seed **1453**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Tea pour · GenFirst · 512 × 512](15-food-3-genfirst.png)](15-food-3-genfirst.png) | [![Tea pour · SeFi Turbo · 1024 × 1024](15-food-3-sefi-1024.png)](15-food-3-sefi-1024.png) |
