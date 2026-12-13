@@ -35,3 +35,13 @@ Seed **1420**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Autumn storm · GenFirst · 512 × 512](12-weather-3-genfirst.png)](12-weather-3-genfirst.png) | [![Autumn storm · SeFi Turbo · 1024 × 1024](12-weather-3-sefi-1024.png)](12-weather-3-sefi-1024.png) |
+
+## Snowfall
+
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph in winter, heavy falling snow, frozen water, a thin plume of chimney smoke.
+
+Seed **1420**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Snowfall · GenFirst · 512 × 512](12-weather-4-genfirst.png)](12-weather-4-genfirst.png) | [![Snowfall · SeFi Turbo · 1024 × 1024](12-weather-4-sefi-1024.png)](12-weather-4-sefi-1024.png) |

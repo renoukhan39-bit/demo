@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**73 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**74 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Quiet determination](11-portraits/README.md)
+## Latest comparison · [Snowfall](12-weather/README.md)
 
-> A black-and-white close-up of an adult marathon runner just after finishing a race, eyes closed, sweat on the forehead, a small relieved smile. Shallow depth of field, soft overcast light.
+> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph in winter, heavy falling snow, frozen water, a thin plume of chimney smoke.
 
-Seed **1414**
+Seed **1420**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Quiet determination · GenFirst · 512 × 512](11-portraits/11-portraits-4-genfirst.png)](11-portraits/11-portraits-4-genfirst.png) | [![Quiet determination · SeFi Turbo · 1024 × 1024](11-portraits/11-portraits-4-sefi-1024.png)](11-portraits/11-portraits-4-sefi-1024.png) |
+| [![Snowfall · GenFirst · 512 × 512](12-weather/12-weather-4-genfirst.png)](12-weather/12-weather-4-genfirst.png) | [![Snowfall · SeFi Turbo · 1024 × 1024](12-weather/12-weather-4-sefi-1024.png)](12-weather/12-weather-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -30,7 +30,7 @@ Seed **1414**
 | [Motion and timing](09-action/README.md) | 4 / 5 |
 | [Architecture and depth](10-architecture/README.md) | 4 / 5 |
 | [Faces and expression](11-portraits/README.md) | 4 / 5 |
-| [One cabin, five conditions](12-weather/README.md) | 3 / 5 |
+| [One cabin, five conditions](12-weather/README.md) | 4 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 3 / 5 |
 | [Spatial instructions](14-space/README.md) | 3 / 5 |
 | [Kitchens and food](15-food/README.md) | 3 / 5 |
