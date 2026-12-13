@@ -1,25 +1,25 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**0 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**1 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest equal-size check · [Red mug · seed 8](00-first-look/README.md)
+## Latest comparison · [Puddle level](01-camera/README.md)
 
-> A photo of a red ceramic mug to the left of two yellow lemons on a pale blue table.
+> A ground-level photograph beside a puddle. A yellow auto rickshaw passes a turquoise shop shutter on a pink street in Jaipur. The front wheel towers over the camera, reflected in the rainwater.
 
-Seed **8**
+Seed **1310**
 
-| GenFirst · 512 × 512 | SeFi Turbo · 512 × 512 |
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Red mug · seed 8 · GenFirst · 512 × 512](00-first-look/mug-eight-genfirst.png)](00-first-look/mug-eight-genfirst.png) | [![Red mug · seed 8 · SeFi Turbo · 512 × 512](00-first-look/mug-eight-sefi-512.png)](00-first-look/mug-eight-sefi-512.png) |
+| [![Puddle level · GenFirst · 512 × 512](01-camera/01-camera-1-genfirst.png)](01-camera/01-camera-1-genfirst.png) | [![Puddle level · SeFi Turbo · 1024 × 1024](01-camera/01-camera-1-sefi-1024.png)](01-camera/01-camera-1-sefi-1024.png) |
 
 ## Browse by subject
 
 | Collection | Default-size pairs |
 | --- | ---: |
 | [First comparisons](00-first-look/README.md) | 0 / 5 |
-| Five views of Jaipur | 0 / 5 |
+| [Five views of Jaipur](01-camera/README.md) | 1 / 5 |
 | Close encounters | 0 / 5 |
 | Count and color | 0 / 5 |
 | Light after dark | 0 / 5 |
