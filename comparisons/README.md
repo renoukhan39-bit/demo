@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**11 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**12 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Last train](06-text/README.md)
+## Latest comparison · [Dew lens](07-scale/README.md)
 
-> A railway platform at dusk with a single large enamel sign reading "LAST TRAIN" in clear white capital letters on dark blue. Straight-on photograph, sign fills most of the frame.
+> An extreme macro photograph of one round dewdrop suspended from a curved blade of grass. A small inverted image of a yellow daisy is visible inside the drop. Soft green bokeh.
 
-Seed **1361**
+Seed **1371**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Last train · GenFirst · 512 × 512](06-text/06-text-1-genfirst.png)](06-text/06-text-1-genfirst.png) | [![Last train · SeFi Turbo · 1024 × 1024](06-text/06-text-1-sefi-1024.png)](06-text/06-text-1-sefi-1024.png) |
+| [![Dew lens · GenFirst · 512 × 512](07-scale/07-scale-1-genfirst.png)](07-scale/07-scale-1-genfirst.png) | [![Dew lens · SeFi Turbo · 1024 × 1024](07-scale/07-scale-1-sefi-1024.png)](07-scale/07-scale-1-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -25,7 +25,7 @@ Seed **1361**
 | [Light after dark](04-night/README.md) | 1 / 5 |
 | [People at work](05-people/README.md) | 1 / 5 |
 | [Signs and lettering](06-text/README.md) | 1 / 5 |
-| Macro and miniature | 0 / 5 |
+| [Macro and miniature](07-scale/README.md) | 1 / 5 |
 | Glass, metal and mirrors | 0 / 5 |
 | Motion and timing | 0 / 5 |
 | Architecture and depth | 0 / 5 |
