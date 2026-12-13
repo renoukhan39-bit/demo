@@ -25,3 +25,13 @@ Seed **1382**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Glass prism · GenFirst · 512 × 512](08-materials-2-genfirst.png)](08-materials-2-genfirst.png) | [![Glass prism · SeFi Turbo · 1024 × 1024](08-materials-2-sefi-1024.png)](08-materials-2-sefi-1024.png) |
+
+## Chrome coffee pot
+
+> A polished chrome coffee pot beside a matte black cup on a walnut table, a large arched window reflected across its curved surface. Quiet studio photograph.
+
+Seed **1383**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Chrome coffee pot · GenFirst · 512 × 512](08-materials-3-genfirst.png)](08-materials-3-genfirst.png) | [![Chrome coffee pot · SeFi Turbo · 1024 × 1024](08-materials-3-sefi-1024.png)](08-materials-3-sefi-1024.png) |
