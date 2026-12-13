@@ -45,3 +45,13 @@ Seed **1430**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Paper layers · GenFirst · 512 × 512](13-medium-4-genfirst.png)](13-medium-4-genfirst.png) | [![Paper layers · SeFi Turbo · 1024 × 1024](13-medium-4-sefi-1024.png)](13-medium-4-sefi-1024.png) |
+
+## Clay sculpture
+
+> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Handmade miniature clay diorama, visible fingerprints, rounded shapes, studio lighting and a pale turquoise backdrop.
+
+Seed **1430**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Clay sculpture · GenFirst · 512 × 512](13-medium-5-genfirst.png)](13-medium-5-genfirst.png) | [![Clay sculpture · SeFi Turbo · 1024 × 1024](13-medium-5-sefi-1024.png)](13-medium-5-sefi-1024.png) |

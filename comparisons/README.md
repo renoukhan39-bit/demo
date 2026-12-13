@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**93 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**94 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Northern lights](12-weather/README.md)
+## Latest comparison · [Clay sculpture](13-medium/README.md)
 
-> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph at night, green aurora reflected on black water, a glowing amber window.
+> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Handmade miniature clay diorama, visible fingerprints, rounded shapes, studio lighting and a pale turquoise backdrop.
 
-Seed **1420**
+Seed **1430**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Northern lights · GenFirst · 512 × 512](12-weather/12-weather-5-genfirst.png)](12-weather/12-weather-5-genfirst.png) | [![Northern lights · SeFi Turbo · 1024 × 1024](12-weather/12-weather-5-sefi-1024.png)](12-weather/12-weather-5-sefi-1024.png) |
+| [![Clay sculpture · GenFirst · 512 × 512](13-medium/13-medium-5-genfirst.png)](13-medium/13-medium-5-genfirst.png) | [![Clay sculpture · SeFi Turbo · 1024 × 1024](13-medium/13-medium-5-sefi-1024.png)](13-medium/13-medium-5-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -31,7 +31,7 @@ Seed **1420**
 | [Architecture and depth](10-architecture/README.md) | 5 / 5 |
 | [Faces and expression](11-portraits/README.md) | 5 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 5 / 5 |
-| [One subject, five art materials](13-medium/README.md) | 4 / 5 |
+| [One subject, five art materials](13-medium/README.md) | 5 / 5 |
 | [Spatial instructions](14-space/README.md) | 4 / 5 |
 | [Kitchens and food](15-food/README.md) | 4 / 5 |
 | [A story in one frame](16-story/README.md) | 4 / 5 |
