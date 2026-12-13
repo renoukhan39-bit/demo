@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**74 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**75 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Snowfall](12-weather/README.md)
+## Latest comparison · [Paper layers](13-medium/README.md)
 
-> A small red timber cabin with a steep gray roof between two pine trees on the far shore of a lake. Straight-on landscape photograph in winter, heavy falling snow, frozen water, a thin plume of chimney smoke.
+> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Hand-cut layered paper illustration, visible paper edges, delicate shadows between layers, soft pastel colors.
 
-Seed **1420**
+Seed **1430**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Snowfall · GenFirst · 512 × 512](12-weather/12-weather-4-genfirst.png)](12-weather/12-weather-4-genfirst.png) | [![Snowfall · SeFi Turbo · 1024 × 1024](12-weather/12-weather-4-sefi-1024.png)](12-weather/12-weather-4-sefi-1024.png) |
+| [![Paper layers · GenFirst · 512 × 512](13-medium/13-medium-4-genfirst.png)](13-medium/13-medium-4-genfirst.png) | [![Paper layers · SeFi Turbo · 1024 × 1024](13-medium/13-medium-4-sefi-1024.png)](13-medium/13-medium-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -31,7 +31,7 @@ Seed **1420**
 | [Architecture and depth](10-architecture/README.md) | 4 / 5 |
 | [Faces and expression](11-portraits/README.md) | 4 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 4 / 5 |
-| [One subject, five art materials](13-medium/README.md) | 3 / 5 |
+| [One subject, five art materials](13-medium/README.md) | 4 / 5 |
 | [Spatial instructions](14-space/README.md) | 3 / 5 |
 | [Kitchens and food](15-food/README.md) | 3 / 5 |
 | [A story in one frame](16-story/README.md) | 3 / 5 |

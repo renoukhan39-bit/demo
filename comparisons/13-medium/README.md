@@ -35,3 +35,13 @@ Seed **1430**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Impasto · GenFirst · 512 × 512](13-medium-3-genfirst.png)](13-medium-3-genfirst.png) | [![Impasto · SeFi Turbo · 1024 × 1024](13-medium-3-sefi-1024.png)](13-medium-3-sefi-1024.png) |
+
+## Paper layers
+
+> A cobalt blue fishing boat tied to a wooden pier with a white heron perched on the bow. Hand-cut layered paper illustration, visible paper edges, delicate shadows between layers, soft pastel colors.
+
+Seed **1430**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Paper layers · GenFirst · 512 × 512](13-medium-4-genfirst.png)](13-medium-4-genfirst.png) | [![Paper layers · SeFi Turbo · 1024 × 1024](13-medium-4-sefi-1024.png)](13-medium-4-sefi-1024.png) |
