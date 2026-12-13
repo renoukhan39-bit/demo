@@ -25,3 +25,13 @@ Seed **1402**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Staircase spiral · GenFirst · 512 × 512](10-architecture-2-genfirst.png)](10-architecture-2-genfirst.png) | [![Staircase spiral · SeFi Turbo · 1024 × 1024](10-architecture-2-sefi-1024.png)](10-architecture-2-sefi-1024.png) |
+
+## Long corridor
+
+> A single-point perspective photograph of a long corridor of white stone arches. One blue door sits exactly at the vanishing point. Strong afternoon shadows cross the checkered floor.
+
+Seed **1403**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Long corridor · GenFirst · 512 × 512](10-architecture-3-genfirst.png)](10-architecture-3-genfirst.png) | [![Long corridor · SeFi Turbo · 1024 × 1024](10-architecture-3-sefi-1024.png)](10-architecture-3-sefi-1024.png) |

@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**52 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**53 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [The catch](09-action/README.md)
+## Latest comparison · [Long corridor](10-architecture/README.md)
 
-> A yellow tennis ball just touching the strings of a racket, the strings flexing at the point of impact. Extreme close-up high-speed sports photograph against a dark court.
+> A single-point perspective photograph of a long corridor of white stone arches. One blue door sits exactly at the vanishing point. Strong afternoon shadows cross the checkered floor.
 
-Seed **1393**
+Seed **1403**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![The catch · GenFirst · 512 × 512](09-action/09-action-3-genfirst.png)](09-action/09-action-3-genfirst.png) | [![The catch · SeFi Turbo · 1024 × 1024](09-action/09-action-3-sefi-1024.png)](09-action/09-action-3-sefi-1024.png) |
+| [![Long corridor · GenFirst · 512 × 512](10-architecture/10-architecture-3-genfirst.png)](10-architecture/10-architecture-3-genfirst.png) | [![Long corridor · SeFi Turbo · 1024 × 1024](10-architecture/10-architecture-3-sefi-1024.png)](10-architecture/10-architecture-3-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -28,7 +28,7 @@ Seed **1393**
 | [Macro and miniature](07-scale/README.md) | 3 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 3 / 5 |
 | [Motion and timing](09-action/README.md) | 3 / 5 |
-| [Architecture and depth](10-architecture/README.md) | 2 / 5 |
+| [Architecture and depth](10-architecture/README.md) | 3 / 5 |
 | [Faces and expression](11-portraits/README.md) | 2 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 2 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 2 / 5 |
