@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**33 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**34 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Panning shot](09-action/README.md)
+## Latest comparison · [Staircase spiral](10-architecture/README.md)
 
-> A panning photograph of a blue bicycle and an adult cyclist racing past flowering trees. The rider is sharp and the background streaks horizontally in soft pink and green.
+> Looking straight up through the center of a spiral staircase in an old library. Dark wooden railings coil toward a circular stained-glass skylight. Wide-angle architectural photograph.
 
-Seed **1392**
+Seed **1402**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Panning shot · GenFirst · 512 × 512](09-action/09-action-2-genfirst.png)](09-action/09-action-2-genfirst.png) | [![Panning shot · SeFi Turbo · 1024 × 1024](09-action/09-action-2-sefi-1024.png)](09-action/09-action-2-sefi-1024.png) |
+| [![Staircase spiral · GenFirst · 512 × 512](10-architecture/10-architecture-2-genfirst.png)](10-architecture/10-architecture-2-genfirst.png) | [![Staircase spiral · SeFi Turbo · 1024 × 1024](10-architecture/10-architecture-2-sefi-1024.png)](10-architecture/10-architecture-2-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -28,7 +28,7 @@ Seed **1392**
 | [Macro and miniature](07-scale/README.md) | 2 / 5 |
 | [Glass, metal and mirrors](08-materials/README.md) | 2 / 5 |
 | [Motion and timing](09-action/README.md) | 2 / 5 |
-| [Architecture and depth](10-architecture/README.md) | 1 / 5 |
+| [Architecture and depth](10-architecture/README.md) | 2 / 5 |
 | [Faces and expression](11-portraits/README.md) | 1 / 5 |
 | [One cabin, five conditions](12-weather/README.md) | 1 / 5 |
 | [One subject, five art materials](13-medium/README.md) | 1 / 5 |

@@ -15,3 +15,13 @@ Seed **1401**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Stepwell geometry · GenFirst · 512 × 512](10-architecture-1-genfirst.png)](10-architecture-1-genfirst.png) | [![Stepwell geometry · SeFi Turbo · 1024 × 1024](10-architecture-1-sefi-1024.png)](10-architecture-1-sefi-1024.png) |
+
+## Staircase spiral
+
+> Looking straight up through the center of a spiral staircase in an old library. Dark wooden railings coil toward a circular stained-glass skylight. Wide-angle architectural photograph.
+
+Seed **1402**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Staircase spiral · GenFirst · 512 × 512](10-architecture-2-genfirst.png)](10-architecture-2-genfirst.png) | [![Staircase spiral · SeFi Turbo · 1024 × 1024](10-architecture-2-sefi-1024.png)](10-architecture-2-sefi-1024.png) |
