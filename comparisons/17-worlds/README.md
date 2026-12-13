@@ -35,3 +35,13 @@ Seed **1473**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Moon greenhouse · GenFirst · 512 × 512](17-worlds-3-genfirst.png)](17-worlds-3-genfirst.png) | [![Moon greenhouse · SeFi Turbo · 1024 × 1024](17-worlds-3-sefi-1024.png)](17-worlds-3-sefi-1024.png) |
+
+## Clockwork garden
+
+> A copper hummingbird made of tiny interlocking gears hovers beside a living red hibiscus. Botanical illustration with precise metal textures against cream paper.
+
+Seed **1474**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Clockwork garden · GenFirst · 512 × 512](17-worlds-4-genfirst.png)](17-worlds-4-genfirst.png) | [![Clockwork garden · SeFi Turbo · 1024 × 1024](17-worlds-4-sefi-1024.png)](17-worlds-4-sefi-1024.png) |

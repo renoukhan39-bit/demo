@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**78 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**79 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Opening night](16-story/README.md)
+## Latest comparison · [Clockwork garden](17-worlds/README.md)
 
-> An adult violinist waiting just behind a red velvet curtain, one hand resting on the curtain edge, bright stage lights visible through a narrow gap. Quiet cinematic photograph.
+> A copper hummingbird made of tiny interlocking gears hovers beside a living red hibiscus. Botanical illustration with precise metal textures against cream paper.
 
-Seed **1464**
+Seed **1474**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Opening night · GenFirst · 512 × 512](16-story/16-story-4-genfirst.png)](16-story/16-story-4-genfirst.png) | [![Opening night · SeFi Turbo · 1024 × 1024](16-story/16-story-4-sefi-1024.png)](16-story/16-story-4-sefi-1024.png) |
+| [![Clockwork garden · GenFirst · 512 × 512](17-worlds/17-worlds-4-genfirst.png)](17-worlds/17-worlds-4-genfirst.png) | [![Clockwork garden · SeFi Turbo · 1024 × 1024](17-worlds/17-worlds-4-sefi-1024.png)](17-worlds/17-worlds-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -35,7 +35,7 @@ Seed **1464**
 | [Spatial instructions](14-space/README.md) | 4 / 5 |
 | [Kitchens and food](15-food/README.md) | 4 / 5 |
 | [A story in one frame](16-story/README.md) | 4 / 5 |
-| [Imagined worlds](17-worlds/README.md) | 3 / 5 |
+| [Imagined worlds](17-worlds/README.md) | 4 / 5 |
 | [Framing and optics](18-lenses/README.md) | 3 / 5 |
 | [Complex scenes](19-constraints/README.md) | 3 / 5 |
 
