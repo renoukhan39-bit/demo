@@ -1,18 +1,18 @@
 # GenFirst vs SeFi-Image 1B Turbo
 
-**65 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
+**66 of 100** pairs at each model’s default resolution · [**5 of 5** extra checks at 512 × 512](00-first-look/at-512.md)
 
 The same prompt and numeric seed go to both models. Open any image to see the original PNG. The gallery updates as pairs finish.
 
-## Latest comparison · [Two shelves](03-count/README.md)
+## Latest comparison · [Candlelit dinner](04-night/README.md)
 
-> A wooden wall shelf with two levels against a plain cream wall. Two identical blue ceramic bowls sit on the top shelf. One tall yellow vase stands alone on the bottom shelf. Front view.
+> An intimate photograph of an adult woman reading a letter at a wooden kitchen table by candlelight. The candle lights one cheek and casts a soft shadow behind her. Deep brown background.
 
-Seed **1334**
+Seed **1344**
 
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
-| [![Two shelves · GenFirst · 512 × 512](03-count/03-count-4-genfirst.png)](03-count/03-count-4-genfirst.png) | [![Two shelves · SeFi Turbo · 1024 × 1024](03-count/03-count-4-sefi-1024.png)](03-count/03-count-4-sefi-1024.png) |
+| [![Candlelit dinner · GenFirst · 512 × 512](04-night/04-night-4-genfirst.png)](04-night/04-night-4-genfirst.png) | [![Candlelit dinner · SeFi Turbo · 1024 × 1024](04-night/04-night-4-sefi-1024.png)](04-night/04-night-4-sefi-1024.png) |
 
 ## Browse by subject
 
@@ -22,7 +22,7 @@ Seed **1334**
 | [Five views of Jaipur](01-camera/README.md) | 4 / 5 |
 | [Close encounters](02-wildlife/README.md) | 4 / 5 |
 | [Count and color](03-count/README.md) | 4 / 5 |
-| [Light after dark](04-night/README.md) | 3 / 5 |
+| [Light after dark](04-night/README.md) | 4 / 5 |
 | [People at work](05-people/README.md) | 3 / 5 |
 | [Signs and lettering](06-text/README.md) | 3 / 5 |
 | [Macro and miniature](07-scale/README.md) | 3 / 5 |

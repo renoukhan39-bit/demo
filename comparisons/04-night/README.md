@@ -35,3 +35,13 @@ Seed **1343**
 | GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
 | --- | --- |
 | [![Night train · GenFirst · 512 × 512](04-night-3-genfirst.png)](04-night-3-genfirst.png) | [![Night train · SeFi Turbo · 1024 × 1024](04-night-3-sefi-1024.png)](04-night-3-sefi-1024.png) |
+
+## Candlelit dinner
+
+> An intimate photograph of an adult woman reading a letter at a wooden kitchen table by candlelight. The candle lights one cheek and casts a soft shadow behind her. Deep brown background.
+
+Seed **1344**
+
+| GenFirst · 512 × 512 | SeFi Turbo · 1024 × 1024 |
+| --- | --- |
+| [![Candlelit dinner · GenFirst · 512 × 512](04-night-4-genfirst.png)](04-night-4-genfirst.png) | [![Candlelit dinner · SeFi Turbo · 1024 × 1024](04-night-4-sefi-1024.png)](04-night-4-sefi-1024.png) |
