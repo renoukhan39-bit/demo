@@ -2,6 +2,12 @@
 
 ## Jab Tak Hai Dam Mein Dam · जब तक है दम में दम
 
+**Version 3 · Hindi sports anthem · 4:51**
+
+[Play or download the MP3](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v3.mp3) · [Download the lossless FLAC](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v3.flac)
+
+The prompt calls for a solo voice, marching drums and a group answering “दम में दम”. The closing couplets are by Dushyant Kumar.
+
 **Version 2 · Hindi folk rock · 5:08**
 
 [Play or download the MP3](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v2.mp3) · [Download the lossless FLAC](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v2.flac)

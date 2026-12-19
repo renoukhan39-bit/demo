@@ -2,6 +2,10 @@
 
 ## Jab Tak Hai Dam Mein Dam
 
+**Version 3 · Hindi sports anthem · 4:51**
+
+[Play or download the MP3](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v3.mp3) · [Download the lossless FLAC](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v3.flac) · [All versions](music/README.md)
+
 **जब तक है दम में दम · Hindi folk rock · Version 2 · 5:08**
 
 [Play or download the MP3](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v2.mp3) · [Download the lossless FLAC](https://raw.githubusercontent.com/renoukhan39-bit/demo/main/music/dam-mein-dam-v2.flac) · [Original version and all songs](music/README.md)
